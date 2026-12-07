@@ -1,0 +1,121 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBReadinessTest:
+INSTRUMENTATION_STATUS: test=profileTab_opensProfileAndExplainsMissingLogin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=profileTab_opensProfileAndExplainsMissingLogin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=scanTab_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #149 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:44)
+
+INSTRUMENTATION_STATUS: stream=
+Error in scanTab_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest):
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #149 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:44)
+
+INSTRUMENTATION_STATUS: test=scanTab_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=committeeAttendance_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #190 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px
+Text = '[Attendance Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:63)
+
+INSTRUMENTATION_STATUS: stream=
+Error in committeeAttendance_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest):
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #190 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px
+Text = '[Attendance Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:63)
+
+INSTRUMENTATION_STATUS: test=committeeAttendance_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 55.008
+There were 2 failures:
+1) scanTab_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest)
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #149 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:44)
+2) committeeAttendance_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest)
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #190 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px
+Text = '[Attendance Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:63)
+
+FAILURES!!!
+Tests run: 3,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

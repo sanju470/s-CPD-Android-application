@@ -1,0 +1,99 @@
+[
+  {
+    "file": "PersonAAccessControlUatTest.kt",
+    "sha256": "36251a307cc6b759888ac13ebc1e76bfc2e61785c439403ea084f742a6c8d5da",
+    "methods": [
+      "uat_C8_01_committeeEventView_hasNoApproveOrRejectControls",
+      "uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession"
+    ]
+  },
+  {
+    "file": "PersonAAuthenticationUatTest.kt",
+    "sha256": "1c45078879dd78035014d26351bc12cc4a9d77c94583a6bbd16c93a15813487b",
+    "methods": [
+      "uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin",
+      "uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin"
+    ]
+  },
+  {
+    "file": "PersonABookingUatTest.kt",
+    "sha256": "31a37590d8305c28656450e2c99dfa601f7ea4f11cb0b092e6f376ad0a93f4ea",
+    "methods": [
+      "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+      "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+      "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+      "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+      "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+      "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+      "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton"
+    ]
+  },
+  {
+    "file": "PersonADeviceSecurityUatTest.kt",
+    "sha256": "ade6b1af4e4710e9a50a34ff73b15400222a224d0f037fa101e18f8e17d4a094",
+    "methods": [
+      "uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature",
+      "uat_S1_05_deviceEnrolment_blockedByMissingFeature"
+    ]
+  },
+  {
+    "file": "PersonAEventDiscoveryUatTest.kt",
+    "sha256": "35b990dbbc247f2a46572d6e87339a8b664f54db7c30ed114db61978a0503bcd",
+    "methods": [
+      "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+      "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+      "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+      "uat_S2_06_noMatchingSearch_showsEmptyState"
+    ]
+  },
+  {
+    "file": "PersonAEventLifecycleUatTest.kt",
+    "sha256": "53f28dfb114736635fea56220a607806ae4462c7bafbd1e9b0b43ff5a8845b46",
+    "methods": [
+      "uat_C1_01_validSubmission_showsPendingApprovalStatus",
+      "uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit",
+      "uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit",
+      "uat_C1_04_missingEpf_showsErrorAndBlocksSubmit",
+      "uat_C2_01_clubEventsPage_displaysAllStatusGroups",
+      "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+      "uat_C2_03_resubmitButton_invokesResubmitCallback",
+      "uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling",
+      "uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing",
+      "uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly"
+    ]
+  },
+  {
+    "file": "PersonAReminderUatTest.kt",
+    "sha256": "36f695276e159b93fbb343e7a266e5b217ec95e5b331b6970311d19b9585846b",
+    "methods": [
+      "uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent",
+      "uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders"
+    ]
+  },
+  {
+    "file": "PersonAUatTestHelpers.kt",
+    "sha256": "8ffeda085893f974f47303d08cc0af2840fcd7143f58f8695fba11f876eb7da7",
+    "methods": []
+  },
+  {
+    "file": "PersonBReadinessTest.kt",
+    "sha256": "5547ba1b1d63047ee464a32741e0f5fbcd75d20d38f6fe800faa21cd36b482f8",
+    "methods": [
+      "scanTab_doesNotStopAtComingSoon",
+      "profileTab_opensProfileAndExplainsMissingLogin",
+      "committeeAttendance_doesNotStopAtComingSoon"
+    ]
+  },
+  {
+    "file": "PersonBStatisticsAndAttendanceUiTest.kt",
+    "sha256": "a2b1977cbdfcd392d1a188907e869c1f860e08d402632ad5179c172b035f4b87",
+    "methods": [
+      "eventStatistics_showsViewsSignupsAndActualParticipants",
+      "eventStatistics_emptyDataShowsZeroCounts",
+      "clubStatistics_monthNavigationChangesEventCount",
+      "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+      "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+      "attendanceEditor_keepsDialogAndExplainsRejectedSave"
+    ]
+  }
+]

@@ -1,0 +1,469 @@
+{
+  "prepared_date": "2026-12-07",
+  "branch": "person-b",
+  "base_branch": "Person-A",
+  "base_commit": "4c2cdef050370ab7a957721b66c40eda8179b035",
+  "mdp_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "files": [
+    {
+      "path": "person-b/.gitattributes",
+      "bytes": 85,
+      "sha256": "b72ceade12384513683f5d6fda5f71d971de6cf8bf607c864998f3204ebed450"
+    },
+    {
+      "path": "person-b/README.md",
+      "bytes": 4560,
+      "sha256": "eb75593eba4a418d85e196efe8a507c9ec5cd7a7fc4c03e49cf1fa79972cf6f9"
+    },
+    {
+      "path": "person-b/account-free-sqa-working-package-2026-12-07-v2.zip",
+      "bytes": 181647,
+      "sha256": "77d93b881480ab2a42647f66138641900568a769fdba9e3a8116b1a07045482d"
+    },
+    {
+      "path": "person-b/overlay/app/build.gradle.kts",
+      "bytes": 3274,
+      "sha256": "6a3c51491bd1ee7cfd3d6cd5f97b5b11dd130b58574505772d49ac9b1cfa0ddc"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
+      "bytes": 2177,
+      "sha256": "eab0e3eadf637da32f0222381f8bbffef05a0cbbf3364fc39135f9c14584cea9"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAAccessControlUatTest.kt",
+      "bytes": 2780,
+      "sha256": "36251a307cc6b759888ac13ebc1e76bfc2e61785c439403ea084f742a6c8d5da"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAAuthenticationUatTest.kt",
+      "bytes": 2718,
+      "sha256": "1c45078879dd78035014d26351bc12cc4a9d77c94583a6bbd16c93a15813487b"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonABookingUatTest.kt",
+      "bytes": 8428,
+      "sha256": "31a37590d8305c28656450e2c99dfa601f7ea4f11cb0b092e6f376ad0a93f4ea"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonADeviceSecurityUatTest.kt",
+      "bytes": 1669,
+      "sha256": "ade6b1af4e4710e9a50a34ff73b15400222a224d0f037fa101e18f8e17d4a094"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAEventDiscoveryUatTest.kt",
+      "bytes": 6801,
+      "sha256": "50c690b3c4bc12c272b1458ae82f8f7c104f634ed67443eb1477fb012221c5a3"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAEventLifecycleUatTest.kt",
+      "bytes": 13519,
+      "sha256": "c4e985985d705a2749df829cc6c5c1f90c0307db5c393c612ac1e1de93ced3ce"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAReminderUatTest.kt",
+      "bytes": 3378,
+      "sha256": "149b58f2abdf70992c5d0479c8ceacc6b18bb0c6800eaf0a03d322e583ed75d4"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonAUatTestHelpers.kt",
+      "bytes": 3436,
+      "sha256": "8ffeda085893f974f47303d08cc0af2840fcd7143f58f8695fba11f876eb7da7"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
+      "bytes": 7586,
+      "sha256": "77f6d7d5efd4eefce36c7a999c9de6db97ac9d64c5ebb196450d21fb706f8b93"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendanceUiTest.kt",
+      "bytes": 4702,
+      "sha256": "02a53ef15e0dfffc6999230c19fa08ea084c478e929011c5399e44d7f7e0a620"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonBReadinessTest.kt",
+      "bytes": 3128,
+      "sha256": "2f71a29080888d5dc8fc4ab92d54157a34247cc4ca5f6cbb4665260553106101"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/PersonBStatisticsAndAttendanceUiTest.kt",
+      "bytes": 6885,
+      "sha256": "a2b1977cbdfcd392d1a188907e869c1f860e08d402632ad5179c172b035f4b87"
+    },
+    {
+      "path": "person-b/overlay/app/src/androidTest/java/com/example/myapplication/ProfileContentTest.kt",
+      "bytes": 4031,
+      "sha256": "f57d6c46e915eb4fff68b5104c0f667c87ab8bfb36edecc7ba2d597db4c685ce"
+    },
+    {
+      "path": "person-b/overlay/app/src/test/java/com/example/myapplication/ClubStatisticsTest.kt",
+      "bytes": 10645,
+      "sha256": "d0b4c4ef6520cf32632145db77ac82491cb9cff97d985911468b6e252523bae8"
+    },
+    {
+      "path": "person-b/overlay/app/src/test/java/com/example/myapplication/EventStatisticsTest.kt",
+      "bytes": 9338,
+      "sha256": "f30be128e0c3cf6a90335da4dd881f0155b0213a03aba0f3666fe894082b4a2f"
+    },
+    {
+      "path": "person-b/overlay/app/src/test/java/com/example/myapplication/ParticipationTest.kt",
+      "bytes": 2637,
+      "sha256": "b0f889a34864fde0d1723ce7322afdcbd729728f4dddd3800d145070694b17e7"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/archive/person-b-test-plan-2026-11-23.md",
+      "bytes": 18328,
+      "sha256": "e983556c969a6aecc31381f93da9ef33a15e8037edd68c9de0a0e53d4a7b861a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/archive/person-b-test-plan-2026-11-30.md",
+      "bytes": 44819,
+      "sha256": "dcbc0e56bad048b4a021c124c83416246f6d1927d59e87ccc771c9acacf44b0d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/account-free-2026-12-07-TEST-com.example.myapplication.ClubStatisticsTest.xml",
+      "bytes": 3410,
+      "sha256": "39fcc1f4b2e688248cd862029a7b1269347d659154a99e4ba7d1a129988f2c5a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/account-free-2026-12-07-TEST-com.example.myapplication.EventStatisticsTest.xml",
+      "bytes": 3629,
+      "sha256": "77a26d5569439faa7d3c9008546c941db7bf3b9afa388b7b7aa49de21ffdcb99"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/account-free-2026-12-07-TEST-com.example.myapplication.ParticipationTest.xml",
+      "bytes": 1324,
+      "sha256": "6355694a7c60cc91a6ae0d8a597d90b735d6e33bf227c8dbc3ea8727a1a2e0ea"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/account-free-2026-12-07.json",
+      "bytes": 5424,
+      "sha256": "a0e96a7660240de8d5be275886feab1cadb3bfdbb573711ca956eee7e2ecc4a1"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/checks-2026-12-06-crash-log.txt",
+      "bytes": 1977,
+      "sha256": "f2449e92dd4545617510e59cc69b3e89e890f0e8c433c1ee59d33fbf7951df92"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/checks-2026-12-06-instrumentation.txt",
+      "bytes": 76,
+      "sha256": "f3ca40e0a3bf20eaf9ab861db129a85ecafc52160588fc2089c7bb0239bc1d94"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/checks-2026-12-06-process-exits.txt",
+      "bytes": 831,
+      "sha256": "186c03b53950a0239ecee7cf1898492e1257e8d71f1379248214b5eb50235a23"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/combined-2026-12-07-instrumentation.txt",
+      "bytes": 76,
+      "sha256": "f3ca40e0a3bf20eaf9ab861db129a85ecafc52160588fc2089c7bb0239bc1d94"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/combined-2026-12-07-retry-instrumentation.txt",
+      "bytes": 61959,
+      "sha256": "2a17318c4041a20e83e47c00b79c782fd193620ffebc182c6170680735455f06"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/combined-2026-12-07-source-hashes.json",
+      "bytes": 1140,
+      "sha256": "e0eac6fa2d8d3dd392ae4d0cb2e901c05f6cb90ae1b401d8aa25c4ddf5a8745d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/combined-2026-12-07-startup-exits.txt",
+      "bytes": 760,
+      "sha256": "dbe841590c42636e303b08cb289544327a41a18662d87c795e097030fd502a89"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/combined-2026-12-07.json",
+      "bytes": 24893,
+      "sha256": "b3ed11865366d9b6fecc5054a2a41bd7ff701a0958bcde429244cc19fbacca8c"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/firebase-setup-fix-2026-12-07.json",
+      "bytes": 4977,
+      "sha256": "81aea5172f5d2c4c9755f1ddff119cff8166a945b934878a3499e743a2188e1d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/latest-combined-2026-12-07.json",
+      "bytes": 46005,
+      "sha256": "f5215db88a2d60d0d6c11fb5497fb7ef65b406925514f0d3a28289e9eda08ad9"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-2026-12-07-startup-exit.txt",
+      "bytes": 3421,
+      "sha256": "d979ab4cd6fba7e9aa7b4b8599eb8093b51030f2015352ed7e96338acdcd162a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-20261207-145211-instrumentation.txt",
+      "bytes": 76,
+      "sha256": "f3ca40e0a3bf20eaf9ab861db129a85ecafc52160588fc2089c7bb0239bc1d94"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-ConnectedUi-20261207-155406-instrumentation.txt",
+      "bytes": 4500,
+      "sha256": "1e903ec60e9d600b128a3c3a7ceeb51a9c28b01684cdb8ba71cd7e6b99b4fbcb"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-ConnectedUi-20261207-160706-instrumentation.txt",
+      "bytes": 4500,
+      "sha256": "2e760535e79515ed6bf3114ad4b71101b1e7dfcef35df0cb363afd0b1d2f441e"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-Persistence-20261207-154900-instrumentation.txt",
+      "bytes": 6696,
+      "sha256": "82af34103fbeaa3a56ab980a3c9475a4c0db2ef743f51471894667981e3e9f1a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-Persistence-20261207-160349-instrumentation.txt",
+      "bytes": 5845,
+      "sha256": "ce8af5e7a2df0c65e59ad82c01a2b9f329e89dfe604409eaa9815a4a9b0b2bca"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-Persistence-20261207-160623-instrumentation.txt",
+      "bytes": 7596,
+      "sha256": "e12404bf3735c39b0da8dd5eb4f925722b4e9fb0639c64f73aa09ba822651449"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-attendance-ui-2026-12-07-instrumentation.txt",
+      "bytes": 2249,
+      "sha256": "bbbc93f5fcfd009c674147027e8c7fa8b0543ebff65835d5a310bc6b075f90ab"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-firestore-2026-12-07-server.log",
+      "bytes": 1389,
+      "sha256": "7b08a8238074996d5f2fbd10146ae35a3a5d91430a2aa4ee9f84d3ad2b3c499a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/local-persistence-2026-12-07-retry-instrumentation.txt",
+      "bytes": 3798,
+      "sha256": "280dc9e8405ad89206ad37792adfb1b91e8c090ea30b0ce370536bebaba6cc6d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/profile-2026-12-06-instrumentation.txt",
+      "bytes": 3207,
+      "sha256": "a5f368c19ae0fe695c8a88ec1b5e8cb4b9ecb74da19b29c97ae42f41aff079ae"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/profile-2026-12-06.json",
+      "bytes": 1799,
+      "sha256": "d4547e34c19599656f359eb2306c5375bd282e3a188d454e701b130a43e23a49"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/profile-setup-2026-11-23.json",
+      "bytes": 1684,
+      "sha256": "29b525cb879fa0e5a1d9d32f350649d7ea93b5cf3aae469477567b3cb99ee1ad"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/profile-setup-2026-11-30.json",
+      "bytes": 1298,
+      "sha256": "256e7527d2415505ffdaebf1511e088805c3bb204d906c2f614aacbb64c26bc8"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/readiness-2026-11-30-instrumentation.txt",
+      "bytes": 3685,
+      "sha256": "c5b6edb5e873a2af15f7292cfe897a80528b262837ccd79f253e7f8af94262ec"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/readiness-2026-11-30-launch-error.txt",
+      "bytes": 383,
+      "sha256": "3d72544f306029a0b897a64dae4f7b972fdb175dab01157ec8e71fc785991b22"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/readiness-2026-11-30.json",
+      "bytes": 1168,
+      "sha256": "124d31fe8e7ff05a83c4cf359bdc5c3b064c60a211930b974be2dd7b6b7e92b7"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/readiness-2026-12-06-instrumentation.txt",
+      "bytes": 6436,
+      "sha256": "a2ad1b754d3db60c9c93314c1c3b39e211709a676c5939ac435a560f01aa8cbc"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/readiness-2026-12-06.json",
+      "bytes": 1571,
+      "sha256": "f3cb8b969e096f4a126cee2948a65cdc71ee3bdaf21c04389176b85c734b3b52"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/rejection-retest-2026-12-07-instrumentation.txt",
+      "bytes": 866,
+      "sha256": "a710349f860578e3311cc501ecbdb4717e3550e1cfacae06cd3c7e369759b7c2"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/targeted-2026-12-07-instrumentation.txt",
+      "bytes": 8716,
+      "sha256": "3d1d57a409e13b2ace50c63db839bf617be3a843f83dc81a0d004f4dbcc44253"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/user-submitted-ConnectedUi-2026-12-07.txt",
+      "bytes": 6979,
+      "sha256": "8880cdc67b45f604108349e086ac9d4d08db37649ed5dc4c7fc7b6fc2e121bd1"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/user-submitted-Persistence-2026-12-07.txt",
+      "bytes": 8936,
+      "sha256": "6ed4539844ecc0d17b5aed6fd1ab7013c342810e8295190b99fbef441086e323"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/execution-record.md",
+      "bytes": 12836,
+      "sha256": "45656d56e67981e8d6dbd55ddea1b19cf7dbfcd9cb0213dac58a76ad7c83c244"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/failures/INT-DEF-002-reminder-timing.md",
+      "bytes": 833,
+      "sha256": "2c01d5adfd076a443a10a8b4fcbd51454018b12a488c6f4200590b0436164e1a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/failures/PB-DEF-001-scan-placeholder.md",
+      "bytes": 5243,
+      "sha256": "fe411f2642ceeda8054738be71a86685868911e1985d7694a40b7a99edb8efd6"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/failures/PB-OBS-002-club-participant-metric.md",
+      "bytes": 1221,
+      "sha256": "a5fdbe68a29627537dc88726f35acd921b5ff208529f9d49c06910028323e9bf"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/README.md",
+      "bytes": 3709,
+      "sha256": "3deaa824b2b8ccf8538435f86e368b79eaa91dfb505f8130f06cf0ad9e2a69ca"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/firebase.json",
+      "bytes": 300,
+      "sha256": "13cb3f40c1f23eaadaca61136dee286e0f84738a14eafb1832ccb78d6b67c791"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/firestore.local.rules",
+      "bytes": 313,
+      "sha256": "d59e24479412fd5dee5f7fbad6cc8f918991c6ef9d8832edfc6f70cfda104bbe"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/local-runner-build.patch",
+      "bytes": 875,
+      "sha256": "ee3340c06d9ad4884d15d75c219f08e50c348d2d01a4929cab9106ca6510b062"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/manual-run-review-2026-12-07.md",
+      "bytes": 3839,
+      "sha256": "b31684f7cbafb1a4426c05d9f81b3d28edad274f2d820db525990fcc3b043674"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/results-2026-12-07.md",
+      "bytes": 6275,
+      "sha256": "101ba3f9da3e848ab946d016927b9863fba3b514d269c526c95e8570d1662931"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/run-local-attendance-tests.ps1",
+      "bytes": 2683,
+      "sha256": "b32d27c2f535a45801b566136255bd04ea8229eb1984c31a950155b461630d04"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/start-local-firestore.ps1",
+      "bytes": 598,
+      "sha256": "5460a4b14e42d92b0a31da887a7107f7b0bc88c132296caa0a464ce46eddbde1"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/test-plan.md",
+      "bytes": 5184,
+      "sha256": "04e96825b63a7d81e3c7b647ae7a16274132b9504a2f4cda64986179acb8f52a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/what-you-do-next.md",
+      "bytes": 3021,
+      "sha256": "bc43111d628d061c005754bb59d68dbf240bc7114622f5c435cd09ffdda61641"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/HANDOVER-2026-12-07.md",
+      "bytes": 3963,
+      "sha256": "216e5033181f4c0cba9d6aeb0a1743cb4a9a53ddd41398aa40aabe32e0ae1d77"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/combined-execution-2026-12-07.md",
+      "bytes": 16403,
+      "sha256": "c7078ad62023e1cde7e4e8d23dc3cab329236f895bc14754d41c23d0deee9991"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/compiled-source-inventory.json",
+      "bytes": 4069,
+      "sha256": "1d26ce1eaecb7f4c9f373b786256e72192c645747cb64187a67f22ec9f1b6582"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/final-source-inventory-2026-12-07.json",
+      "bytes": 4360,
+      "sha256": "8894dd763500ce6813b679b7c7883ac162761df8832cf66d0faf43c77fec102e"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/import-manifest-2026-12-07.json",
+      "bytes": 1456,
+      "sha256": "35bd2e81ec56d4a1eb0df289756bbb2acdb4f1ae1f42236a20052350493d9a71"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/latest-results-2026-12-07.md",
+      "bytes": 9111,
+      "sha256": "f8ef2bccf2b1b599bf76f09fd11178cc3a7bbdd798e2cf1a02c6ffebb105756a"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/message-to-partner-2026-12-07.txt",
+      "bytes": 1260,
+      "sha256": "a660e46e94bd32251437f3a1a21decd75e5b1fb6696c713e6666a0d9a1c1a186"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/partner-original/03-person-a-traceability-matrix.csv",
+      "bytes": 29208,
+      "sha256": "70c9330321ddbb49f10235012f7c76ff743a9265cf905846f110331cd18a46b8"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/partner-original/05-person-a-execution-record.csv",
+      "bytes": 18347,
+      "sha256": "67e54f9f7ed0a13efc521f6449952c7d928d55b1b6f8602cc4959c8413116d34"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/partner-original/05b-execution-manifest.md",
+      "bytes": 4050,
+      "sha256": "9ccf5403c87a223183729eff7b48e1b52ec8eb4273ace289c3508acc06b081f2"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/partner-original/README.md",
+      "bytes": 278,
+      "sha256": "cacb4b42af6dd723bd3a3adf5be3710876c6efe2493c86967e3a1f1759b4998b"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/person-a-lecture-test-plan.md",
+      "bytes": 35393,
+      "sha256": "81e984fd77d654ab8c58b1fac9ca9f9b00600b7c4dfc673147379b2504a4fd1f"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/review-2026-12-07.md",
+      "bytes": 5305,
+      "sha256": "b7295a494464de3967ea817c454caa75b0cccb6d41ff2b45191c7a70aee7d2d3"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/shared-coverage-gaps.md",
+      "bytes": 5672,
+      "sha256": "62bbac025580c03965e7f278838711839462d1a821248c8a651bf45a69414782"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/person-b-test-cases.json",
+      "bytes": 37799,
+      "sha256": "aa3c8ce4d727cf33a7d7f0f71af59266715b6fad94518135647a4e57d8e42e95"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/person-b-test-plan.md",
+      "bytes": 45911,
+      "sha256": "fa5058b2fe224c5bc75c17cc264a53f94ca547f0f5e92759c499fc0f5db99368"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/repo-review-2026-12-06.md",
+      "bytes": 5171,
+      "sha256": "486e3016f5c1065a045d60144e10c9b01328c774189c9c06b0f07f2f369432b4"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/requirements-change-note-2026-11-30.md",
+      "bytes": 4185,
+      "sha256": "dcdd242c0f894c4927e3bea9c0cec990e8784370c17cc2a779c955d4d58ea36b"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "purpose": "Existing profile component setup check; not end-to-end attendance/points UAT coverage",
+  "app_source_commit": "a62d939fb7dec934d0636a9b7d953b782e3aa138",
+  "test_source_sha256": "1e6f1fd905442c0b54e1be7b148f2447b04ab107a561f53d3faf7262aacc1a0b",
+  "source_report": "app/build/outputs/androidTest-results/connected/debug/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+  "source_report_sha256": "ff71567178f41a3e9c3c6541bdf4070a561bef9f594c2f09e887f7f645072424",
+  "report_timestamp_raw": "2026-11-23T14:12:46",
+  "timestamp_note": "Source XML has no timezone offset; not converted.",
+  "device_report_label": "Medium_Phone_API_37.0(AVD) - 17",
+  "summary": {
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "tests": [
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "error",
+      "duration_seconds": "9.716",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "sectionTitles_callTheirOwnAction",
+      "duration_seconds": "5.500",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "loadingScreen",
+      "duration_seconds": "4.343",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "showsStudentDetails",
+      "duration_seconds": "6.040",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "noEventsYet",
+      "duration_seconds": "3.897",
+      "outcome": "Passed"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_commit": "e3e67e76c94188fc6664b941c5f84c66de912119",
+  "source_report": "app/build/outputs/androidTest-results/connected/debug/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+  "report_timestamp_raw": "2026-11-30T12:58:39",
+  "report_sha256": "604e49fc351927e1aeee6d0ba58c4de6fd3998c67fa8cbfeec4057865b0585ea",
+  "summary": {
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "tests": [
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "error",
+      "seconds": "20.128",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "sectionTitles_callTheirOwnAction",
+      "seconds": "9.127",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "loadingScreen",
+      "seconds": "7.799",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "showsStudentDetails",
+      "seconds": "5.850",
+      "outcome": "Passed"
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "noEventsYet",
+      "seconds": "6.185",
+      "outcome": "Passed"
+    }
+  ]
+}

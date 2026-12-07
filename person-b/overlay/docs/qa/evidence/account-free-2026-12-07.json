@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-07",
+  "source_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "project": "demo-sqa-local",
+  "firebase_cli": "15.38.1",
+  "firestore_emulator": "1.22.0",
+  "endpoint": "127.0.0.1:8085 via adb reverse",
+  "device": "Medium_Phone_API_37.0 / emulator-5554",
+  "new_integration_passes": 8,
+  "existing_unit_passes": 58,
+  "runs": [
+    {
+      "transcript": "local-persistence-2026-12-07-retry-instrumentation.txt",
+      "sha256": "280dc9e8405ad89206ad37792adfb1b91e8c090ea30b0ce370536bebaba6cc6d",
+      "summary": {
+        "Passed": 5
+      },
+      "tests": [
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "newParticipant_createsIdentifiedAttendanceWithServerTimestamp",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "repeatedSave_hasOneRowAndReaderReturnsLatestCheckout",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "updateExistingBooking_persistsTimesAndPreservesMetadata",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "attendedCount_excludesOtherEventsAndUnattendedBookings",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "clearingCheckout_removesPreviouslyStoredTimestamp",
+          "outcome": "Passed"
+        }
+      ],
+      "complete": true
+    },
+    {
+      "transcript": "local-attendance-ui-2026-12-07-instrumentation.txt",
+      "sha256": "bbbc93f5fcfd009c674147027e8c7fa8b0543ebff65835d5a310bc6b075f90ab",
+      "summary": {
+        "Passed": 3
+      },
+      "tests": [
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "validCheckout_persistsAndReloadsOnConnectedPage",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "checkoutBeforeCheckin_keepsEditorAndStoredCheckin",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "invalidCheckout_keepsEditorAndDoesNotWriteTimestamp",
+          "outcome": "Passed"
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "unit_regression": [
+    {
+      "file": "account-free-2026-12-07-TEST-com.example.myapplication.ClubStatisticsTest.xml",
+      "sha256": "39fcc1f4b2e688248cd862029a7b1269347d659154a99e4ba7d1a129988f2c5a",
+      "class_name": "com.example.myapplication.ClubStatisticsTest",
+      "tests": 24,
+      "passed": 24
+    },
+    {
+      "file": "account-free-2026-12-07-TEST-com.example.myapplication.EventStatisticsTest.xml",
+      "sha256": "77a26d5569439faa7d3c9008546c941db7bf3b9afa388b7b7aa49de21ffdcb99",
+      "class_name": "com.example.myapplication.EventStatisticsTest",
+      "tests": 26,
+      "passed": 26
+    },
+    {
+      "file": "account-free-2026-12-07-TEST-com.example.myapplication.ParticipationTest.xml",
+      "sha256": "6355694a7c60cc91a6ae0d8a597d90b735d6e33bf227c8dbc3ea8727a1a2e0ea",
+      "class_name": "com.example.myapplication.ParticipationTest",
+      "tests": 8,
+      "passed": 8
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
+      "sha256": "d59c5cf02a6c5f7826df94dd7417087e425638fac18f317121bcf74a8dc97292"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendanceUiTest.kt",
+      "sha256": "02a53ef15e0dfffc6999230c19fa08ea084c478e929011c5399e44d7f7e0a620"
+    },
+    {
+      "path": "app/src/test/java/com/example/myapplication/ParticipationTest.kt",
+      "sha256": "b0f889a34864fde0d1723ce7322afdcbd729728f4dddd3800d145070694b17e7"
+    },
+    {
+      "path": "app/src/test/java/com/example/myapplication/EventStatisticsTest.kt",
+      "sha256": "f30be128e0c3cf6a90335da4dd881f0155b0213a03aba0f3666fe894082b4a2f"
+    },
+    {
+      "path": "app/src/test/java/com/example/myapplication/ClubStatisticsTest.kt",
+      "sha256": "d0b4c4ef6520cf32632145db77ac82491cb9cff97d985911468b6e252523bae8"
+    },
+    {
+      "path": "docs/qa/local-emulator/firebase.json",
+      "sha256": "13cb3f40c1f23eaadaca61136dee286e0f84738a14eafb1832ccb78d6b67c791"
+    },
+    {
+      "path": "docs/qa/local-emulator/firestore.local.rules",
+      "sha256": "d59e24479412fd5dee5f7fbad6cc8f918991c6ef9d8832edfc6f70cfda104bbe"
+    },
+    {
+      "path": "docs/qa/local-emulator/run-local-attendance-tests.ps1",
+      "sha256": "a55fc8e39e1a997433137e377d4086296f6a15c40fd14139cfd8498d73cd7a16"
+    },
+    {
+      "path": "docs/qa/local-emulator/start-local-firestore.ps1",
+      "sha256": "5460a4b14e42d92b0a31da887a7107f7b0bc88c132296caa0a464ce46eddbde1"
+    }
+  ],
+  "scope": "Local persistence and direct-hosted real connected page. No login/deployed authorisation, genuine QR or point processing represented."
+}

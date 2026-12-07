@@ -1,0 +1,10 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-11-30 20:58:46.714
+  package: com.scpd_tracker.myapplication
+    Historical Process Exit for uid=10237
+        ApplicationExitInfo #0:
+          timestamp=2026-12-07 14:25:57.366 pid=2621 realUid=10237 packageUid=10237 definingUid=10237 user=0
+          process=com.scpd_tracker.myapplication reason=6 (ANR) subreason=34 (BIND APPLICATION ANR) status=0
+          importance=400 pss=0.00 rss=0.00 state=empty trace=/data/system/procexitstore/anr_2026-12-07-14-25-56-045.gz
+          description=bg anr: Process ProcessRecord{d1d24bd 2621:com.scpd_tracker.myapplication/u0a237} failed to complete startup
+          anrInfo=null

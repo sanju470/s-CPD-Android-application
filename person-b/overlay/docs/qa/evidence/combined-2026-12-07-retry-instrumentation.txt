@@ -1,0 +1,1010 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAuthenticationUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAAuthenticationUatTest:
+INSTRUMENTATION_STATUS: test=uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAuthenticationUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAuthenticationUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAuthenticationUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAEventDiscoveryUatTest:
+INSTRUMENTATION_STATUS: test=uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_02_filterByEventName_matchesCaseInsensitive
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed: assertDoesNotExist.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Acoustic Night' (ignoreCase: false))
+Node found:
+Node #147 at (l=135.0, t=2031.0, r=945.0, b=3414.0)px
+Focused = 'false'
+Text = '[Acoustic Night, Acoustic Night, M, Music Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_02_filterByEventName_matchesCaseInsensitive(PersonAEventDiscoveryUatTest.kt:91)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S2_02_filterByEventName_matchesCaseInsensitive(com.example.myapplication.PersonAEventDiscoveryUatTest):
+java.lang.AssertionError: Failed: assertDoesNotExist.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Acoustic Night' (ignoreCase: false))
+Node found:
+Node #147 at (l=135.0, t=2031.0, r=945.0, b=3414.0)px
+Focused = 'false'
+Text = '[Acoustic Night, Acoustic Night, M, Music Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_02_filterByEventName_matchesCaseInsensitive(PersonAEventDiscoveryUatTest.kt:91)
+
+INSTRUMENTATION_STATUS: test=uat_S2_02_filterByEventName_matchesCaseInsensitive
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_06_noMatchingSearch_showsEmptyState
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_06_noMatchingSearch_showsEmptyState
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_03_filterByClub_showsOnlySelectedClubEvents
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Computer Science Society' (ignoreCase: false))
+Nodes found:
+1) Node #226 at (l=135.0, t=585.0, r=945.0, b=1968.0)px
+Focused = 'false'
+Text = '[Robotics Workshop, Robotics Workshop, C, Computer Science Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+2) Node #310 at (l=74.0, t=1117.0, r=540.0, b=1164.0)px
+Focused = 'false'
+Text = '[Computer Science Society]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 1 child, 7 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:402)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:60)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_03_filterByClub_showsOnlySelectedClubEvents(PersonAEventDiscoveryUatTest.kt:117)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S2_03_filterByClub_showsOnlySelectedClubEvents(com.example.myapplication.PersonAEventDiscoveryUatTest):
+java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Computer Science Society' (ignoreCase: false))
+Nodes found:
+1) Node #226 at (l=135.0, t=585.0, r=945.0, b=1968.0)px
+Focused = 'false'
+Text = '[Robotics Workshop, Robotics Workshop, C, Computer Science Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+2) Node #310 at (l=74.0, t=1117.0, r=540.0, b=1164.0)px
+Focused = 'false'
+Text = '[Computer Science Society]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 1 child, 7 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:402)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:60)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_03_filterByClub_showsOnlySelectedClubEvents(PersonAEventDiscoveryUatTest.kt:117)
+
+INSTRUMENTATION_STATUS: test=uat_S2_03_filterByClub_showsOnlySelectedClubEvents
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonABookingUatTest:
+INSTRUMENTATION_STATUS: test=uat_S3_03_lastSeatBoundary_transitionsEventToFull
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S3_03_lastSeatBoundary_transitionsEventToFull
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonABookingUatTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAEventLifecycleUatTest:
+INSTRUMENTATION_STATUS: test=uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false) is not displayed!
+	at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)
+	at com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(com.example.myapplication.PersonAEventLifecycleUatTest):
+java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false) is not displayed!
+	at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)
+	at com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)
+
+INSTRUMENTATION_STATUS: test=uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C1_01_validSubmission_showsPendingApprovalStatus
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C1_01_validSubmission_showsPendingApprovalStatus
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C2_03_resubmitButton_invokesResubmitCallback
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C2_03_resubmitButton_invokesResubmitCallback
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C2_01_clubEventsPage_displaysAllStatusGroups
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C2_01_clubEventsPage_displaysAllStatusGroups
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C1_04_missingEpf_showsErrorAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventLifecycleUatTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C1_04_missingEpf_showsErrorAndBlocksSubmit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAAccessControlUatTest:
+INSTRUMENTATION_STATUS: test=uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C8_01_committeeEventView_hasNoApproveOrRejectControls
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C8_01_committeeEventView_hasNoApproveOrRejectControls
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAReminderUatTest:
+INSTRUMENTATION_STATUS: test=uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(com.example.myapplication.PersonAReminderUatTest):
+java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)
+
+INSTRUMENTATION_STATUS: test=uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonADeviceSecurityUatTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonADeviceSecurityUatTest:
+INSTRUMENTATION_STATUS: test=uat_S1_05_deviceEnrolment_blockedByMissingFeature
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonADeviceSecurityUatTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): First-time device enrolment and 24-hour replacement lockout are not implemented in AuthManager.kt / functions/index.js.
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonADeviceSecurityUatTest.uat_S1_05_deviceEnrolment_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:34)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonADeviceSecurityUatTest:
+INSTRUMENTATION_STATUS: test=uat_S1_05_deviceEnrolment_blockedByMissingFeature
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonADeviceSecurityUatTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonADeviceSecurityUatTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): Device enrolment signing keys and QR check-in are not yet implemented in s-CPD.
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonADeviceSecurityUatTest.uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:26)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBStatisticsAndAttendanceUiTest:
+INSTRUMENTATION_STATUS: test=clubStatistics_countsAttendedStudentsRatherThanEverySignup
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)
+
+INSTRUMENTATION_STATUS: stream=
+Error in clubStatistics_countsAttendedStudentsRatherThanEverySignup(com.example.myapplication.PersonBStatisticsAndAttendanceUiTest):
+java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)
+
+INSTRUMENTATION_STATUS: test=clubStatistics_countsAttendedStudentsRatherThanEverySignup
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=eventStatistics_showsViewsSignupsAndActualParticipants
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=eventStatistics_showsViewsSignupsAndActualParticipants
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=clubStatistics_monthNavigationChangesEventCount
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=clubStatistics_monthNavigationChangesEventCount
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=eventStatistics_emptyDataShowsZeroCounts
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=eventStatistics_emptyDataShowsZeroCounts
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=attendanceEditor_keepsDialogAndExplainsRejectedSave
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBStatisticsAndAttendanceUiTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=attendanceEditor_keepsDialogAndExplainsRejectedSave
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBReadinessTest:
+INSTRUMENTATION_STATUS: test=profileTab_opensProfileAndExplainsMissingLogin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=profileTab_opensProfileAndExplainsMissingLogin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=scanTab_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)
+
+INSTRUMENTATION_STATUS: stream=
+Error in scanTab_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest):
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)
+
+INSTRUMENTATION_STATUS: test=scanTab_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=committeeAttendance_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBReadinessTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stack=java.lang.IllegalArgumentException: Invalid document reference. Document references must have an even number of segments, but clubs has 1
+	at com.google.firebase.firestore.DocumentReference.forPath(DocumentReference.java:82)
+	at com.google.firebase.firestore.CollectionReference.document(CollectionReference.java:104)
+	at com.example.myapplication.ui.events.ClubEventDetailsPageKt$ClubEventReadOnlyPageFirebase$1$1.invokeSuspend(ClubEventDetailsPage.kt:451)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)
+	at androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvm.kt:187)
+	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)
+	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+	at kotlinx.coroutines.BuildersKt.launch(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at androidx.compose.runtime.LaunchedEffectImpl.onRemembered(Effects.kt:279)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberList(RememberEventDispatcher.kt:256)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:228)
+	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1133)
+	at androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1160)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1299)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:672)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:639)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:125)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:2153)
+	at androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:170)
+	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:316)
+	at androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:193)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:123)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2248)
+	at android.view.View.dispatchAttachedToWindow(View.java:23535)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)
+	at android.view.ViewGroup.addViewInner(ViewGroup.java:5467)
+	at android.view.ViewGroup.addView(ViewGroup.java:5253)
+	at android.view.ViewGroup.addView(ViewGroup.java:5225)
+	at com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)
+	at android.app.Activity.setContentView(Activity.java:3998)
+	at androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)
+	at androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:851)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread$lambda$0(AndroidSynchronization.android.kt:39)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2657)
+	at android.os.Handler.handleCallback(Handler.java:1095)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:125)
+	at android.os.Looper.loopOnce(Looper.java:296)
+	at android.os.Looper.loop(Looper.java:397)
+	at android.app.ActivityThread.main(ActivityThread.java:9523)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+
+INSTRUMENTATION_STATUS: stream=
+Error in committeeAttendance_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest):
+java.lang.IllegalArgumentException: Invalid document reference. Document references must have an even number of segments, but clubs has 1
+	at com.google.firebase.firestore.DocumentReference.forPath(DocumentReference.java:82)
+	at com.google.firebase.firestore.CollectionReference.document(CollectionReference.java:104)
+	at com.example.myapplication.ui.events.ClubEventDetailsPageKt$ClubEventReadOnlyPageFirebase$1$1.invokeSuspend(ClubEventDetailsPage.kt:451)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)
+	at androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvm.kt:187)
+	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)
+	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+	at kotlinx.coroutines.BuildersKt.launch(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at androidx.compose.runtime.LaunchedEffectImpl.onRemembered(Effects.kt:279)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberList(RememberEventDispatcher.kt:256)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:228)
+	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1133)
+	at androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1160)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1299)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:672)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:639)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:125)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:2153)
+	at androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:170)
+	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:316)
+	at androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:193)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:123)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2248)
+	at android.view.View.dispatchAttachedToWindow(View.java:23535)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)
+	at android.view.ViewGroup.addViewInner(ViewGroup.java:5467)
+	at android.view.ViewGroup.addView(ViewGroup.java:5253)
+	at android.view.ViewGroup.addView(ViewGroup.java:5225)
+	at com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)
+	at android.app.Activity.setContentView(Activity.java:3998)
+	at androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)
+	at androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:851)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread$lambda$0(AndroidSynchronization.android.kt:39)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2657)
+	at android.os.Handler.handleCallback(Handler.java:1095)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:125)
+	at android.os.Looper.loopOnce(Looper.java:296)
+	at android.os.Looper.loop(Looper.java:397)
+	at android.app.ActivityThread.main(ActivityThread.java:9523)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+
+INSTRUMENTATION_STATUS: test=committeeAttendance_doesNotStopAtComingSoon
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.ProfileContentTest:
+INSTRUMENTATION_STATUS: test=sectionTitles_openTheirOwnSeeAll
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=sectionTitles_openTheirOwnSeeAll
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=error
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=error
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=loadingScreen
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=loadingScreen
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=showsStudentDetails
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=showsStudentDetails
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=noEventsYet
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.ProfileContentTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=43
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=noEventsYet
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 262.098
+There were 7 failures:
+1) uat_S2_02_filterByEventName_matchesCaseInsensitive(com.example.myapplication.PersonAEventDiscoveryUatTest)
+java.lang.AssertionError: Failed: assertDoesNotExist.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Acoustic Night' (ignoreCase: false))
+Node found:
+Node #147 at (l=135.0, t=2031.0, r=945.0, b=3414.0)px
+Focused = 'false'
+Text = '[Acoustic Night, Acoustic Night, M, Music Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_02_filterByEventName_matchesCaseInsensitive(PersonAEventDiscoveryUatTest.kt:91)
+2) uat_S2_03_filterByClub_showsOnlySelectedClubEvents(com.example.myapplication.PersonAEventDiscoveryUatTest)
+java.lang.AssertionError: Failed to inject touch input.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Computer Science Society' (ignoreCase: false))
+Nodes found:
+1) Node #226 at (l=135.0, t=585.0, r=945.0, b=1968.0)px
+Focused = 'false'
+Text = '[Robotics Workshop, Robotics Workshop, C, Computer Science Society, 5 Scpd, 5/20]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 2 siblings
+2) Node #310 at (l=74.0, t=1117.0, r=540.0, b=1164.0)px
+Focused = 'false'
+Text = '[Computer Science Society]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 1 child, 7 siblings
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:402)
+	at androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)
+	at androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:60)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_03_filterByClub_showsOnlySelectedClubEvents(PersonAEventDiscoveryUatTest.kt:117)
+3) uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(com.example.myapplication.PersonAEventLifecycleUatTest)
+java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false) is not displayed!
+	at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)
+	at com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)
+4) uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(com.example.myapplication.PersonAReminderUatTest)
+java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)
+5) clubStatistics_countsAttendedStudentsRatherThanEverySignup(com.example.myapplication.PersonBStatisticsAndAttendanceUiTest)
+java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)
+	at com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)
+6) scanTab_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest)
+java.lang.AssertionError: Failed to assert count of nodes.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)
+Node found:
+Node #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px
+Text = '[Check In Coming soon]'
+Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+Has 2 siblings
+
+	at androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)
+	at com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)
+7) committeeAttendance_doesNotStopAtComingSoon(com.example.myapplication.PersonBReadinessTest)
+java.lang.IllegalArgumentException: Invalid document reference. Document references must have an even number of segments, but clubs has 1
+	at com.google.firebase.firestore.DocumentReference.forPath(DocumentReference.java:82)
+	at com.google.firebase.firestore.CollectionReference.document(CollectionReference.java:104)
+	at com.example.myapplication.ui.events.ClubEventDetailsPageKt$ClubEventReadOnlyPageFirebase$1$1.invokeSuspend(ClubEventDetailsPage.kt:451)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)
+	at androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvm.kt:187)
+	at kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)
+	at kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)
+	at kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)
+	at kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)
+	at kotlinx.coroutines.BuildersKt.launch(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)
+	at kotlinx.coroutines.BuildersKt.launch$default(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)
+	at androidx.compose.runtime.LaunchedEffectImpl.onRemembered(Effects.kt:279)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberList(RememberEventDispatcher.kt:256)
+	at androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:228)
+	at androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1133)
+	at androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1160)
+	at androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1299)
+	at androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:672)
+	at androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:639)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:125)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:2153)
+	at androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:170)
+	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:316)
+	at androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:193)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:123)
+	at androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)
+	at androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2248)
+	at android.view.View.dispatchAttachedToWindow(View.java:23535)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)
+	at android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)
+	at android.view.ViewGroup.addViewInner(ViewGroup.java:5467)
+	at android.view.ViewGroup.addView(ViewGroup.java:5253)
+	at android.view.ViewGroup.addView(ViewGroup.java:5225)
+	at com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)
+	at android.app.Activity.setContentView(Activity.java:3998)
+	at androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)
+	at androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:851)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread$lambda$0(AndroidSynchronization.android.kt:39)
+	at androidx.compose.ui.test.AndroidSynchronization_androidKt$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2657)
+	at android.os.Handler.handleCallback(Handler.java:1095)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:125)
+	at android.os.Looper.loopOnce(Looper.java:296)
+	at android.os.Looper.loop(Looper.java:397)
+	at android.app.ActivityThread.main(ActivityThread.java:9523)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+
+FAILURES!!!
+Tests run: 43,  Failures: 7
+
+
+INSTRUMENTATION_CODE: -1

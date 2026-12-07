@@ -1,0 +1,38 @@
+# Person B — Atif's testing and handover
+
+Updated 7 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+
+## Start here
+
+- [Current Person B checklist](overlay/docs/qa/local-emulator/what-you-do-next.md)
+- [Local test setup and commands](overlay/docs/qa/local-emulator/README.md)
+- [Latest manual-run review and corrected results](overlay/docs/qa/local-emulator/manual-run-review-2026-12-07.md)
+- [Person B's 36 lecture-format acceptance designs](overlay/docs/qa/person-b-test-plan.md)
+- [Combined method-level results](overlay/docs/qa/partner-integration/latest-results-2026-12-07.md)
+- [Combined LLM handover](overlay/docs/qa/partner-integration/HANDOVER-2026-12-07.md)
+- [Downloadable v2 working package](account-free-sqa-working-package-2026-12-07-v2.zip)
+
+## Verified results and limits
+
+The corrected local setup passed **5 persistence tests and 3 connected-screen tests**, without supplied student/committee accounts. The screen tests use real production validation and Firestore transactions against the disposable local demo database, with no fake save callback. Atif's first database attempt exposed a harness startup race; the correction and original output are preserved.
+
+Earlier, **58 existing MDP unit checks passed**. Separately, the combined 43-method baseline/targeted record has latest outcomes **37 passed, 4 failed, 2 skipped**. These are distinct layers/runs, not a claim that every planned acceptance case passed. The two skipped security methods are blocker markers. Remaining issues include QR placeholders, a one-hour/30-minute reminder mismatch, and a club participant-count definition discrepancy.
+
+Person B's full attendance/offline/points acceptance journeys remain Not run as complete journeys. Local fixture tests do not establish login, deployed permissions, authentic QR/biometrics, sealed offline sync, points awards/reversals or suspicious-record processing. Some services are still missing in this app snapshot.
+
+## Apply to the Android project
+
+1. Use a separate checkout of [eunicetws/Group-K-Scpd-Tracker](https://github.com/eunicetws/Group-K-Scpd-Tracker) at commit `17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6`, or review compatibility with a later agreed snapshot.
+2. Compare/copy `overlay/app/src/androidTest/` into that checkout and `overlay/docs/qa/` into its `docs/qa/`. The Person A source files in this overlay are attributed imports with local harness repairs recorded in the review. ProfileContentTest and the three unit-test sources are existing MDP regression code.
+3. **Review/apply the small test-runner change** in [local-runner-build.patch](overlay/docs/qa/local-emulator/local-runner-build.patch). `overlay/app/build.gradle.kts` is a reference for comparison; preserve any unrelated changes in your checkout. This opt-in property selects LocalFirestoreTestRunner for local suites. Normal builds keep AndroidJUnitRunner.
+4. Run the supplied scripts from the **MDP checkout**, not this QA-only repository. Start the local Firestore service in one PowerShell terminal, then run the persistence and ConnectedUi groups separately in another. See the linked README.
+
+The v2 runner initialises demo Firebase before providers and does not delete an active FirebaseApp. Use v2/current sources rather than the earlier deletion-based setup. Application Kotlin behaviour and root Firebase configuration are unchanged. Local allow-all rules are test fixture infrastructure and must not be deployed as app security rules.
+
+## Ownership and provenance
+
+- Person B/Atif: attendance/offline/points/exception designs, readiness and new statistics/editor/local integration checks.
+- Person A/Sanjivan: imported 46-case plan and original test package; imported/repaired sources remain identifiable by manifests.
+- Five shared C12/O1/O2 designs propose Person A ownership, pending joint agreement. There are 87 combined acceptance designs across 39 IDs, not 87 automated passes.
+- Original MDP baseline, partner commit, raw outcomes and source hashes are in the evidence files. Historic local absolute paths are reproduction metadata, not paths the partner must create.
+- This is a working handover, not final coursework submission. Confirm the official deadline; Atif reports a possible extension to 14 December while the original partner package says 7 December.

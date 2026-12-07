@@ -1,0 +1,32 @@
+{
+  "recorded_date": "2026-11-30",
+  "source_commit": "e3e67e76c94188fc6664b941c5f84c66de912119",
+  "test_source_sha256": "6ffd1f2a87ebab1c48b1d1b18a19b0db68545f7f2e470f677a47815fe18b3cb2",
+  "transcript_sha256": "c5b6edb5e873a2af15f7292cfe897a80528b262837ccd79f253e7f8af94262ec",
+  "device": "Medium_Phone_API_37.0 / emulator-5554",
+  "scope": "Direct-hosted signed-out MainApp readiness, not full login or attendance/points UAT",
+  "summary": {
+    "executed": 2,
+    "passed": 1,
+    "failed": 1,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "id": "RDY-PB-01",
+      "class": "com.example.myapplication.PersonBReadinessTest",
+      "method": "scanTab_doesNotStopAtComingSoon",
+      "outcome": "Failed",
+      "actual": "Scan QR page coming soon is displayed.",
+      "defect": "PB-DEF-001"
+    },
+    {
+      "id": "RDY-PB-02",
+      "class": "com.example.myapplication.PersonBReadinessTest",
+      "method": "profileTab_opensProfileAndExplainsMissingLogin",
+      "outcome": "Passed",
+      "actual": "Connected Profile displays You are not logged in without a coming-soon placeholder."
+    }
+  ],
+  "duration_seconds": 13.196
+}

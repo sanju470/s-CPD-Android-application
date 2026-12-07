@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.EventStatisticsTest" tests="26" skipped="0" failures="0" errors="0" timestamp="2026-12-07T06:49:02.417Z" hostname="DESKTOP-ARFTRCL" time="0.058">
+  <properties/>
+  <testcase name="participants_areThoseMarkedAsAttended" classname="com.example.myapplication.EventStatisticsTest" time="0.002"/>
+  <testcase name="summarize_participantPieLeavesOutThoseWhoDidNotAttend" classname="com.example.myapplication.EventStatisticsTest" time="0.002"/>
+  <testcase name="summarize_nobody_isAllZero" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="readTimes_checkOutBeforeCheckIn_isNotAllowed" classname="com.example.myapplication.EventStatisticsTest" time="0.013"/>
+  <testcase name="search_findsByNameOrStudentId" classname="com.example.myapplication.EventStatisticsTest" time="0.011"/>
+  <testcase name="averageTimeOfDay_noTimes_isADash" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="averageTimeOfDay_ignoresWhichDayItIs" classname="com.example.myapplication.EventStatisticsTest" time="0.011"/>
+  <testcase name="readTimes_badCheckIn_saysSo" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_timesOfThoseWhoDidNotAttend_areIgnored" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="averageTimeOfDay_padsHoursAndMinutes" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_noTarget_hasNoTargetPercent" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="percent_roundsAndHandlesNothing" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="readTimes_badCheckOut_saysSo" classname="com.example.myapplication.EventStatisticsTest" time="0.002"/>
+  <testcase name="search_blankKeepsEveryone" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="sortedByName_ignoresCapitalLetters" classname="com.example.myapplication.EventStatisticsTest" time="0.002"/>
+  <testcase name="summarize_targetReachedCanBeOver100" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="readTimes_blankTimesAreNone" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_signUpsAndMemberPercent" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="formatForInput_isTheFormTimeFormat" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="formatTime_noTime_isADash" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="readTimes_readsBothTimes" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="summarize_pieBySchool" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <testcase name="summarize_participantsCountOnlyThoseWhoAttended" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_averageCheckInAndOut" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="readTimes_checkOutAtCheckIn_isAllowed" classname="com.example.myapplication.EventStatisticsTest" time="0.001"/>
+  <testcase name="formatTime_showsDayAndTime" classname="com.example.myapplication.EventStatisticsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

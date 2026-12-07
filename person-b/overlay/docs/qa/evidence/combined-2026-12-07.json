@@ -1,0 +1,417 @@
+{
+  "recorded_date": "2026-12-07",
+  "mdp_commit": "17f35ee",
+  "partner_branch": "Person-A",
+  "partner_commit": "4c2cdef",
+  "run_complete": true,
+  "transcript_sha256": "2a17318c4041a20e83e47c00b79c782fd193620ffebc182c6170680735455f06",
+  "reported_methods_completed": 43,
+  "summary": {
+    "Passed": 34,
+    "Failed": 7,
+    "Skipped": 2
+  },
+  "tests": [
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+      "method": "uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin",
+      "test_id": "UAT-S1-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+      "method": "uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin",
+      "test_id": "UAT-S1-03",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+      "test_id": "UAT-S2-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+      "test_id": "UAT-S2-02",
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: Failed: assertDoesNotExist.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Acoustic Night' (ignoreCase: false))\nNode found:\nNode #147 at (l=135.0, t=2031.0, r=945.0, b=3414.0)px\nFocused = 'false'\nText = '[Acoustic Night, Acoustic Night, M, Music Society, 5 Scpd, 5/20]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)\n\tat com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_02_filterByEventName_matchesCaseInsensitive(PersonAEventDiscoveryUatTest.kt:91)\n"
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+      "test_id": "UAT-S2-06",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+      "test_id": "UAT-S2-03",
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: Failed to inject touch input.\nReason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Computer Science Society' (ignoreCase: false))\nNodes found:\n1) Node #226 at (l=135.0, t=585.0, r=945.0, b=1968.0)px\nFocused = 'false'\nText = '[Robotics Workshop, Robotics Workshop, C, Computer Science Society, 5 Scpd, 5/20]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\n2) Node #310 at (l=74.0, t=1117.0, r=540.0, b=1164.0)px\nFocused = 'false'\nText = '[Computer Science Society]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 1 child, 7 siblings\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)\n\tat androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:402)\n\tat androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)\n\tat androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:60)\n\tat com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_03_filterByClub_showsOnlySelectedClubEvents(PersonAEventDiscoveryUatTest.kt:117)\n"
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+      "test_id": "UAT-S3-03",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+      "test_id": "UAT-S5-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+      "test_id": "UAT-S3-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+      "test_id": "UAT-S5-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+      "test_id": "UAT-S4-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+      "test_id": "UAT-S4-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+      "test_id": "UAT-S3-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly",
+      "test_id": "UAT-C10-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+      "test_id": "UAT-C2-02",
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false) is not displayed!\n\tat androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)\n\tat com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)\n"
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_01_validSubmission_showsPendingApprovalStatus",
+      "test_id": "UAT-C1-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit",
+      "test_id": "UAT-C1-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling",
+      "test_id": "UAT-C3-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_03_resubmitButton_invokesResubmitCallback",
+      "test_id": "UAT-C2-03",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit",
+      "test_id": "UAT-C1-03",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_01_clubEventsPage_displaysAllStatusGroups",
+      "test_id": "UAT-C2-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing",
+      "test_id": "UAT-C10-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_04_missingEpf_showsErrorAndBlocksSubmit",
+      "test_id": "UAT-C1-04",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAAccessControlUatTest",
+      "method": "uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession",
+      "test_id": "UAT-C9-02",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAAccessControlUatTest",
+      "method": "uat_C8_01_committeeEventView_hasNoApproveOrRejectControls",
+      "test_id": "UAT-C8-01",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAReminderUatTest",
+      "method": "uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders",
+      "test_id": "UAT-S13-03",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonAReminderUatTest",
+      "method": "uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent",
+      "test_id": "UAT-S13-01",
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)\n"
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonADeviceSecurityUatTest",
+      "method": "uat_S1_05_deviceEnrolment_blockedByMissingFeature",
+      "test_id": "UAT-S1-05",
+      "outcome": "Skipped",
+      "runner_status_code": -4,
+      "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): First-time device enrolment and 24-hour replacement lockout are not implemented in AuthManager.kt / functions/index.js.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_S1_05_deviceEnrolment_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:34)\n"
+    },
+    {
+      "group": "Person A",
+      "class": "com.example.myapplication.PersonADeviceSecurityUatTest",
+      "method": "uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature",
+      "test_id": "UAT-X1-01",
+      "outcome": "Skipped",
+      "runner_status_code": -4,
+      "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): Device enrolment signing keys and QR check-in are not yet implemented in s-CPD.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:26)\n"
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+      "test_id": null,
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)\n"
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "eventStatistics_showsViewsSignupsAndActualParticipants",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "clubStatistics_monthNavigationChangesEventCount",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "eventStatistics_emptyDataShowsZeroCounts",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "attendanceEditor_keepsDialogAndExplainsRejectedSave",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBReadinessTest",
+      "method": "profileTab_opensProfileAndExplainsMissingLogin",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBReadinessTest",
+      "method": "scanTab_doesNotStopAtComingSoon",
+      "test_id": null,
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px\nText = '[Check In Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)\n"
+    },
+    {
+      "group": "Person B",
+      "class": "com.example.myapplication.PersonBReadinessTest",
+      "method": "committeeAttendance_doesNotStopAtComingSoon",
+      "test_id": null,
+      "outcome": "Failed",
+      "runner_status_code": -2,
+      "failure": "java.lang.IllegalArgumentException: Invalid document reference. Document references must have an even number of segments, but clubs has 1\n\tat com.google.firebase.firestore.DocumentReference.forPath(DocumentReference.java:82)\n\tat com.google.firebase.firestore.CollectionReference.document(CollectionReference.java:104)\n\tat com.example.myapplication.ui.events.ClubEventDetailsPageKt$ClubEventReadOnlyPageFirebase$1$1.invokeSuspend(ClubEventDetailsPage.kt:451)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvm.kt:187)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)\n\tat kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)\n\tat kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)\n\tat kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)\n\tat kotlinx.coroutines.BuildersKt.launch(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)\n\tat kotlinx.coroutines.BuildersKt.launch$default(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)\n\tat androidx.compose.runtime.LaunchedEffectImpl.onRemembered(Effects.kt:279)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberList(RememberEventDispatcher.kt:256)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:228)\n\tat androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1133)\n\tat androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1160)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1299)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:672)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:639)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:125)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:2153)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:170)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:316)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:193)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2248)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:851)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread$lambda$0(AndroidSynchronization.android.kt:39)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:328)\n\tat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:328)\n\tat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2657)\n\tat android.os.Handler.handleCallback(Handler.java:1095)\n\tat android.os.Handler.dispatchMessageImpl(Handler.java:135)\n\tat android.os.Handler.dispatchMessage(Handler.java:125)\n\tat android.os.Looper.loopOnce(Looper.java:296)\n\tat android.os.Looper.loop(Looper.java:397)\n\tat android.app.ActivityThread.main(ActivityThread.java:9523)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)\n"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "sectionTitles_openTheirOwnSeeAll",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Existing MDP profile",
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "error",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Existing MDP profile",
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "loadingScreen",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Existing MDP profile",
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "showsStudentDetails",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    },
+    {
+      "group": "Existing MDP profile",
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "noEventsYet",
+      "test_id": null,
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure": null
+    }
+  ],
+  "scope": "Controlled UI, rule/platform checks and direct-hosted readiness. Backend persistence/permissions/concurrency and full attendance/points workflows are not implied.",
+  "source_sha256": {
+    "PersonAAccessControlUatTest.kt": "36251a307cc6b759888ac13ebc1e76bfc2e61785c439403ea084f742a6c8d5da",
+    "PersonAAuthenticationUatTest.kt": "1c45078879dd78035014d26351bc12cc4a9d77c94583a6bbd16c93a15813487b",
+    "PersonABookingUatTest.kt": "31a37590d8305c28656450e2c99dfa601f7ea4f11cb0b092e6f376ad0a93f4ea",
+    "PersonADeviceSecurityUatTest.kt": "ade6b1af4e4710e9a50a34ff73b15400222a224d0f037fa101e18f8e17d4a094",
+    "PersonAEventDiscoveryUatTest.kt": "35b990dbbc247f2a46572d6e87339a8b664f54db7c30ed114db61978a0503bcd",
+    "PersonAEventLifecycleUatTest.kt": "53f28dfb114736635fea56220a607806ae4462c7bafbd1e9b0b43ff5a8845b46",
+    "PersonAReminderUatTest.kt": "36f695276e159b93fbb343e7a266e5b217ec95e5b331b6970311d19b9585846b",
+    "PersonAUatTestHelpers.kt": "8ffeda085893f974f47303d08cc0af2840fcd7143f58f8695fba11f876eb7da7",
+    "PersonBReadinessTest.kt": "5547ba1b1d63047ee464a32741e0f5fbcd75d20d38f6fe800faa21cd36b482f8",
+    "PersonBStatisticsAndAttendanceUiTest.kt": "a2b1977cbdfcd392d1a188907e869c1f860e08d402632ad5179c172b035f4b87",
+    "ProfileContentTest.kt": "f57d6c46e915eb4fff68b5104c0f667c87ab8bfb36edecc7ba2d597db4c685ce"
+  }
+}
