@@ -72,3 +72,8 @@ Status: **Open on this snapshot**. Ask MDP for the completed routes or a differe
 ## Retest: 7 December 2026
 
 App `17f35ee`. Student scan still shows Check In Coming soon. Committee attendance is now inside ApprovedEventPages rather than the global Scan tab; its Attendance footer still shows Attendance Coming soon. Both assertions remain failed. The committee fixture's missing clubId was repaired before the targeted confirmation; that earlier fixture exception is not an application defect. See [latest results](../partner-integration/latest-results-2026-12-07.md) and its linked transcripts. Status: Open on this snapshot.
+
+
+## Candidate retest: 9 December 2026
+
+Unmerged attendance-qr / b285e68 adds a projector demo but does not replace the normal routes. RDY-PB-01 still fails with Check In Coming soon; RDY-PB-03 still fails with Attendance Coming soon. RDY-PB-02 Profile passes. Status remains Open on the candidate as well as the unchanged main snapshot. [Completed evidence](../branch-tests/attendance-qr/execution-2026-12-09.md).

@@ -158,3 +158,8 @@ The first cold launch produced no method outcome and a startup ANR; the complete
 ## Firebase setup fix after Atif's manual run
 
 Atif's persistence run aborted with FirebaseApp was deleted before completed methods; his ConnectedUi run passed all three. The harness now uses opt-in early demo initialisation without deleting FirebaseApp. Both Windows PowerShell scripts were verified end to end afterward: **5 persistence passes and 3 connected-UI passes**, no failures/skips. See [full review](local-emulator/manual-run-review-2026-12-07.md). These repeat the same eight local checks; they are not additional unique UATs.
+
+
+## Unmerged QR candidate review: 9 December 2026
+
+Main remains 17f35ee. Unmerged attendance-qr / b285e68 was built and tested separately: **26 methods, 21 passed, 5 failed, 0 skipped**. All 18 developer helper checks and 2 projector UI checks passed; 3 SQA timing requirements and 2 attendance-entry readiness checks failed. Profile readiness passed. See [candidate execution and raw evidence](branch-tests/attendance-qr/execution-2026-12-09.md) and [both-repository review](repo-review-2026-12-09.md). Earlier main-based results remain historical; these are not 26 full UAT cases.

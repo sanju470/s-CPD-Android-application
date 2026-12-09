@@ -1,9 +1,11 @@
 {
-  "prepared_date": "2026-12-07",
+  "prepared_date": "2026-12-09",
   "branch": "person-b",
   "base_branch": "Person-A",
   "base_commit": "4c2cdef050370ab7a957721b66c40eda8179b035",
+  "previous_person_b_commit": "21c8726eacf3892efb3ca572816a63fc75ef3457",
   "mdp_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "candidate_commit": "b285e6819cd53a91f35850de7370d4e584985624",
   "files": [
     {
       "path": "person-b/.gitattributes",
@@ -11,14 +13,14 @@
       "sha256": "b72ceade12384513683f5d6fda5f71d971de6cf8bf607c864998f3204ebed450"
     },
     {
-      "path": "person-b/README.md",
-      "bytes": 4560,
-      "sha256": "eb75593eba4a418d85e196efe8a507c9ec5cd7a7fc4c03e49cf1fa79972cf6f9"
-    },
-    {
       "path": "person-b/account-free-sqa-working-package-2026-12-07-v2.zip",
       "bytes": 181647,
       "sha256": "77d93b881480ab2a42647f66138641900568a769fdba9e3a8116b1a07045482d"
+    },
+    {
+      "path": "person-b/account-free-sqa-working-package-2026-12-09-v3.zip",
+      "bytes": 201992,
+      "sha256": "7d505c241d44b4e7f729891163918613786e780005b5aeb6a134af522b19d1b7"
     },
     {
       "path": "person-b/overlay/app/build.gradle.kts",
@@ -119,6 +121,31 @@
       "path": "person-b/overlay/docs/qa/archive/person-b-test-plan-2026-11-30.md",
       "bytes": 44819,
       "sha256": "dcbc0e56bad048b4a021c124c83416246f6d1927d59e87ccc771c9acacf44b0d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/branch-tests/attendance-qr/execution-2026-12-09.md",
+      "bytes": 7534,
+      "sha256": "1486f822e2f35b0ff61f67976bd317bc5e87fd9a755d3793cd86ed075327682d"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/branch-tests/attendance-qr/PersonBQrBranchTest.kt",
+      "bytes": 4007,
+      "sha256": "df1f79ee0b96584134bd0c73cb8b0a5bae6847cce50bebfc015114b63ff94a07"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/branch-tests/attendance-qr/README.md",
+      "bytes": 2808,
+      "sha256": "bbafeade7aa3cda474363382bd70abf60b3ad6aa1e9fea2413ebfa76fb28b5dc"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/branch-tests/attendance-qr/run-qr-candidate-checks.ps1",
+      "bytes": 2725,
+      "sha256": "7176b1e9c877f9e76f9633aa7077200d81eed8eae74e33af358339f52fb2b266"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/branch-tests/attendance-qr/test-plan.md",
+      "bytes": 3392,
+      "sha256": "50648701b1729ae07c57c149682922b665b6d8686571cbcadb66f01cd60925e0"
     },
     {
       "path": "person-b/overlay/docs/qa/evidence/account-free-2026-12-07-TEST-com.example.myapplication.ClubStatisticsTest.xml",
@@ -261,6 +288,21 @@
       "sha256": "256e7527d2415505ffdaebf1511e088805c3bb204d906c2f614aacbb64c26bc8"
     },
     {
+      "path": "person-b/overlay/docs/qa/evidence/qr-candidate-2026-12-09.json",
+      "bytes": 10583,
+      "sha256": "78bf5cc32782e450a21375b6ac3c4af52a40f91f65103d0fe46aad252cf3d729"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/qr-candidate-20261209-185242-instrumentation.txt",
+      "bytes": 52354,
+      "sha256": "1017af51f04583826823216252cb021033806fe8414d8ea4ce08ff37ce2509b7"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/evidence/qr-reference-vectors-2026-12-09.json",
+      "bytes": 472,
+      "sha256": "40e1dbb9bd308bf7fbdc2269760fe7b9e0dfe1bfb26c3b014b36584298939eb1"
+    },
+    {
       "path": "person-b/overlay/docs/qa/evidence/readiness-2026-11-30-instrumentation.txt",
       "bytes": 3685,
       "sha256": "c5b6edb5e873a2af15f7292cfe897a80528b262837ccd79f253e7f8af94262ec"
@@ -307,8 +349,8 @@
     },
     {
       "path": "person-b/overlay/docs/qa/execution-record.md",
-      "bytes": 12836,
-      "sha256": "45656d56e67981e8d6dbd55ddea1b19cf7dbfcd9cb0213dac58a76ad7c83c244"
+      "bytes": 13425,
+      "sha256": "11f20441147618d0efbf6a6fcfd8b71f62e878347b5660c68e225b530e6c4ef1"
     },
     {
       "path": "person-b/overlay/docs/qa/failures/INT-DEF-002-reminder-timing.md",
@@ -317,18 +359,23 @@
     },
     {
       "path": "person-b/overlay/docs/qa/failures/PB-DEF-001-scan-placeholder.md",
-      "bytes": 5243,
-      "sha256": "fe411f2642ceeda8054738be71a86685868911e1985d7694a40b7a99edb8efd6"
+      "bytes": 5663,
+      "sha256": "2e23b94d9039ca28569c41df2d4423352d9425fb165f18db542ad5ed4621f5b9"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/failures/PB-DEF-003-qr-rotation-candidate.md",
+      "bytes": 871,
+      "sha256": "afba23e7a8f89bd7a732f2af599bacb692e9b32059d43ee6afcca07a45cb5bc0"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/failures/PB-DEF-004-qr-validity-candidate.md",
+      "bytes": 1039,
+      "sha256": "dc9b5b41bf1b3521585b1611346ec6d9bdaf45c908dc07f35d7fcc7892da9b2d"
     },
     {
       "path": "person-b/overlay/docs/qa/failures/PB-OBS-002-club-participant-metric.md",
       "bytes": 1221,
       "sha256": "a5fdbe68a29627537dc88726f35acd921b5ff208529f9d49c06910028323e9bf"
-    },
-    {
-      "path": "person-b/overlay/docs/qa/local-emulator/README.md",
-      "bytes": 3709,
-      "sha256": "3deaa824b2b8ccf8538435f86e368b79eaa91dfb505f8130f06cf0ad9e2a69ca"
     },
     {
       "path": "person-b/overlay/docs/qa/local-emulator/firebase.json",
@@ -349,6 +396,11 @@
       "path": "person-b/overlay/docs/qa/local-emulator/manual-run-review-2026-12-07.md",
       "bytes": 3839,
       "sha256": "b31684f7cbafb1a4426c05d9f81b3d28edad274f2d820db525990fcc3b043674"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/local-emulator/README.md",
+      "bytes": 3709,
+      "sha256": "3deaa824b2b8ccf8538435f86e368b79eaa91dfb505f8130f06cf0ad9e2a69ca"
     },
     {
       "path": "person-b/overlay/docs/qa/local-emulator/results-2026-12-07.md",
@@ -372,13 +424,8 @@
     },
     {
       "path": "person-b/overlay/docs/qa/local-emulator/what-you-do-next.md",
-      "bytes": 3021,
-      "sha256": "bc43111d628d061c005754bb59d68dbf240bc7114622f5c435cd09ffdda61641"
-    },
-    {
-      "path": "person-b/overlay/docs/qa/partner-integration/HANDOVER-2026-12-07.md",
-      "bytes": 3963,
-      "sha256": "216e5033181f4c0cba9d6aeb0a1743cb4a9a53ddd41398aa40aabe32e0ae1d77"
+      "bytes": 3541,
+      "sha256": "a03e116674723262562539df7448a9c4fa0e8a3c87160ce703d38095a0fd47ac"
     },
     {
       "path": "person-b/overlay/docs/qa/partner-integration/combined-execution-2026-12-07.md",
@@ -396,6 +443,11 @@
       "sha256": "8894dd763500ce6813b679b7c7883ac162761df8832cf66d0faf43c77fec102e"
     },
     {
+      "path": "person-b/overlay/docs/qa/partner-integration/HANDOVER-2026-12-07.md",
+      "bytes": 4698,
+      "sha256": "a437afd4dc6672e0f2d2a141817c99debe6eb389e4ec3f0fc293a18d1287a891"
+    },
+    {
       "path": "person-b/overlay/docs/qa/partner-integration/import-manifest-2026-12-07.json",
       "bytes": 1456,
       "sha256": "35bd2e81ec56d4a1eb0df289756bbb2acdb4f1ae1f42236a20052350493d9a71"
@@ -409,6 +461,11 @@
       "path": "person-b/overlay/docs/qa/partner-integration/message-to-partner-2026-12-07.txt",
       "bytes": 1260,
       "sha256": "a660e46e94bd32251437f3a1a21decd75e5b1fb6696c713e6666a0d9a1c1a186"
+    },
+    {
+      "path": "person-b/overlay/docs/qa/partner-integration/message-to-partner-2026-12-09.txt",
+      "bytes": 1149,
+      "sha256": "175eb3e7e5c9904fa270756922e1c94760399a1064a1718d34d76be8f95315e3"
     },
     {
       "path": "person-b/overlay/docs/qa/partner-integration/partner-original/03-person-a-traceability-matrix.csv",
@@ -447,13 +504,13 @@
     },
     {
       "path": "person-b/overlay/docs/qa/person-b-test-cases.json",
-      "bytes": 37799,
-      "sha256": "aa3c8ce4d727cf33a7d7f0f71af59266715b6fad94518135647a4e57d8e42e95"
+      "bytes": 39157,
+      "sha256": "8aefa368dc021f4316172632dff596b8836ace35919ee1041506fe83fea551a5"
     },
     {
       "path": "person-b/overlay/docs/qa/person-b-test-plan.md",
-      "bytes": 45911,
-      "sha256": "fa5058b2fe224c5bc75c17cc264a53f94ca547f0f5e92759c499fc0f5db99368"
+      "bytes": 46289,
+      "sha256": "db5100e021e9f5a0531bd5385d161a0aa58b1fff2d27bafa51f962f01f756548"
     },
     {
       "path": "person-b/overlay/docs/qa/repo-review-2026-12-06.md",
@@ -461,9 +518,19 @@
       "sha256": "486e3016f5c1065a045d60144e10c9b01328c774189c9c06b0f07f2f369432b4"
     },
     {
+      "path": "person-b/overlay/docs/qa/repo-review-2026-12-09.md",
+      "bytes": 4167,
+      "sha256": "603cf64c3888876b6d23819459eda0dba4afb9f34aed31a8c50f4718aa29b3bf"
+    },
+    {
       "path": "person-b/overlay/docs/qa/requirements-change-note-2026-11-30.md",
       "bytes": 4185,
       "sha256": "dcdd242c0f894c4927e3bea9c0cec990e8784370c17cc2a779c955d4d58ea36b"
+    },
+    {
+      "path": "person-b/README.md",
+      "bytes": 5638,
+      "sha256": "916aa00733c6fbb05c85776249c5a5910bcead1ac1693ffba4cba61dc36956d4"
     }
   ]
 }

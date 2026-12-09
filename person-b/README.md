@@ -1,6 +1,17 @@
 # Person B — Atif's testing and handover
 
-Updated 7 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+Updated 9 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+
+## Latest review: 9 December
+
+MDP main and partner Person-A are unchanged. MDP now has an **unmerged attendance-qr prototype** at b285e68. We built/tested it separately: **26 methods, 21 passed / 5 failed**. Its projector controls work, but 15-second slots/previous-slot grace differ from the unchanged 10-second requirements. The normal student/committee attendance routes still show Coming soon.
+
+- [Both-repository review](overlay/docs/qa/repo-review-2026-12-09.md)
+- [Candidate execution and raw evidence](overlay/docs/qa/branch-tests/attendance-qr/execution-2026-12-09.md)
+- [Candidate-only test instructions](overlay/docs/qa/branch-tests/attendance-qr/README.md)
+- [Latest v3 working archive](account-free-sqa-working-package-2026-12-09-v3.zip)
+
+Keep the candidate-only test under docs when using main; main lacks its APIs. Use a separate candidate checkout and preserve that checkout's ZXing dependency. Earlier 8 local integration passes, 58 unit passes and the 43-method results below retain their original dates/scopes and were not rerun on the candidate.
 
 ## Start here
 

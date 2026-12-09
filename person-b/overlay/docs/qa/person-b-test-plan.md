@@ -1,6 +1,8 @@
 # Person B: lecture-format UAT plan
 
-Owner: Atif. Updated **7 December 2026**. Working source for the shared test-plan PDF; not the final submission.
+Owner: Atif. Updated **9 December 2026**. Working source for the shared test-plan PDF; not the final submission.
+
+Latest review: [9 December, both repositories](repo-review-2026-12-09.md). Main remains 17f35ee; a separate unmerged attendance-qr candidate b285e68 was tested (21 passed / 5 failed across 26 methods). C4/X2 timing checks failed; projector controls passed; normal attendance entry points remain placeholders. These are supplementary checks, not complete acceptance journeys.
 
 ## Format and baseline
 

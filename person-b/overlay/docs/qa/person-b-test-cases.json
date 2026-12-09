@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "source_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
   "template_source": "Lecture 05, printed slide 38 / PDF page 41",
   "fixture_state": "Proposed non-production test data; accounts, real identifiers, sealed tokens, clocks and reset operations not supplied yet.",
@@ -324,7 +324,8 @@
       "expected_result": "QR is full-screen, high-contrast and rotates every 10 seconds within the agreed tolerance.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": "UAT-C4-01",
-      "note": null
+      "note": null,
+      "candidate_partial_evidence": "QR-PB-C4-01 failed: unchanged QR at 10-second boundary; actual rotation 15 seconds. Not a complete projector UAT."
     },
     {
       "id": "UAT-C4-02",
@@ -358,7 +359,8 @@
       "expected_result": "The QR keeps refreshing offline for the prepared event.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": "UAT-C5-01",
-      "note": null
+      "note": null,
+      "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked."
     },
     {
       "id": "UAT-C5-02",
@@ -374,7 +376,8 @@
       "expected_result": "Connect once to prepare this event is shown; the session is not presented as ready.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": "UAT-C5-02",
-      "note": null
+      "note": null,
+      "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked."
     },
     {
       "id": "UAT-C6-01",
@@ -477,7 +480,8 @@
       "expected_result": "Token is rejected and no valid attendance/award is created.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": "UAT-X2-01",
-      "note": "Expiry alone does not prove a fresh remote image relay can never succeed. Keep this limitation explicit."
+      "note": "Expiry alone does not prove a fresh remote image relay can never succeed. Keep this limitation explicit.",
+      "candidate_partial_evidence": "QR-PB-X2-01/02 failed local expiry boundaries at 10.001 and 29.999 seconds. Biometric/real replay/deployed validation untested."
     },
     {
       "id": "UAT-X2-02",
@@ -494,7 +498,8 @@
       "expected_result": "Record is rejected because the QR is no longer valid after the biometric check; no accepted check-in.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": null,
-      "note": null
+      "note": null,
+      "candidate_partial_evidence": "QR-PB-X2-01/02 failed local expiry boundaries at 10.001 and 29.999 seconds. Biometric/real replay/deployed validation untested."
     },
     {
       "id": "UAT-X3-01",
@@ -580,7 +585,8 @@
       "expected_result": "The middle button displays the rotating QR; open eligible scans can record attendance; scans while closed record nothing.",
       "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
       "legacy_id": null,
-      "note": "New attendance story assigned provisionally to Person B by feature ownership; confirm with partner."
+      "note": "New attendance story assigned provisionally to Person B by feature ownership; confirm with partner.",
+      "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked."
     },
     {
       "id": "UAT-O3-01",
@@ -619,5 +625,12 @@
   ],
   "previous_source_commit": "e3e67e76c94188fc6664b941c5f84c66de912119",
   "requirements_note": "User Stories and architecture unchanged from e3e67e76c94188fc6664b941c5f84c66de912119; all 36 UAT actual results remain Not run.",
-  "partial_component_evidence": "partner-integration/latest-results-2026-12-07.md and local-emulator/results-2026-12-07.md; full acceptance cases remain Not run"
+  "partial_component_evidence": "partner-integration/latest-results-2026-12-07.md and local-emulator/results-2026-12-07.md; full acceptance cases remain Not run",
+  "candidate_review": {
+    "branch": "attendance-qr",
+    "commit": "b285e6819cd53a91f35850de7370d4e584985624",
+    "review": "repo-review-2026-12-09.md",
+    "execution": "branch-tests/attendance-qr/execution-2026-12-09.md",
+    "note": "Separate unmerged prototype; source_commit remains the unchanged main baseline; full UAT cases are not completed."
+  }
 }

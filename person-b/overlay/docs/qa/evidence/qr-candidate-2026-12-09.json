@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-09",
+  "baseline_main_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "candidate_branch": "attendance-qr",
+  "candidate_commit": "b285e6819cd53a91f35850de7370d4e584985624",
+  "candidate_is_unmerged": true,
+  "build": "Succeeded, 4m 36s (first isolated build); second runner build up-to-date 8s",
+  "run_seconds": 72.684,
+  "run_complete": true,
+  "counts": {
+    "Passed": 21,
+    "Failed": 5
+  },
+  "transcript": "qr-candidate-20261209-185242-instrumentation.txt",
+  "transcript_sha256": "1017af51f04583826823216252cb021033806fe8414d8ea4ce08ff37ce2509b7",
+  "source_inventory": [
+    {
+      "path": "app/src/main/java/com/example/myapplication/attendance/AttendanceToken.kt",
+      "sha256": "38ae488842d5e3b305544ac1978385fa1417c600349efc11397174d907e07e88"
+    },
+    {
+      "path": "app/src/main/java/com/example/myapplication/attendance/QrPayload.kt",
+      "sha256": "6f657825b10eb3108920b83f1e35d85c690f09ea7741599dd85505820fa4b214"
+    },
+    {
+      "path": "app/src/main/java/com/example/myapplication/ui/attendance/ProjectorPage.kt",
+      "sha256": "719f3df8cca84afa04c7f5b0022f6387318f5a7ab61f18c359ccb8c8302ad76e"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/attendance/AttendanceTokenTest.kt",
+      "sha256": "ce3371f4d9ad2af0536458667decd4fde16f86e19df59e0945ba667eb89c6b7a"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBQrBranchTest.kt",
+      "sha256": "df1f79ee0b96584134bd0c73cb8b0a5bae6847cce50bebfc015114b63ff94a07"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBReadinessTest.kt",
+      "sha256": "2f71a29080888d5dc8fc4ab92d54157a34247cc4ca5f6cbb4665260553106101"
+    }
+  ],
+  "tests": [
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "isValidNow_acceptsCurrentAndPreviousSlotOnly",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "payload_roundTrips",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "projectorDisplay_secondsLeftStaysBetween1And15",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "parse_rejectsAnythingThatIsNotOurQr",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "isValid_requiresTheExactSlot",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "typedCode_ignoresCaseSpacesAndHyphens",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "wrongOrEmptyCode_isRejected",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "formatForDisplay_groupsInFours",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "knownAnswers_matchAnIndependentImplementation",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "code_hasTheRightLengthAndOnlyAlphabetChars",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "blankSecret_isRefused",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "projectorDisplay_codeChangesWhenTheSlotChanges",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "alphabet_has32DistinctCharsWithoutLookAlikes",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "anyChangeOfInput_changesTheCode",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "slots_changeEvery15Seconds",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "sameInputs_giveTheSameCode",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "generatedSecrets_are64HexCharsAndDiffer",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.attendance.AttendanceTokenTest",
+      "method": "projectorDisplay_scannedPayloadVerifies",
+      "group": "Existing MDP token",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBQrBranchTest",
+      "method": "previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld",
+      "group": "SQA QR candidate",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: X2: the original code is 29.999 seconds old\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat com.example.myapplication.PersonBQrBranchTest.previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld(PersonBQrBranchTest.kt:44)\n"
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBQrBranchTest",
+      "method": "projector_rotatesAtRequiredTenSecondBoundary",
+      "group": "SQA QR candidate",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: C4 requires a new QR every 10 seconds. Actual: SCPD1:qa-candidate-event:IN:200:S7GYEK3W\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failEquals(Assert.java:187)\n\tat org.junit.Assert.assertNotEquals(Assert.java:163)\n\tat com.example.myapplication.PersonBQrBranchTest.projector_rotatesAtRequiredTenSecondBoundary(PersonBQrBranchTest.kt:29)\n"
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBQrBranchTest",
+      "method": "backupCode_isHiddenUntilRequestedAndCanBeHiddenAgain",
+      "group": "SQA QR candidate",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBQrBranchTest",
+      "method": "switchingToCheckout_hidesBackupAndShowsCheckoutHeading",
+      "group": "SQA QR candidate",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBQrBranchTest",
+      "method": "token_isRejectedAfterTenSecondValidityLimit",
+      "group": "SQA QR candidate",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: X2: verification after 10 seconds must reject the original code\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat com.example.myapplication.PersonBQrBranchTest.token_isRejectedAfterTenSecondValidityLimit(PersonBQrBranchTest.kt:37)\n"
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "profileTab_opensProfileAndExplainsMissingLogin",
+      "group": "SQA readiness",
+      "outcome": "Passed",
+      "failure": null
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "scanTab_doesNotStopAtComingSoon",
+      "group": "SQA readiness",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #193 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px\nText = '[Check In Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)\n"
+    },
+    {
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "committeeAttendance_doesNotStopAtComingSoon",
+      "group": "SQA readiness",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #350 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px\nText = '[Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:75)\n"
+    }
+  ],
+  "scope": "Direct-hosted projector/readiness and local token/payload helpers. No account, biometric API, deployed verifier, offline sync or points processing represented."
+}

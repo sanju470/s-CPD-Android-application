@@ -19,3 +19,8 @@ Genuine QR/biometric checks; opening/closing rotating QR sessions; offline seale
 Suggested message to MDP (copy/send yourself):
 
 > We have completed local attendance save/reload and connected-screen validation tests without supplied accounts. On 17f35ee the student Check In and committee Attendance routes still show Coming soon. Please identify the build/commit with QR/session/offline/points processing, and confirm whether club statistics participants means bookings or actual attended students. If deployed accounts are unavailable, can we agree on a seeded local emulator setup for the implemented services?
+
+
+## New QR prototype: 9 December 2026
+
+The existing local database/screen tests remain useful on unchanged main. For the new unmerged QR prototype, [additional account-free checks now exist](../branch-tests/attendance-qr/README.md). The completed run has 21 passes / 5 failures: local QR timing differs from the current 10-second requirement and normal attendance routes remain incomplete. Keep those branch-specific tests separate; read [the repository review](../repo-review-2026-12-09.md) before applying them.
