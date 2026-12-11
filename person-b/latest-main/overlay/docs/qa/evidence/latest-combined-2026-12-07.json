@@ -1,0 +1,782 @@
+{
+  "date": "2026-12-07",
+  "mdp_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "partner_commit": "4c2cdef",
+  "counts": {
+    "Passed": 37,
+    "Failed": 4,
+    "Skipped": 2
+  },
+  "interpretation": "Latest result per method from one completed baseline and two targeted retests; not a fresh all-green full-suite run. Test-source hashes differ between runs as explained in review.",
+  "runs": [
+    {
+      "transcript": "combined-2026-12-07-retry-instrumentation.txt",
+      "sha256": "2a17318c4041a20e83e47c00b79c782fd193620ffebc182c6170680735455f06",
+      "summary": {
+        "Passed": 34,
+        "Failed": 7,
+        "Skipped": 2
+      },
+      "tests": [
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAAuthenticationUatTest",
+          "method": "uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAAuthenticationUatTest",
+          "method": "uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Failed: assertDoesNotExist.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Acoustic Night' (ignoreCase: false))\nNode found:\nNode #147 at (l=135.0, t=2031.0, r=945.0, b=3414.0)px\nFocused = 'false'\nText = '[Acoustic Night, Acoustic Night, M, Music Society, 5 Scpd, 5/20]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)\n\tat com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_02_filterByEventName_matchesCaseInsensitive(PersonAEventDiscoveryUatTest.kt:91)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Failed to inject touch input.\nReason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Computer Science Society' (ignoreCase: false))\nNodes found:\n1) Node #226 at (l=135.0, t=585.0, r=945.0, b=1968.0)px\nFocused = 'false'\nText = '[Robotics Workshop, Robotics Workshop, C, Computer Science Society, 5 Scpd, 5/20]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 2 siblings\n2) Node #310 at (l=74.0, t=1117.0, r=540.0, b=1164.0)px\nFocused = 'false'\nText = '[Computer Science Society]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 1 child, 7 siblings\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)\n\tat androidx.compose.ui.test.ActionsKt.performTouchInput(Actions.kt:402)\n\tat androidx.compose.ui.test.AndroidActions.performClickImpl(Actions.android.kt:23)\n\tat androidx.compose.ui.test.ActionsKt.performClick(Actions.kt:60)\n\tat com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_03_filterByClub_showsOnlySelectedClubEvents(PersonAEventDiscoveryUatTest.kt:117)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonABookingUatTest",
+          "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false) is not displayed!\n\tat androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)\n\tat com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C1_01_validSubmission_showsPendingApprovalStatus",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C2_03_resubmitButton_invokesResubmitCallback",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C2_01_clubEventsPage_displaysAllStatusGroups",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C1_04_missingEpf_showsErrorAndBlocksSubmit",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAAccessControlUatTest",
+          "method": "uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAAccessControlUatTest",
+          "method": "uat_C8_01_committeeEventView_hasNoApproveOrRejectControls",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAReminderUatTest",
+          "method": "uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAReminderUatTest",
+          "method": "uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonADeviceSecurityUatTest",
+          "method": "uat_S1_05_deviceEnrolment_blockedByMissingFeature",
+          "outcome": "Skipped",
+          "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): First-time device enrolment and 24-hour replacement lockout are not implemented in AuthManager.kt / functions/index.js.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_S1_05_deviceEnrolment_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:34)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonADeviceSecurityUatTest",
+          "method": "uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature",
+          "outcome": "Skipped",
+          "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): Device enrolment signing keys and QR check-in are not yet implemented in s-CPD.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:26)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "eventStatistics_showsViewsSignupsAndActualParticipants",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "clubStatistics_monthNavigationChangesEventCount",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "eventStatistics_emptyDataShowsZeroCounts",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+          "method": "attendanceEditor_keepsDialogAndExplainsRejectedSave",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBReadinessTest",
+          "method": "profileTab_opensProfileAndExplainsMissingLogin",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBReadinessTest",
+          "method": "scanTab_doesNotStopAtComingSoon",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px\nText = '[Check In Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBReadinessTest",
+          "method": "committeeAttendance_doesNotStopAtComingSoon",
+          "outcome": "Failed",
+          "failure": "java.lang.IllegalArgumentException: Invalid document reference. Document references must have an even number of segments, but clubs has 1\n\tat com.google.firebase.firestore.DocumentReference.forPath(DocumentReference.java:82)\n\tat com.google.firebase.firestore.CollectionReference.document(CollectionReference.java:104)\n\tat com.example.myapplication.ui.events.ClubEventDetailsPageKt$ClubEventReadOnlyPageFirebase$1$1.invokeSuspend(ClubEventDetailsPage.kt:451)\n\tat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\n\tat androidx.compose.ui.test.ApplyingContinuationInterceptor$SendApplyContinuation.resumeWith(ApplyingContinuationInterceptor.kt:52)\n\tat androidx.compose.ui.test.FrameDeferringContinuationInterceptor$FrameDeferredContinuation.resumeWith(FrameDeferringContinuationInterceptor.jvm.kt:187)\n\tat kotlinx.coroutines.internal.DispatchedContinuationKt.resumeCancellableWith(DispatchedContinuation.kt:279)\n\tat kotlinx.coroutines.intrinsics.CancellableKt.startCoroutineCancellable(Cancellable.kt:26)\n\tat kotlinx.coroutines.CoroutineStart.invoke(CoroutineStart.kt:358)\n\tat kotlinx.coroutines.AbstractCoroutine.start(AbstractCoroutine.kt:134)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch(Builders.common.kt:53)\n\tat kotlinx.coroutines.BuildersKt.launch(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)\n\tat kotlinx.coroutines.BuildersKt__Builders_commonKt.launch$default(Builders.common.kt:44)\n\tat kotlinx.coroutines.BuildersKt.launch$default(dex-id-24b7de4a301104358d0e406bd61a622e91e6714a:1)\n\tat androidx.compose.runtime.LaunchedEffectImpl.onRemembered(Effects.kt:279)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberList(RememberEventDispatcher.kt:256)\n\tat androidx.compose.runtime.internal.RememberEventDispatcher.dispatchRememberObservers(RememberEventDispatcher.kt:228)\n\tat androidx.compose.runtime.CompositionImpl.applyChangesInLocked(Composition.kt:1133)\n\tat androidx.compose.runtime.CompositionImpl.applyChanges(Composition.kt:1160)\n\tat androidx.compose.runtime.Recomposer.composeInitial$runtime(Recomposer.kt:1299)\n\tat androidx.compose.runtime.CompositionImpl.composeInitial(Composition.kt:672)\n\tat androidx.compose.runtime.CompositionImpl.setContent(Composition.kt:639)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:125)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.AndroidComposeView.setOnViewTreeOwnersAvailable(AndroidComposeView.android.kt:2153)\n\tat androidx.compose.ui.platform.WrappedComposition.setContent(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.WrappedComposition.onStateChanged(Wrapper.android.kt:170)\n\tat androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.jvm.kt:316)\n\tat androidx.lifecycle.LifecycleRegistry.addObserver(LifecycleRegistry.jvm.kt:193)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:123)\n\tat androidx.compose.ui.platform.WrappedComposition$setContent$1.invoke(Wrapper.android.kt:116)\n\tat androidx.compose.ui.platform.AndroidComposeView.onAttachedToWindow(AndroidComposeView.android.kt:2248)\n\tat android.view.View.dispatchAttachedToWindow(View.java:23535)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3627)\n\tat android.view.ViewGroup.dispatchAttachedToWindow(ViewGroup.java:3634)\n\tat android.view.ViewGroup.addViewInner(ViewGroup.java:5467)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5253)\n\tat android.view.ViewGroup.addView(ViewGroup.java:5225)\n\tat com.android.internal.policy.PhoneWindow.setContentView(PhoneWindow.java:609)\n\tat android.app.Activity.setContentView(Activity.java:3998)\n\tat androidx.activity.ComponentActivity.setContentView(ComponentActivity.kt:419)\n\tat androidx.activity.compose.ComponentActivityKt.setContent(ComponentActivity.kt:72)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.setContent$lambda$2(ComposeUiTest.android.kt:851)\n\tat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt.runOnUiThread$lambda$0(AndroidSynchronization.android.kt:39)\n\tat androidx.compose.ui.test.AndroidSynchronization_androidKt$$ExternalSyntheticLambda0.call(D8$$SyntheticClass:0)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:328)\n\tat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:328)\n\tat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2657)\n\tat android.os.Handler.handleCallback(Handler.java:1095)\n\tat android.os.Handler.dispatchMessageImpl(Handler.java:135)\n\tat android.os.Handler.dispatchMessage(Handler.java:125)\n\tat android.os.Looper.loopOnce(Looper.java:296)\n\tat android.os.Looper.loop(Looper.java:397)\n\tat android.app.ActivityThread.main(ActivityThread.java:9523)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)\n",
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Existing MDP profile",
+          "class_name": "com.example.myapplication.ProfileContentTest",
+          "method": "sectionTitles_openTheirOwnSeeAll",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Existing MDP profile",
+          "class_name": "com.example.myapplication.ProfileContentTest",
+          "method": "error",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Existing MDP profile",
+          "class_name": "com.example.myapplication.ProfileContentTest",
+          "method": "loadingScreen",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Existing MDP profile",
+          "class_name": "com.example.myapplication.ProfileContentTest",
+          "method": "showsStudentDetails",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        },
+        {
+          "group": "Existing MDP profile",
+          "class_name": "com.example.myapplication.ProfileContentTest",
+          "method": "noEventsYet",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+        }
+      ]
+    },
+    {
+      "transcript": "targeted-2026-12-07-instrumentation.txt",
+      "sha256": "3d1d57a409e13b2ace50c63db839bf617be3a843f83dc81a0d004f4dbcc44253",
+      "summary": {
+        "Passed": 3,
+        "Failed": 2
+      },
+      "tests": [
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "targeted-2026-12-07-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+          "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "targeted-2026-12-07-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Action performScrollTo() failed.\nReason: Expected exactly '1' node but could not find any node that satisfies: (Text + InputText + EditableText contains 'Comment from admin: Insufficient venue safety details' (ignoreCase: false))\n\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)\n\tat androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)\n\tat androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:81)\n\tat com.example.myapplication.PersonAEventLifecycleUatTest.uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption(PersonAEventLifecycleUatTest.kt:220)\n",
+          "evidence": "targeted-2026-12-07-instrumentation.txt"
+        },
+        {
+          "group": "Person B",
+          "class_name": "com.example.myapplication.PersonBReadinessTest",
+          "method": "committeeAttendance_doesNotStopAtComingSoon",
+          "outcome": "Failed",
+          "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #468 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px\nText = '[Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:75)\n",
+          "evidence": "targeted-2026-12-07-instrumentation.txt"
+        },
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAReminderUatTest",
+          "method": "uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "targeted-2026-12-07-instrumentation.txt"
+        }
+      ]
+    },
+    {
+      "transcript": "rejection-retest-2026-12-07-instrumentation.txt",
+      "sha256": "a710349f860578e3311cc501ecbdb4717e3550e1cfacae06cd3c7e369759b7c2",
+      "summary": {
+        "Passed": 1
+      },
+      "tests": [
+        {
+          "group": "Person A",
+          "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+          "method": "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+          "outcome": "Passed",
+          "failure": null,
+          "evidence": "rejection-retest-2026-12-07-instrumentation.txt"
+        }
+      ]
+    }
+  ],
+  "latest_tests": [
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAAuthenticationUatTest",
+      "method": "uat_S1_02_emptyEmail_showsErrorAndStaysOnLogin",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAAuthenticationUatTest",
+      "method": "uat_S1_03_emptyPassword_showsErrorAndStaysOnLogin",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "targeted-2026-12-07-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+      "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "targeted-2026-12-07-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonABookingUatTest",
+      "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C10_02_approvedEvent_hidesEditButtonAndAllowsCancelOnly",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_02_rejectedEvent_showsAdminReasonAndResubmitOption",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "rejection-retest-2026-12-07-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_01_validSubmission_showsPendingApprovalStatus",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_02_missingRequiredFields_highlightsErrorsAndBlocksSubmit",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C3_01_cancelApprovedEvent_requiresConfirmationBeforeCancelling",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_03_resubmitButton_invokesResubmitCallback",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_03_endTimeBeforeStartTime_showsErrorAndBlocksSubmit",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C2_01_clubEventsPage_displaysAllStatusGroups",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C10_01_pendingEvent_showsEditButtonAndAllowsEditing",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAEventLifecycleUatTest",
+      "method": "uat_C1_04_missingEpf_showsErrorAndBlocksSubmit",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAAccessControlUatTest",
+      "method": "uat_C9_02_sessionApi_treatsPermissionDeniedAsInvalidSession",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAAccessControlUatTest",
+      "method": "uat_C8_01_committeeEventView_hasNoApproveOrRejectControls",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAReminderUatTest",
+      "method": "uat_S13_03_cancelBooking_cancelsScheduledWorkManagerReminders",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "targeted-2026-12-07-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonAReminderUatTest",
+      "method": "uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: S13 requires a reminder 1 hour before start (8200000), but got: [10000000, 11800000]\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderRule_mustScheduleOneHourBeforeBookedEvent(PersonAReminderUatTest.kt:42)\n",
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonADeviceSecurityUatTest",
+      "method": "uat_S1_05_deviceEnrolment_blockedByMissingFeature",
+      "outcome": "Skipped",
+      "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): First-time device enrolment and 24-hour replacement lockout are not implemented in AuthManager.kt / functions/index.js.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_S1_05_deviceEnrolment_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:34)\n",
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person A",
+      "class_name": "com.example.myapplication.PersonADeviceSecurityUatTest",
+      "method": "uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature",
+      "outcome": "Skipped",
+      "failure": "org.junit.AssumptionViolatedException: BLOCKED (DISC-12 / RISK-03): Device enrolment signing keys and QR check-in are not yet implemented in s-CPD.\n\tat org.junit.Assume.assumeTrue(Assume.java:68)\n\tat com.example.myapplication.PersonADeviceSecurityUatTest.uat_X1_01_unregisteredPhoneCheckIn_blockedByMissingFeature(PersonADeviceSecurityUatTest.kt:26)\n",
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)\n",
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "eventStatistics_showsViewsSignupsAndActualParticipants",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "clubStatistics_monthNavigationChangesEventCount",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "eventStatistics_emptyDataShowsZeroCounts",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+      "method": "attendanceEditor_keepsDialogAndExplainsRejectedSave",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "profileTab_opensProfileAndExplainsMissingLogin",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "scanTab_doesNotStopAtComingSoon",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #3364 at (l=254.0, t=1356.0, r=827.0, b=1428.0)px\nText = '[Check In Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)\n",
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Person B",
+      "class_name": "com.example.myapplication.PersonBReadinessTest",
+      "method": "committeeAttendance_doesNotStopAtComingSoon",
+      "outcome": "Failed",
+      "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #468 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px\nText = '[Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:75)\n",
+      "evidence": "targeted-2026-12-07-instrumentation.txt"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class_name": "com.example.myapplication.ProfileContentTest",
+      "method": "sectionTitles_openTheirOwnSeeAll",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class_name": "com.example.myapplication.ProfileContentTest",
+      "method": "error",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class_name": "com.example.myapplication.ProfileContentTest",
+      "method": "loadingScreen",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class_name": "com.example.myapplication.ProfileContentTest",
+      "method": "showsStudentDetails",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    },
+    {
+      "group": "Existing MDP profile",
+      "class_name": "com.example.myapplication.ProfileContentTest",
+      "method": "noEventsYet",
+      "outcome": "Passed",
+      "failure": null,
+      "evidence": "combined-2026-12-07-retry-instrumentation.txt"
+    }
+  ],
+  "final_source_inventory": "final-source-inventory-2026-12-07.json"
+}

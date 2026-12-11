@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ClubStatisticsTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-12-11T12:27:39.468Z" hostname="DESKTOP-ARFTRCL" time="0.599">
+  <properties/>
+  <testcase name="eventWithNobody_hasZeroParticipants" classname="com.example.myapplication.ClubStatisticsTest" time="0.106"/>
+  <testcase name="summarize_bestAndWorstEvent" classname="com.example.myapplication.ClubStatisticsTest" time="0.078"/>
+  <testcase name="inMonth_sameMonthOfAnotherYear_isLeftOut" classname="com.example.myapplication.ClubStatisticsTest" time="0.015"/>
+  <testcase name="eventsWithNoResult_areLeftOut" classname="com.example.myapplication.ClubStatisticsTest" time="0.004"/>
+  <testcase name="summarize_totalsAndAverages" classname="com.example.myapplication.ClubStatisticsTest" time="0.004"/>
+  <testcase name="attendersWhoAreMembers_areCountedAsMembers" classname="com.example.myapplication.ClubStatisticsTest" time="0.057"/>
+  <testcase name="inYear_keepsEveryMonthOfThatYear" classname="com.example.myapplication.ClubStatisticsTest" time="0.024"/>
+  <testcase name="summarize_noEvents_isAllZero" classname="com.example.myapplication.ClubStatisticsTest" time="0.003"/>
+  <testcase name="formatAverage_keepsOneDecimal" classname="com.example.myapplication.ClubStatisticsTest" time="0.005"/>
+  <testcase name="participantsByActivityType_blankTypeIsOther" classname="com.example.myapplication.ClubStatisticsTest" time="0.045"/>
+  <testcase name="percent_withNothingToCompare_isZero" classname="com.example.myapplication.ClubStatisticsTest" time="0.002"/>
+  <testcase name="participantsByActivityType_addsUpEachType" classname="com.example.myapplication.ClubStatisticsTest" time="0.011"/>
+  <testcase name="percent_roundsToAWholeNumber" classname="com.example.myapplication.ClubStatisticsTest" time="0.001"/>
+  <testcase name="otherEventsParticipations_areNotCounted" classname="com.example.myapplication.ClubStatisticsTest" time="0.005"/>
+  <testcase name="summarize_oneEvent_isBothBestAndWorst" classname="com.example.myapplication.ClubStatisticsTest" time="0.008"/>
+  <testcase name="formatAverage_wholeNumberHasNoDecimal" classname="com.example.myapplication.ClubStatisticsTest" time="0.013"/>
+  <testcase name="formatAverage_roundsUpToAWholeNumber" classname="com.example.myapplication.ClubStatisticsTest" time="0.012"/>
+  <testcase name="summarize_membersAndNonMembersAddUpTo100" classname="com.example.myapplication.ClubStatisticsTest" time="0.003"/>
+  <testcase name="inMonth_keepsOnlyThatMonth" classname="com.example.myapplication.ClubStatisticsTest" time="0.003"/>
+  <testcase name="summarize_noParticipants_hasNoPercentages" classname="com.example.myapplication.ClubStatisticsTest" time="0.003"/>
+  <testcase name="everyoneWhoSignedUp_isCounted_attendedOrNot" classname="com.example.myapplication.ClubStatisticsTest" time="0.007"/>
+  <testcase name="participantsByActivityType_leavesOutTypesWithNobody" classname="com.example.myapplication.ClubStatisticsTest" time="0.004"/>
+  <testcase name="inMonth_isSoonestFirst" classname="com.example.myapplication.ClubStatisticsTest" time="0.002"/>
+  <testcase name="signUpsWhoAreNotMembers_areNotCountedAsMembers" classname="com.example.myapplication.ClubStatisticsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

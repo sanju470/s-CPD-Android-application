@@ -1,0 +1,55 @@
+{
+  "recorded_date": "2026-12-06",
+  "source_commit": "26f2d02c360112acab6b56e99910337faa9b4ca0",
+  "scope": "Component and direct-hosted account-free navigation readiness; no full attendance/points UAT result claimed.",
+  "device": "Medium_Phone_API_37.0 / emulator-5554",
+  "transcript_sha256": "a5f368c19ae0fe695c8a88ec1b5e8cb4b9ecb74da19b29c97ae42f41aff079ae",
+  "test_source_sha256": {
+    "ProfileContentTest.kt": "f57d6c46e915eb4fff68b5104c0f667c87ab8bfb36edecc7ba2d597db4c685ce",
+    "PersonBReadinessTest.kt": "43ede89e342f6fb3737f7bdb8a2e20b028edc5bdbbc68fb39b6b6d998226e6b8"
+  },
+  "summary": {
+    "executed": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tests": [
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "sectionTitles_openTheirOwnSeeAll",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure_first_line": null
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "error",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure_first_line": null
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "loadingScreen",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure_first_line": null
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "showsStudentDetails",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure_first_line": null
+    },
+    {
+      "class": "com.example.myapplication.ProfileContentTest",
+      "method": "noEventsYet",
+      "outcome": "Passed",
+      "runner_status_code": 0,
+      "failure_first_line": null
+    }
+  ],
+  "duration_seconds": 42.212
+}

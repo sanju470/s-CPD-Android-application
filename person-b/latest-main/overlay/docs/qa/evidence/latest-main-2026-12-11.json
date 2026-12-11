@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-11",
+  "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+  "assessment_snapshot": "Latest main requested by Atif; not an MDP-confirmed release candidate",
+  "local_run": {
+    "file": "latest-main-Local-20261211-203242-instrumentation.txt",
+    "sha256": "c0b72645c3d429c121d3ad6120155c814293519ceb71fd0023473742706c624c",
+    "counts": {
+      "Passed": 19,
+      "Failed": 3
+    },
+    "seconds": 78.659,
+    "tests": [
+      {
+        "class_name": "com.example.myapplication.PersonBReadinessTest",
+        "method": "profileTab_opensProfileAndExplainsMissingLogin",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBReadinessTest",
+        "method": "scanTab_doesNotStopAtComingSoon",
+        "outcome": "Failed",
+        "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #149 at (l=135.0, t=1356.0, r=946.0, b=1428.0)px\nText = '[Scan Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.scanTab_doesNotStopAtComingSoon(PersonBReadinessTest.kt:47)\n"
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBReadinessTest",
+        "method": "committeeAttendance_doesNotStopAtComingSoon",
+        "outcome": "Failed",
+        "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #298 at (l=209.0, t=1356.0, r=872.0, b=1428.0)px\nText = '[Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBReadinessTest.committeeAttendance_doesNotStopAtComingSoon(PersonBReadinessTest.kt:75)\n"
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+        "outcome": "Failed",
+        "failure": "java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.assertStat(PersonBStatisticsAndAttendanceUiTest.kt:52)\n\tat com.example.myapplication.PersonBStatisticsAndAttendanceUiTest.clubStatistics_countsAttendedStudentsRatherThanEverySignup(PersonBStatisticsAndAttendanceUiTest.kt:113)\n"
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "eventStatistics_showsViewsSignupsAndActualParticipants",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "clubStatistics_monthNavigationChangesEventCount",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "eventStatistics_emptyDataShowsZeroCounts",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "attendanceEditor_keepsDialogAndExplainsRejectedSave",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "newParticipant_createsIdentifiedAttendanceWithServerTimestamp",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "repeatedSave_hasOneRowAndReaderReturnsLatestCheckout",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "updateExistingBooking_persistsTimesAndPreservesMetadata",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "attendedCount_excludesOtherEventsAndUnattendedBookings",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "clearingCheckout_removesPreviouslyStoredTimestamp",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "validCheckout_persistsAndReloadsOnConnectedPage",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "checkoutBeforeCheckin_keepsEditorAndStoredCheckin",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "invalidCheckout_keepsEditorAndDoesNotWriteTimestamp",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.ProfileContentTest",
+        "method": "sectionTitles_openTheirOwnSeeAll",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.ProfileContentTest",
+        "method": "error",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.ProfileContentTest",
+        "method": "loadingScreen",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.ProfileContentTest",
+        "method": "showsStudentDetails",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.ProfileContentTest",
+        "method": "noEventsYet",
+        "outcome": "Passed",
+        "failure": null
+      }
+    ]
+  },
+  "student_run": {
+    "file": "latest-main-StudentReadOnly-20261211-203050-instrumentation.txt",
+    "sha256": "ab8ea9a3175121314c61998aeb0de05e93020f3bec5f7ac259dafd3642396954",
+    "counts": {
+      "Passed": 4,
+      "Failed": 1
+    },
+    "seconds": 39.194,
+    "tests": [
+      {
+        "class_name": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
+        "method": "student01_loginUi_createsStudentSession",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
+        "method": "student02_ownProfile_isReadableFromServer",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
+        "method": "student03_profileUi_matchesPersistedPointsAndEventTotals",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
+        "method": "student04_participantReader_matchesServerScopedRecordCount",
+        "outcome": "Passed",
+        "failure": null
+      },
+      {
+        "class_name": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
+        "method": "student05_authenticatedScan_doesNotStopAtComingSoon",
+        "outcome": "Failed",
+        "failure": "java.lang.AssertionError: Failed to assert count of nodes.\nReason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'coming soon' (ignoreCase: true) as substring)\nNode found:\nNode #145 at (l=135.0, t=1356.0, r=946.0, b=1428.0)px\nText = '[Scan Attendance Coming soon]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]\nHas 2 siblings\n\n\tat androidx.compose.ui.test.AssertionsKt.assertCountEquals(Assertions.kt:282)\n\tat com.example.myapplication.PersonBLiveStudentReadOnlyTest.student05_authenticatedScan_doesNotStopAtComingSoon(PersonBLiveStudentReadOnlyTest.kt:166)\n"
+      }
+    ]
+  },
+  "student_environment": {
+    "device": "emulator-5554",
+    "suite": "StudentReadOnly",
+    "runComplete": true,
+    "runner": "androidx.test.runner.AndroidJUnitRunner",
+    "hasCompletedAttendanceFixture": false,
+    "credentialRedacted": true,
+    "snapshot": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+    "ownParticipantRecordCount": 0
+  },
+  "existing_unit_regression": [
+    {
+      "class_name": "com.example.myapplication.ClubStatisticsTest",
+      "tests": 24,
+      "file": "latest-main-2026-12-11-TEST-com.example.myapplication.ClubStatisticsTest.xml",
+      "sha256": "903093506fa6aacd2980bb4704b89fd32a9b0d91ef73c1f41df03aaf553212c4"
+    },
+    {
+      "class_name": "com.example.myapplication.events.EventStatisticsTest",
+      "tests": 26,
+      "file": "latest-main-2026-12-11-TEST-com.example.myapplication.events.EventStatisticsTest.xml",
+      "sha256": "400c62efb11958ac3c7fe27a158500a77d4022ab9b05f16f6fa7cd74b792cec9"
+    },
+    {
+      "class_name": "com.example.myapplication.events.ParticipationTest",
+      "tests": 8,
+      "file": "latest-main-2026-12-11-TEST-com.example.myapplication.events.ParticipationTest.xml",
+      "sha256": "bfddfb7d69bc74e36ba02a0bdeaac6c722dce1fa09d96e9888d897e5e76ebaff"
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
+      "sha256": "9d464ade4c22277728ede0d47109dbc8e50610c0cd0b74da73266b8fa5c68cde"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBReadinessTest.kt",
+      "sha256": "544b0df8f751fabe92ed46d9df03510412c9b19dd71a272b30d38209c0502d9e"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBStatisticsAndAttendanceUiTest.kt",
+      "sha256": "0a888cdd769d918c8b6ddf51355f1468cf027cf65efd62bb45e3e8bc1edf4bc3"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
+      "sha256": "99542f8359bf6b6b6bbd2356989f54b6451c7d9ef6ddc0c48c664e4e355f4bf1"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendanceUiTest.kt",
+      "sha256": "d4afb8b9c6958971526084c72a3ea07832b186bdfe3c0770b7a72235ca14c469"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLiveStudentReadOnlyTest.kt",
+      "sha256": "038ce41b67185e963477f63766774d5a9843cfbee54ac6c84920832fe6123d0c"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "da1e67c689dfc6d6c43be3557f007bb5b006c1aec33eb5399274de9e523aa05e"
+    }
+  ],
+  "scope": "Local demo writes; actual student authentication and server reads. No shared bookings, attendance, events, profile or points writes. Auth session created and revocation requested; local sign-out and private credential file cleanup completed."
+}

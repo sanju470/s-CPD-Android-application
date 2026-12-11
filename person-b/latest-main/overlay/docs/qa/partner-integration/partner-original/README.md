@@ -1,0 +1,1 @@
+Original partner records from Person-A / 4c2cdef. Their unexecuted/predicted or Blocked outcomes are historical, not our current runtime results. See ../latest-results-2026-12-07.md. All sample credentials/fixtures in partner plans are proposed, not supplied working accounts.

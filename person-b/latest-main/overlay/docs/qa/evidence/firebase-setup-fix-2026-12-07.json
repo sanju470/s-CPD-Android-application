@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-07",
+  "mdp_source_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
+  "user_runs": [
+    {
+      "file": "user-submitted-Persistence-2026-12-07.txt",
+      "sha256": "6ed4539844ecc0d17b5aed6fd1ab7013c342810e8295190b99fbef441086e323",
+      "summary": {},
+      "tests": [],
+      "complete": false
+    },
+    {
+      "file": "user-submitted-ConnectedUi-2026-12-07.txt",
+      "sha256": "8880cdc67b45f604108349e086ac9d4d08db37649ed5dc4c7fc7b6fc2e121bd1",
+      "summary": {
+        "Passed": 3
+      },
+      "tests": [
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "validCheckout_persistsAndReloadsOnConnectedPage",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "checkoutBeforeCheckin_keepsEditorAndStoredCheckin",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "invalidCheckout_keepsEditorAndDoesNotWriteTimestamp",
+          "outcome": "Passed"
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "fixed_runs": [
+    {
+      "file": "local-attendance-Persistence-20261207-160623-instrumentation.txt",
+      "sha256": "e12404bf3735c39b0da8dd5eb4f925722b4e9fb0639c64f73aa09ba822651449",
+      "summary": {
+        "Passed": 5
+      },
+      "tests": [
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "newParticipant_createsIdentifiedAttendanceWithServerTimestamp",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "repeatedSave_hasOneRowAndReaderReturnsLatestCheckout",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "updateExistingBooking_persistsTimesAndPreservesMetadata",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "attendedCount_excludesOtherEventsAndUnattendedBookings",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+          "method": "clearingCheckout_removesPreviouslyStoredTimestamp",
+          "outcome": "Passed"
+        }
+      ],
+      "complete": true
+    },
+    {
+      "file": "local-attendance-ConnectedUi-20261207-160706-instrumentation.txt",
+      "sha256": "2e760535e79515ed6bf3114ad4b71101b1e7dfcef35df0cb363afd0b1d2f441e",
+      "summary": {
+        "Passed": 3
+      },
+      "tests": [
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "validCheckout_persistsAndReloadsOnConnectedPage",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "checkoutBeforeCheckin_keepsEditorAndStoredCheckin",
+          "outcome": "Passed"
+        },
+        {
+          "class_name": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+          "method": "invalidCheckout_keepsEditorAndDoesNotWriteTimestamp",
+          "outcome": "Passed"
+        }
+      ],
+      "complete": true
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
+      "sha256": "eab0e3eadf637da32f0222381f8bbffef05a0cbbf3364fc39135f9c14584cea9"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
+      "sha256": "77f6d7d5efd4eefce36c7a999c9de6db97ac9d64c5ebb196450d21fb706f8b93"
+    },
+    {
+      "path": "app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendanceUiTest.kt",
+      "sha256": "02a53ef15e0dfffc6999230c19fa08ea084c478e929011c5399e44d7f7e0a620"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "6a3c51491bd1ee7cfd3d6cd5f97b5b11dd130b58574505772d49ac9b1cfa0ddc"
+    },
+    {
+      "path": "docs/qa/local-emulator/run-local-attendance-tests.ps1",
+      "sha256": "b32d27c2f535a45801b566136255bd04ea8229eb1984c31a950155b461630d04"
+    },
+    {
+      "path": "docs/qa/local-emulator/local-runner-build.patch",
+      "sha256": "ee3340c06d9ad4884d15d75c219f08e50c348d2d01a4929cab9106ca6510b062"
+    }
+  ],
+  "fix": "Opt-in test runner and dedicated test Application initialise demo Firebase before providers; no FirebaseApp deletion. Test bodies/oracles unchanged.",
+  "limits": "Local fixture DB; no deployed authentication, permissions or real QR/offline/points evidence."
+}

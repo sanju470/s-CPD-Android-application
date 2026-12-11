@@ -1,0 +1,25 @@
+diff --git a/app/build.gradle.kts b/app/build.gradle.kts
+index 7505c1b..c9fc6df 100644
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -19,7 +19,12 @@ android {
+         versionCode = 1
+         versionName = "1.0"
+ 
+-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
++        // Opt-in local QA runner; normal app builds and test runs keep the standard runner.
++        testInstrumentationRunner = if (providers.gradleProperty("qaLocalFirestore").orNull == "true") {
++            "com.example.myapplication.LocalFirestoreTestRunner"
++        } else {
++            "androidx.test.runner.AndroidJUnitRunner"
++        }
+     }
+ 
+     buildTypes {
+@@ -80,4 +85,4 @@ dependencies {
+ 
+     // Event reminders at a set time
+     implementation("androidx.work:work-runtime-ktx:2.10.0")
+-}
+\ No newline at end of file
++}

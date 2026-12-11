@@ -1,0 +1,25 @@
+diff --git a/app/build.gradle.kts b/app/build.gradle.kts
+index ce9eeb1..d7f672a 100644
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -19,7 +19,11 @@ android {
+         versionCode = 1
+         versionName = "1.0"
+ 
+-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
++        testInstrumentationRunner = if (providers.gradleProperty("qaLocalFirestore").orNull == "true") {
++            "com.example.myapplication.LocalFirestoreTestRunner"
++        } else {
++            "androidx.test.runner.AndroidJUnitRunner"
++        }
+     }
+ 
+     buildTypes {
+@@ -52,6 +56,7 @@ dependencies {
+     implementation(libs.androidx.lifecycle.runtime.ktx)
+     implementation(libs.googleid)
+     testImplementation(libs.junit)
++    androidTestImplementation(platform(libs.androidx.compose.bom))
+     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+     androidTestImplementation(libs.androidx.espresso.core)
+     androidTestImplementation(libs.androidx.junit)

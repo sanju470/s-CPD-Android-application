@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "implementation": "Independent Python stdlib hashlib/hmac; not Kotlin code under test",
+  "fixture_secret": "test-secret (synthetic)",
+  "algorithm": "HMAC-SHA256 UTF-8, first 8 bytes mapped byte modulo 32",
+  "vectors": {
+    "event1|IN|100": "RFN2T85F",
+    "event1|OUT|100": "GLGK82NH",
+    "event1|IN|101": "RGM869R4"
+  },
+  "note": "Confirms the existing developer vectors only; this is not an extra Android/UAT test count."
+}

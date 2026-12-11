@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.ParticipationTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-11T12:27:40.417Z" hostname="DESKTOP-ARFTRCL" time="0.022">
+  <properties/>
+  <testcase name="beforeEnd_isStillRegistered" classname="com.example.myapplication.events.ParticipationTest" time="0.003"/>
+  <testcase name="afterEnd_isNoLongerRegistered" classname="com.example.myapplication.events.ParticipationTest" time="0.0"/>
+  <testcase name="attendedAndEnded_isPreviouslyJoined" classname="com.example.myapplication.events.ParticipationTest" time="0.003"/>
+  <testcase name="otherEventsParticipation_doesNotCount" classname="com.example.myapplication.events.ParticipationTest" time="0.002"/>
+  <testcase name="approvedAndNotEnded_isNotEnded" classname="com.example.myapplication.events.ParticipationTest" time="0.006"/>
+  <testcase name="pendingEvent_isNotShownAsNotEnded" classname="com.example.myapplication.events.ParticipationTest" time="0.001"/>
+  <testcase name="participationId_isEventThenUser" classname="com.example.myapplication.events.ParticipationTest" time="0.001"/>
+  <testcase name="notAttendedAndEnded_didNotAttend" classname="com.example.myapplication.events.ParticipationTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

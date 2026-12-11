@@ -1,8 +1,14 @@
 # Person B — Atif's testing and handover
 
-Updated 9 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+Updated 11 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
 
-## Latest review: 9 December
+## Current tests: latest main, 11 December
+
+**Start with [latest-main/README.md](latest-main/README.md)** for c83f0b0. This ports Person B to the latest schema/APIs and includes actual student authentication/read-only results: **19 passed / 3 failed local checks; 4 passed / 1 failed live checks; 58 unit passes**. All eight local database/editor methods passed. The student has no participant records, so genuine history/award tests remain unavailable. The scanner still shows Coming soon after successful login.
+
+The older overlay and v2/v3 packages below are historical for 17f35ee/b285e68; do not copy their incompatible sources into the new main checkout. Latest-main contains only compatible Person B sources plus the small test-build patch, updated lecture plan, sanitized evidence and v4 package. No credentials are stored.
+
+## Historical review: 9 December
 
 MDP main and partner Person-A are unchanged. MDP now has an **unmerged attendance-qr prototype** at b285e68. We built/tested it separately: **26 methods, 21 passed / 5 failed**. Its projector controls work, but 15-second slots/previous-slot grace differ from the unchanged 10-second requirements. The normal student/committee attendance routes still show Coming soon.
 

@@ -1,0 +1,17 @@
+--------- beginning of crash
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: FATAL EXCEPTION: [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] idle
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: Process: com.google.android.gms, PID: 1777
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: bgqj: 22: API failed to connect while resuming due to an unknown error.
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bhod.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):15)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bgsf.a(:com.google.android.gms@261136038@26.11.36 (260800-892401869):1)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bgsc.c(:com.google.android.gms@261136038@26.11.36 (260800-892401869):5)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bgur.q(:com.google.android.gms@261136038@26.11.36 (260800-892401869):48)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bgur.d(:com.google.android.gms@261136038@26.11.36 (260800-892401869):10)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at bguv.handleMessage(:com.google.android.gms@261136038@26.11.36 (260800-892401869):390)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:138)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at cwwb.mr(:com.google.android.gms@261136038@26.11.36 (260800-892401869):1)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at cwwb.dispatchMessage(:com.google.android.gms@261136038@26.11.36 (260800-892401869):140)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+12-06 17:39:17.162  1777  4826 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:139)

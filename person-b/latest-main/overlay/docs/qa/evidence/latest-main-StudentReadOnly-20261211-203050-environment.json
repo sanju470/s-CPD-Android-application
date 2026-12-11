@@ -1,0 +1,10 @@
+{
+    "device":  "emulator-5554",
+    "suite":  "StudentReadOnly",
+    "runComplete":  true,
+    "runner":  "androidx.test.runner.AndroidJUnitRunner",
+    "hasCompletedAttendanceFixture":  false,
+    "credentialRedacted":  true,
+    "snapshot":  "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+    "ownParticipantRecordCount":  0
+}
