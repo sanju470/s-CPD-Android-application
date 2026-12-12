@@ -1,9 +1,9 @@
 {
-  "prepared_date": "2026-12-11",
+  "prepared_date": "2026-12-12",
   "branch": "person-b",
   "base_branch": "Person-A",
   "base_commit": "4c2cdef050370ab7a957721b66c40eda8179b035",
-  "previous_person_b_commit": "71a80386c2575893a8d3eb5e3310cb06b0908ade",
+  "previous_person_b_commit": "874fa742c606f7614b691baee3b57e0a91fd6771",
   "mdp_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
   "historical_overlay_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
   "files": [
@@ -1074,8 +1074,26 @@
     },
     {
       "path": "person-b/README.md",
-      "bytes": 6482,
-      "sha256": "e9a677ee3a070b1d9440d9fd20b4ff09dcb3b826cda9392ff690268cc6dba318"
+      "bytes": 7310,
+      "sha256": "db763a40825de97c695a703991cce91bfe58fdd6fd9097ec6cc154d7720f538d"
+    },
+    {
+      "path": "person-b/reviews/2026-12-12/comparison.json",
+      "bytes": 3480,
+      "sha256": "45018f84613ae56a62d203c896f39c27b7ca4edd277ef4053ffdfd34a3220928"
+    },
+    {
+      "path": "person-b/reviews/2026-12-12/message-to-partner.txt",
+      "bytes": 1419,
+      "sha256": "e4dd8136301868e77794373eca3bfaf3fbc852b4a57dba5f1964f585ffa1e683"
+    },
+    {
+      "path": "person-b/reviews/2026-12-12/partner-package-review.md",
+      "bytes": 7098,
+      "sha256": "b1f1ed61c742ca2e7bb012a82751bc0b15427ae5f6d8919a773983a7695e802e"
     }
-  ]
+  ],
+  "mdp_commit_meaning": "Last independently executed Person B snapshot; not the current MDP main",
+  "latest_reviewed_mdp_commit": "d23571a34c6b178cf59f5a147f92c688d7707fb5",
+  "partner_review_commit": "7abfa9b7ad305839e8161eff823920ffaee461f0"
 }

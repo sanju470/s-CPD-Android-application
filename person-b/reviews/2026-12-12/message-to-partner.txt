@@ -1,0 +1,7 @@
+Bro, checked the new PersonA_Deliverables folder. It is exactly the same as the ZIP you already pushed to Person-a-(sub), so I haven't duplicated your files. The 55-test source is now there, which fixes the earlier missing-source issue.
+
+Before we combine, could you upload the actual latest-d23571a test sources, runner/Compose init script and raw results/screenshots referenced in your README/report? The ZIP only has the flat older source folder, not the two version folders described in the README. Please keep separate evidence links for the old baseline and latest run.
+
+Also spotted a small test issue: awaitResult ignores whether the callback timed out. A3-02 only checks success is false, so a timeout could count as a pass. Make a timeout fail explicitly and check the expected permission-denied message, then rerun that check with an account MDP confirms is student-only. An account given to us for student testing could still legitimately have a committee role, so we need confirmation before calling that a security defect.
+
+My last verified tests are on c83f0b0; latest MDP main is now d23571a. We need to agree the version for the combined report, or keep results clearly separated by build. O3 is already covered by my scope; let's allocate C12/O1/O2 using the shared coverage register too. Full review is on person-b under reviews/2026-12-12. I haven't changed your PDFs or rerun/changed your results.

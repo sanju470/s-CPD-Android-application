@@ -1,0 +1,93 @@
+{
+  "review_date": "2026-12-12",
+  "partner_repository": "https://github.com/sanju470/s-CPD-Android-application",
+  "partner_branch": "Person-a-(sub)",
+  "partner_commit": "7abfa9b7ad305839e8161eff823920ffaee461f0",
+  "partner_archive": "PersonA_Deliverables.zip",
+  "partner_archive_sha256": "4f21d3afd866399655c8d002709a9b809b805a717cf9fef999d9dcc72e30e41a",
+  "all_files_identical": true,
+  "file_count": 11,
+  "missing_files": [],
+  "extra_files": [],
+  "files": [
+    {
+      "path": "PersonA_Final_Report_Section.pdf",
+      "bytes": 335028,
+      "sha256": "8b572b17fc854320039af869e4ebaa563a18b076d0b724f4f07f6809dedf9120",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "PersonA_Test_Plan.pdf",
+      "bytes": 137544,
+      "sha256": "4ec8d7dced527b4b10b773002dc53a956b6e5a27c7ddc066fe1d50c2027f85bb",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAAccessControlUatTest.kt",
+      "bytes": 9563,
+      "sha256": "4025e645bf3a7765be3740e442bbf7021ca4e6291a0be5034eec9e0996b21f16",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAAuthenticationUatTest.kt",
+      "bytes": 6019,
+      "sha256": "d9e5ade89fa6da5f1e72291ff4160867eebdb5f71b058b62001fc4e0d755b68f",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonABookingUatTest.kt",
+      "bytes": 9342,
+      "sha256": "be06c980bbe8ae074afd4b946660cb285abd8711df39db6168c293c8c69ef41d",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonADeviceSecurityUatTest.kt",
+      "bytes": 1441,
+      "sha256": "598e30c5ccbc9d3ac9e7ec0791f9d7fb72a451afe00266561ee519d27d072b17",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAEventDiscoveryUatTest.kt",
+      "bytes": 6829,
+      "sha256": "c0234e47eabf2a38a78caa96c73133667ba43df690d045ed1328ab6763c512f6",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAEventLifecycleUatTest.kt",
+      "bytes": 16615,
+      "sha256": "30b1e0dda0198f4cfc4e009026d0f557b592ad8b2b6ca7ea7f546fa2a087988a",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAReminderUatTest.kt",
+      "bytes": 4443,
+      "sha256": "51592acbfd39d6f8c90de65902359a4b0f0063eb6f74ff58567a41a67e1112e1",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/PersonAUatTestHelpers.kt",
+      "bytes": 4211,
+      "sha256": "28c631816f128f7ca00e05a9016c2e226764c62aff420ac071f93b0fe1c65a02",
+      "matches_partner_zip": true
+    },
+    {
+      "path": "UAT_Source/README.md",
+      "bytes": 7168,
+      "sha256": "b6c9788063b97d65cf8cdd917eb4b08d2fb953c5151355b9a5cd4c18a032d594",
+      "matches_partner_zip": true
+    }
+  ],
+  "source_test_method_counts": {
+    "UAT_Source/PersonAAccessControlUatTest.kt": 8,
+    "UAT_Source/PersonAAuthenticationUatTest.kt": 8,
+    "UAT_Source/PersonABookingUatTest.kt": 10,
+    "UAT_Source/PersonADeviceSecurityUatTest.kt": 2,
+    "UAT_Source/PersonAEventDiscoveryUatTest.kt": 6,
+    "UAT_Source/PersonAEventLifecycleUatTest.kt": 18,
+    "UAT_Source/PersonAReminderUatTest.kt": 3,
+    "UAT_Source/PersonAUatTestHelpers.kt": 0
+  },
+  "runtime_tests_executed_for_this_review": false,
+  "person_b_last_verified_mdp_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+  "mdp_main_reviewed_commit": "d23571a34c6b178cf59f5a147f92c688d7707fb5"
+}

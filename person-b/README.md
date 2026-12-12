@@ -1,8 +1,14 @@
 # Person B — Atif's testing and handover
 
-Updated 11 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+Updated 12 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
 
-## Current tests: latest main, 11 December
+## Latest partner-package review: 12 December
+
+The received 11-file Person A package exactly matches the ZIP on `Person-a-(sub)` at `7abfa9b`; no duplicate partner files were added. See the [review and merge checklist](reviews/2026-12-12/partner-package-review.md), [hash comparison](reviews/2026-12-12/comparison.json) and [draft message](reviews/2026-12-12/message-to-partner.txt). The review flags a timeout false-pass risk in A3-02, missing referenced latest-main sources/raw evidence, role-fixture confirmation and shared requirement ownership.
+
+**MDP main is now d23571a. Person B's last verified execution remains c83f0b0 below.** No tests were rerun for this duplicate-package review. Agree the assessed version and port/retest affected sources before presenting our older results as evidence for the new main.
+
+## Last verified tests: c83f0b0, 11 December
 
 **Start with [latest-main/README.md](latest-main/README.md)** for c83f0b0. This ports Person B to the latest schema/APIs and includes actual student authentication/read-only results: **19 passed / 3 failed local checks; 4 passed / 1 failed live checks; 58 unit passes**. All eight local database/editor methods passed. The student has no participant records, so genuine history/award tests remain unavailable. The scanner still shows Coming soon after successful login.
 
