@@ -1,2 +1,3 @@
 # Preserve the original bytes used by the evidence/source SHA-256 manifests.
 * -text
+*.pdf binary

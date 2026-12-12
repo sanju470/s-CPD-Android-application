@@ -1,6 +1,6 @@
 # Person B: lecture-format UAT plan
 
-Owner: Atif. Updated **11 December 2026**. Working source for the shared test-plan PDF; not final submission.
+Owner: Atif. Results reconciled **13 December 2026**; last app execution **11 December 2026**. Working source for the shared test-plan PDF; not final submission.
 
 ## Format and assessment baseline
 
@@ -11,6 +11,10 @@ Each acceptance design uses the seven Lecture 05 fields (printed slide 38 / PDF 
 - Student credentials were supplied privately and worked in the live run. Committee access, a second student, genuine attendance/ledger fixtures and an approved shared write/reset policy are still missing. Credentials are never stored here.
 - **36 full acceptance journeys remain incomplete.** Current results below distinguish partial evidence, failed prerequisites and unavailable fixtures; none is upgraded to a full pass from a callback or an empty query.
 - [Current execution](latest-main/execution-2026-12-11.md): local/component instrumentation 19 passed / 3 failed across 22 methods; live student checks 4 passed / 1 failed across 5 methods; 58 existing MDP unit checks passed. Counts include layers and MDP regressions; they are not full UAT counts.
+
+## Finalised result register for the recorded snapshot
+
+The [36-case result register](../../../../submission-preparation/2026-12-13/acceptance-results.md) gives an explicit full-journey status, partial evidence, dependencies and retest requirement for every design. **0 Passed / 0 Failed / 0 Blocked / 36 Not run** at the complete-journey level. Failed readiness methods and successful component checks remain separate. No complete case attempt is evidenced, so missing prerequisites are not retrospectively counted as 36 attempted Blocked tests. This is a finalised record of the available c83f0b0 evidence, not a claim that acceptance execution is finished.
 
 ## Ownership and fixed requirement rules
 
@@ -74,7 +78,7 @@ Linked requirement(s): **S7**. Priority: **M**.
 | **Procedure** | 1. Open the attendance scanner.<br>2. Scan the current IN QR and complete biometric verification before the token expires.<br>3. Inspect the UI and agreed persisted attendance evidence. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-BOOKED; IN token issued at 10:00:00, verification completed at 10:00:05. MDP must generate authentic sealed QR/session data; no invented seal or mocked success response counts as acceptance evidence. |
 | **Expected result** | Check-in is recorded for the correct student and event, with user-visible confirmation. Recording alone is not a verified points award. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S7-02: Reject an unregistered student at a registration-only event
 
@@ -88,7 +92,7 @@ Linked requirement(s): **S7**. Priority: **M**.
 | **Procedure** | 1. Scan a current IN QR.<br>2. Complete any required biometric verification.<br>3. Inspect the notification and attendance records. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-UNBOOKED; no booking; authentic current IN token. |
 | **Expected result** | Student is notified that nothing was recorded; no attendance is accepted for this student/event. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S7-03: Reject a mismatching biometric during check-in
 
@@ -102,7 +106,7 @@ Linked requirement(s): **S7**. Priority: **M**.
 | **Procedure** | 1. Scan a current IN QR.<br>2. Supply a nonmatching biometric through the supported device/test mechanism.<br>3. Inspect the UI and attendance state. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; authentic IN token; biometric outcome = mismatch, not a fake app-level success callback. |
 | **Expected result** | Student is notified that nothing was recorded and no check-in is accepted. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S7-04: Reject check-in while the committee has closed it
 
@@ -116,7 +120,7 @@ Linked requirement(s): **S7; C11**. Priority: **M**.
 | **Procedure** | 1. Attempt check-in using the controlled QR/session fixture after the committee closes check-in.<br>2. Inspect the notification and attendance state. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Close IN session at 10:00:04; attempt at 10:00:05 with a token issued at 10:00:00 to isolate closure from expiry. |
 | **Expected result** | Student is notified that nothing was recorded; no check-in is accepted while closed. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 Design/automation note: Requires a fixture that distinguishes a closed session from an expired token.
 
@@ -132,7 +136,7 @@ Linked requirement(s): **S8**. Priority: **M**.
 | **Procedure** | 1. Open the scanner.<br>2. Scan the current OUT QR.<br>3. Pass biometric verification while the token is valid.<br>4. Inspect the recorded checkout. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; OUT token issued 10:25:00; verification completed 10:25:05. |
 | **Expected result** | Checkout is recorded for the same student/event. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S8-02: Reject checkout without check-in
 
@@ -146,7 +150,7 @@ Linked requirement(s): **S8**. Priority: **M**.
 | **Procedure** | 1. Scan the current OUT QR.<br>2. Complete required biometric verification.<br>3. Inspect notification and attendance. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; absent check-in; authentic current OUT token. |
 | **Expected result** | Student is notified that nothing was recorded; no standalone valid checkout is accepted. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S8-03: Reject checkout after it is closed
 
@@ -160,7 +164,7 @@ Linked requirement(s): **S8; C11**. Priority: **M**.
 | **Procedure** | 1. Attempt checkout using the controlled token/session fixture immediately after closure.<br>2. Inspect notification and attendance. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. OUT token issued 10:25:00; close OUT session 10:25:04; attempt 10:25:05. |
 | **Expected result** | Student is notified that nothing was recorded; no checkout is accepted while closed. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 ### UAT-S8-04: An IN token must not create an OUT attendance record
 
@@ -174,7 +178,7 @@ Linked requirement(s): **S8; C4**. Priority: **M**.
 | **Procedure** | 1. Present the IN token in the checkout context.<br>2. Complete verification if prompted.<br>3. Inspect the checkout record. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN token with type IN; checkout context; attempt within 10 seconds of issuance. |
 | **Expected result** | No OUT record is created from an IN token. |
-| **Actual result** | Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred. |
+| **Actual result** | Not run as a complete acceptance journey. Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case. Evidence: RDY-PB-01, LIVE-PB-SCAN-01. Dependencies: B01, B02. |
 
 Design/automation note: Supplementary type-integrity case retained from the original plan. Confirm supported session semantics; new S8 no longer explicitly specifies this exact scenario.
 
@@ -190,7 +194,7 @@ Linked requirement(s): **S9**. Priority: **M**.
 | **Procedure** | 1. Confirm actual device disconnection.<br>2. Scan the authentic current IN QR.<br>3. Pass biometrics before expiry.<br>4. Inspect the saved local record and UI. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; Wi-Fi/mobile data unavailable; locally captured record ID PB-REC-01; actual signed/sealed inputs supplied by MDP. |
 | **Expected result** | Record is saved on the phone as Pending for later synchronisation; it is not presented as a verified server award. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-S9-02: Sync a genuine pending record within the three-month allowance
 
@@ -204,7 +208,7 @@ Linked requirement(s): **S9**. Priority: **M**.
 | **Procedure** | 1. Create/capture a valid pending record during the original open session.<br>2. Advance the test clock/environment to the proposed within-window date.<br>3. Reconnect and observe automatic processing. |
 | **Test data** | EVENT-PB-01 on 1 Dec 2026; reconnect 1 Feb 2027, comfortably within three months. Dates are proposed controlled-clock fixtures, not a real wait. |
 | **Expected result** | An otherwise valid record is not rejected solely for being offline for this within-window period; successful processing shows Success. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-S10-01: Automatically synchronise valid pending attendance
 
@@ -218,7 +222,7 @@ Linked requirement(s): **S10**. Priority: **M**.
 | **Procedure** | 1. Restore internet connectivity.<br>2. Observe without pressing a manual sync button.<br>3. Inspect final UI status and agreed server confirmation. |
 | **Test data** | Record PB-REC-01; actual offline-to-online transition; deadline not passed; observation timeout is pending agreement with MDP. |
 | **Expected result** | Record synchronises automatically and displays Success after verification. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-S10-02: Explain a failed sync
 
@@ -232,7 +236,7 @@ Linked requirement(s): **S10**. Priority: **M**.
 | **Procedure** | 1. Reconnect and allow real processing.<br>2. Open the Failed record.<br>3. Read its reason and compare with the triggered failure. |
 | **Test data** | PB-REC-BAD-01; controlled invalid seal/time fixture; expected reason must match MDP documented validation outcome. |
 | **Expected result** | Record displays Failed and opening it shows the correct understandable reason. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-S11-01: Credit an eligible verified attendance once
 
@@ -246,7 +250,7 @@ Linked requirement(s): **S11**. Priority: **M**.
 | **Procedure** | 1. Complete qualifying check-in and checkout.<br>2. Allow server verification.<br>3. Open points/history and inspect the event entry and total. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout 10:25:00; baseline 10; award 5. |
 | **Expected result** | Event earns 5 points and total becomes 15; history identifies the correct event. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 ### UAT-S11-02: Missing checkout stays Incomplete with no award
 
@@ -260,7 +264,7 @@ Linked requirement(s): **S11; X6**. Priority: **M**.
 | **Procedure** | 1. Open points/history after processing.<br>2. Inspect event attendance status and total. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout absent; baseline 10; no override. |
 | **Expected result** | Attendance/event shows Incomplete and no 5-point award is given; total remains 10. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 ### UAT-S11-03: Reject a stay just below the default minimum
 
@@ -274,7 +278,7 @@ Linked requirement(s): **S11**. Priority: **M**.
 | **Procedure** | 1. Complete attendance lasting 19 minutes 59 seconds using controlled time.<br>2. Allow processing.<br>3. Inspect points/history. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:19:59; duration 1199 seconds; baseline 10. |
 | **Expected result** | No event points are awarded; total remains 10. Do not assume a particular under-duration label unless MDP specifies it. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 ### UAT-S11-04: Award points at exactly the default minimum
 
@@ -288,7 +292,7 @@ Linked requirement(s): **S11**. Priority: **M**.
 | **Procedure** | 1. Complete attendance of exactly 20 minutes using controlled timestamps.<br>2. Allow processing.<br>3. Inspect event points and total. |
 | **Test data** | Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:20:00; duration 1200 seconds. |
 | **Expected result** | The at-least-20-minute rule permits the 5-point award; total becomes 15. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 Design/automation note: Inclusive boundary is supported by the current architecture wording; confirm timestamp precision when implementing.
 
@@ -304,7 +308,7 @@ Linked requirement(s): **S11**. Priority: **M**.
 | **Procedure** | 1. Complete a verified 25-minute attendance.<br>2. Allow processing.<br>3. Inspect points and total. |
 | **Test data** | EVENT-PB-CUSTOM-01; minimum 30 minutes; duration 25 minutes; award 5; baseline 10. |
 | **Expected result** | No award is given for this below-custom-minimum stay; total remains 10. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 ### UAT-S12-01: Student sees removed points and the reason
 
@@ -318,7 +322,7 @@ Linked requirement(s): **S12**. Priority: **M**.
 | **Procedure** | 1. Invalidate through the controlled admin process.<br>2. Open/refresh points using the supported flow.<br>3. Inspect removal/reversal and reason. |
 | **Test data** | Original award 5; reason "Attendance invalidated after review"; expected new total 10. |
 | **Expected result** | Student sees 5 points removed and the supplied reason. Coordinate ledger/total checks with UAT-A2-01. |
-| **Actual result** | Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run. |
+| **Actual result** | Not run as a complete acceptance journey. Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason. Evidence: LIVE-PB-PROFILE-01, LIVE-PB-PROFILE-02, LIVE-PB-HISTORY-01. Dependencies: B01, B03. |
 
 ### UAT-C4-01: Display and rotate a full-screen QR every 10 seconds
 
@@ -332,7 +336,7 @@ Linked requirement(s): **C4**. Priority: **M**.
 | **Procedure** | 1. Open Projector mode.<br>2. Inspect full-screen/high-contrast presentation.<br>3. Observe/decode successive token values over multiple intervals. |
 | **Test data** | EVENT-PB-01; expected period 10 seconds; observe t=0,10,20,30 seconds. Measurement tolerance requires agreement. |
 | **Expected result** | QR is full-screen, high-contrast and rotates every 10 seconds within the agreed tolerance. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed. Evidence: RDY-PB-03. Dependencies: B02, B04. |
 
 ### UAT-C4-02: Mirror and scan a readable projector QR
 
@@ -346,7 +350,7 @@ Linked requirement(s): **C4**. Priority: **M**.
 | **Procedure** | 1. Activate the supported mirroring method.<br>2. Display Projector mode.<br>3. Scan a current mirrored QR and complete biometrics while valid. |
 | **Test data** | EVENT-PB-01; current authentic QR; specific display model/mirroring mode to record when executed. |
 | **Expected result** | QR is readable on the mirrored display and the current token can be processed for eligible attendance. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed. Evidence: RDY-PB-03. Dependencies: B02, B04. |
 
 Design/automation note: Physical mirroring/readability checks require documented manual evidence in addition to instrumented UI automation.
 
@@ -362,7 +366,7 @@ Linked requirement(s): **C5**. Priority: **M**.
 | **Procedure** | 1. Disconnect the committee device.<br>2. Continue/open Projector mode.<br>3. Observe successive QR values over multiple 10-second periods. |
 | **Test data** | EVENT-PB-01 prepared; all internet paths disabled; observe at least three refresh intervals. |
 | **Expected result** | The QR keeps refreshing offline for the prepared event. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed. Evidence: RDY-PB-03. Dependencies: B02, B04. |
 
 ### UAT-C5-02: Block unprepared event projector mode offline
 
@@ -376,7 +380,7 @@ Linked requirement(s): **C5**. Priority: **M**.
 | **Procedure** | 1. Open Projector mode for the unprepared event.<br>2. Inspect the message and readiness state. |
 | **Test data** | EVENT-PB-UNPREPARED-01; preparation=false; actual connectivity offline. |
 | **Expected result** | Connect once to prepare this event is shown; the session is not presented as ready. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed. Evidence: RDY-PB-03. Dependencies: B02, B04. |
 
 ### UAT-C6-01: Update the live attendance count
 
@@ -390,7 +394,7 @@ Linked requirement(s): **C6**. Priority: **N**.
 | **Procedure** | 1. Record the initial count.<br>2. Perform one genuine accepted student check-in.<br>3. Observe the count without manual refresh and record latency. |
 | **Test data** | EVENT-PB-01; initial count 3; one new accepted student; expected count 4. Numeric latency limit is unresolved. |
 | **Expected result** | Count becomes 4 within the numeric time limit agreed for within seconds. |
-| **Actual result** | Local count-query check passed. Genuine accepted scan, automatic live UI count and latency acceptance not run. |
+| **Actual result** | Not run as a complete acceptance journey. Production count query passed on local synthetic records. Automatic UI updates following genuine accepted attendance and update latency were not tested. Evidence: LOCAL-PB-C6-01, RDY-PB-03. Dependencies: B01, B02. |
 
 ### UAT-C7-01: Committee completes a forgotten checkout
 
@@ -404,7 +408,7 @@ Linked requirement(s): **C7; X6**. Priority: **M**.
 | **Procedure** | 1. Open the supported attendance-management view.<br>2. Complete the selected student checkout.<br>3. Inspect attendance and any documented resulting points processing. |
 | **Test data** | EVENT-PB-01; STUDENT-BOOKED; accepted IN; OUT absent. Completion timestamp, justification and audit fields require policy clarification. |
 | **Expected result** | The correct student attendance is completed. Do not invent an audit field or point-eligibility rule absent from the agreed policy. |
-| **Actual result** | Partial local integration passed: real editor, validation and persistence checks. Full authorised-committee/genuine-attendance journey not run. |
+| **Actual result** | Not run as a complete acceptance journey. Two callback component checks and seven local persistence/connected-editor checks passed. No deployed committee authorization or genuine forgotten-checkout journey was executed. Evidence: UI-PB-C7-01, UI-PB-C7-02, LOCAL-PB-C7-01, LOCAL-PB-C7-02, LOCAL-PB-C7-03, LOCAL-PB-C7-04, LOCAL-PB-C7-05, LOCAL-PB-C7-06, LOCAL-PB-C7-07. Dependencies: B02, B03. |
 
 Design/automation note: C7 is now must-have and explicitly covers checkout completion. Its old analytics criterion has moved/reworked into optional O3.
 
@@ -420,7 +424,7 @@ Linked requirement(s): **A2**. Priority: **M**.
 | **Procedure** | 1. Mark that attendance invalid through the agreed backend process.<br>2. Allow processing.<br>3. Inspect controlled ledger evidence and student total. |
 | **Test data** | EVENT-PB-01; award +5; reason "Attendance invalidated after review"; total before 15. |
 | **Expected result** | A reversing -5 ledger entry is appended and total becomes 10. The original award remains traceable. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised. Evidence: none for this case. Dependencies: B03, B06. |
 
 Design/automation note: Admin backend action/ledger observation must be documented; Compose-only interaction cannot prove a backend-console operation.
 
@@ -436,7 +440,7 @@ Linked requirement(s): **A4**. Priority: **N**.
 | **Procedure** | 1. Sync the controlled high-network-share batch.<br>2. Inspect the supported review interface and attendance outcomes. |
 | **Test data** | Proposed batch 10 records, 8 sharing one network; threshold must be confirmed before this can be a concrete acceptance oracle. |
 | **Expected result** | Once the fixture exceeds the agreed threshold, the event is flagged for review rather than rejected solely for that network pattern. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised. Evidence: none for this case. Dependencies: B03, B06. |
 
 ### UAT-A4-02: Show repeatedly failed attendance and its reasons in the review list
 
@@ -450,7 +454,7 @@ Linked requirement(s): **A4**. Priority: **N**.
 | **Procedure** | 1. Open the supported backend flag list.<br>2. Find the test student.<br>3. Compare listed rejection reasons with known processed records. |
 | **Test data** | Proposed student STUDENT-REPEAT-FAIL; 3 invalid records with distinct recorded reasons. Numeric flag threshold remains unconfirmed. |
 | **Expected result** | Once the agreed threshold is reached, the student appears with the rejection reasons for each relevant record. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised. Evidence: none for this case. Dependencies: B03, B06. |
 
 ### UAT-X2-01: Reject an expired forwarded QR image
 
@@ -464,7 +468,7 @@ Linked requirement(s): **X2**. Priority: **Not separately specified (exception s
 | **Procedure** | 1. Capture an authentic QR image.<br>2. Wait beyond its 10-second validity.<br>3. Scan and complete biometrics; inspect the outcome. |
 | **Test data** | QR issued 10:00:00; begin scan after 10:00:11; supplied image is the same authentic expired token. |
 | **Expected result** | Token is rejected and no valid attendance/award is created. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 Design/automation note: Expiry alone does not prove a fresh remote image relay can never succeed. Keep this limitation explicit.
 
@@ -480,7 +484,7 @@ Linked requirement(s): **X2**. Priority: **Not separately specified (exception s
 | **Procedure** | 1. Scan while the token is initially valid.<br>2. Finish biometric verification only after token expiry.<br>3. Inspect outcome and attendance state. |
 | **Test data** | Token issued 10:00:00; scan starts 10:00:05; biometric verification completes 10:00:11. |
 | **Expected result** | Record is rejected because the QR is no longer valid after the biometric check; no accepted check-in. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-X3-01: Late capture is rejected even when syncing later
 
@@ -494,7 +498,7 @@ Linked requirement(s): **X3**. Priority: **Not separately specified (exception s
 | **Procedure** | 1. Attempt out-of-window capture.<br>2. Reconnect and allow any queued record to process.<br>3. Inspect final attendance and points. |
 | **Test data** | Server session closed; captured token carries an out-of-window server time slot. Authentic controlled fixture required. |
 | **Expected result** | No valid attendance or award is accepted from out-of-window evidence. Distinguish local rejection from later server failure. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-X4-01: Reject altered sealed attendance data
 
@@ -508,7 +512,7 @@ Linked requirement(s): **X4**. Priority: **Not separately specified (exception s
 | **Procedure** | 1. Capture a genuine record.<br>2. Change its event identifier or time field without updating the seal.<br>3. Sync and inspect the failure and points. |
 | **Test data** | Original event EVENT-PB-01 changed to EVENT-PB-OTHER-01; original seal unchanged; baseline total 10. |
 | **Expected result** | Seal/integrity validation fails and no award is created for the altered record. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 Design/automation note: Controlled non-UI tamper setup plus observable processing; do not replace it with a UI-only fake rejection.
 
@@ -524,7 +528,7 @@ Linked requirement(s): **X5**. Priority: **Not separately specified (exception s
 | **Procedure** | 1. Process the valid IN/OUT and award.<br>2. Resubmit the same attendance record ID.<br>3. Inspect accepted attendance count, ledger and total. |
 | **Test data** | Same PB-REC-01 ID/payload replayed; one accepted IN and OUT; award 5; baseline 10. |
 | **Expected result** | Copies are ignored; only one accepted IN/OUT pair and one +5 award exist; total remains 15. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-X7-01: Reject an upload after the three-month deadline
 
@@ -538,7 +542,7 @@ Linked requirement(s): **X7; S9**. Priority: **Not separately specified (excepti
 | **Procedure** | 1. Keep the record unsynced beyond the defined three-month deadline.<br>2. Reconnect and allow processing.<br>3. Inspect status, reason and total. |
 | **Test data** | Proposed event end 1 Dec 2026 11:00 UTC+8; reconnect 2 Mar 2027 11:00 UTC+8; baseline 10. Confirm how three months is computed. |
 | **Expected result** | Record is Failed with reason Sync deadline passed and no event points are given. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified. Evidence: none for this case. Dependencies: B01, B04. |
 
 ### UAT-C11-01: Committee opens and closes attendance by showing or hiding the QR
 
@@ -552,7 +556,7 @@ Linked requirement(s): **C11**. Priority: **M**.
 | **Procedure** | 1. Open Check In and tap the middle button to show its rotating QR.<br>2. Attempt a valid student check-in.<br>3. Close check-in using the supported control and attempt a controlled scan.<br>4. Repeat open/closed behaviour on Check Out with an already checked-in student. |
 | **Test data** | EVENT-PB-01; valid current IN/OUT tokens; opened and closed states; fixture must separate closure from token expiry. |
 | **Expected result** | The middle button displays the rotating QR; open eligible scans can record attendance; scans while closed record nothing. |
-| **Actual result** | Not run - no execution evidence recorded for this acceptance case. |
+| **Actual result** | Not run as a complete acceptance journey. Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed. Evidence: RDY-PB-03. Dependencies: B02, B04. |
 
 Design/automation note: New attendance story assigned provisionally to Person B by feature ownership; confirm with partner.
 
@@ -568,7 +572,7 @@ Linked requirement(s): **O3**. Priority: **N**.
 | **Procedure** | 1. Open club Statistics.<br>2. Compare overall values and events per month/year with the controlled dataset. |
 | **Test data** | Proposed events: 2 in Nov 2026 and 1 in Dec 2026; year total 3; other expected totals explicitly seeded and recorded before execution. |
 | **Expected result** | Displayed aggregate statistics and monthly/yearly event counts match the dataset. |
-| **Actual result** | Partial controlled statistics UI/calculation evidence exists on c83f0b0. Club participant metric still yields a candidate discrepancy; full authenticated aggregate journey not run. |
+| **Actual result** | Not run as a complete acceptance journey. Controlled month navigation passed. Club participant-count check failed (five bookings versus three attended); expected metric needs confirmation. Authenticated aggregate journey not executed. Evidence: UI-PB-O3-03, UI-PB-O3-04. Dependencies: B02, B05. |
 
 Design/automation note: Replaces the old analytics interpretation of C7. Average time stayed is no longer a stated O3 criterion. Additional overall metrics need definition.
 
@@ -584,7 +588,7 @@ Linked requirement(s): **O3**. Priority: **N**.
 | **Procedure** | 1. Open Statistics for the selected event.<br>2. Compare each displayed metric with the isolated fixture. |
 | **Test data** | EVENT-PB-STATS-01; views 12; sign-ups 5; participants 3. Define unique/repeat view counting and participant inclusion rules with MDP. |
 | **Expected result** | Selected event shows 12 views, 5 sign-ups and 3 participants under the agreed metric definitions. |
-| **Actual result** | Partial controlled statistics UI/calculation evidence exists on c83f0b0. Club participant metric still yields a candidate discrepancy; full authenticated aggregate journey not run. |
+| **Actual result** | Not run as a complete acceptance journey. Controlled event-statistics UI passed for 12 views, five sign-ups and three attended, and for empty data. Authenticated retrieval and the complete committee journey were not executed. Evidence: UI-PB-O3-01, UI-PB-O3-02. Dependencies: B02, B05. |
 
 ## Decisions required before full execution
 
@@ -593,7 +597,7 @@ Linked requirement(s): **O3**. Priority: **N**.
 3. Numeric limits for sync latency, live count updates and QR timing observation; timestamp precision at the attendance-duration boundary.
 4. Checkout-completion timestamp, duration eligibility, reason/audit fields and any authorisation requirements beyond the current C7 wording.
 5. A4 anomaly/repeated-failure thresholds, review location, processing and point treatment during review.
-6. O3 metric definitions (unique views, sign-ups/participant inclusion, overall totals) and confirmation that Person B owns it.
+6. O3 metric definitions (unique views, sign-ups/participant inclusion, overall totals) Person B owns O3 under the established split.
 7. X2 still claims that a forwarded photo always expires before use. A fresh relay within 10 seconds is not disproved by an expiry test; clarify the realistic claim.
 8. Whether old IN-at-checkout semantics remain supported; UAT-S8-04 is supplementary until agreed.
 
@@ -608,4 +612,4 @@ For each run, record `Test ID | app commit | test source/method | device/API | d
 
 Keep component/readiness runs separate from full UAT coverage. A fake success callback, injected sample points value, skipped test or placeholder check cannot establish real attendance, server sync or points awards.
 
-Person A assembles the shared test-plan PDF using both partners' cases. Person B assembles the final report using both partners' actual executions and failure reports. Final assessment should use the MDP release candidate expected on **1 December**; submission is **7 December 2026, 3:00pm UTC+8**.
+Person A assembles the shared test-plan PDF using both partners' cases. Person B assembles the final report using both partners' actual executions and failure reports. The brief originally expected a 1 December release candidate and a 7 December submission. Atif reports a possible extension to 14 December; confirm the amended deadline/time in Moodle. The final assessed snapshot is still to be agreed.

@@ -1,0 +1,10 @@
+evidence_id,description,path,bytes,sha256
+E01,Local instrumentation transcript,docs/qa/evidence/latest-main-Local-20261211-203242-instrumentation.txt,21228,c0b72645c3d429c121d3ad6120155c814293519ceb71fd0023473742706c624c
+E02,Credential-redacted live transcript,docs/qa/evidence/latest-main-StudentReadOnly-20261211-203050-instrumentation.txt,5897,ab8ea9a3175121314c61998aeb0de05e93020f3bec5f7ac259dafd3642396954
+E03,Structured run results and source hashes,docs/qa/evidence/latest-main-2026-12-11.json,12132,d531a1e6488dfdfaa533df5155b6a08b5a61a5bc2b97d2fa0f676fe4aa3e4126
+E04,Build transcript,docs/qa/evidence/latest-main-build-2026-12-11.txt,4694,707becdeb1bc9e30efdfc2f7474a6269c64ccfed1253755195d9679a52523f49
+E05,Local run environment,docs/qa/evidence/latest-main-Local-20261211-203242-environment.json,254,0fa7c4195a294965a0f73776141de4462fb0598efb42042acddbaa62a5b61507
+E06,Live run environment,docs/qa/evidence/latest-main-StudentReadOnly-20261211-203050-environment.json,336,643f78a2459fcb7865e8ee3fca4692f847a92b5f2d8a966005f38c9ad40eb426
+E07,com.example.myapplication.ClubStatisticsTest unit XML (MDP),docs/qa/evidence/latest-main-2026-12-11-TEST-com.example.myapplication.ClubStatisticsTest.xml,3428,903093506fa6aacd2980bb4704b89fd32a9b0d91ef73c1f41df03aaf553212c4
+E08,com.example.myapplication.events.EventStatisticsTest unit XML (MDP),docs/qa/evidence/latest-main-2026-12-11-TEST-com.example.myapplication.events.EventStatisticsTest.xml,3834,400c62efb11958ac3c7fe27a158500a77d4022ab9b05f16f6fa7cd74b792cec9
+E09,com.example.myapplication.events.ParticipationTest unit XML (MDP),docs/qa/evidence/latest-main-2026-12-11-TEST-com.example.myapplication.events.ParticipationTest.xml,1391,bfddfb7d69bc74e36ba02a0bdeaac6c722dce1fa09d96e9888d897e5e76ebaff

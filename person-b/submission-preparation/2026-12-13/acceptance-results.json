@@ -1,0 +1,886 @@
+{
+  "prepared_date": "2026-12-13",
+  "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+  "execution_evidence_date": "2026-12-11",
+  "status_scope": "Complete acceptance journeys, not supplementary methods",
+  "classification_rule": "Not run means no complete case attempt is evidenced. Failed entry checks are recorded separately. A listed dependency does not establish that every dependent case was attempted; no dependent case is retrospectively marked Blocked or Failed.",
+  "summary": {
+    "Passed": 0,
+    "Failed": 0,
+    "Blocked": 0,
+    "Not run": 36
+  },
+  "dependencies": {
+    "B01": "Student scanner entry displays Coming soon; authentic QR/biometric capture unavailable through that route.",
+    "B02": "Committee attendance entry is a placeholder in a directly hosted container; approved committee fixture/access not supplied.",
+    "B03": "Own live participant query returned zero rows; genuine attended, incomplete and ledger/reversal fixtures unavailable.",
+    "B04": "Authentic sealed offline records, controlled clock/network processing and verification/reset setup not supplied.",
+    "B05": "Metric inclusion rules and full authenticated club/event fixtures need agreement.",
+    "B06": "Controlled admin anomaly/reversal actions, review fixtures and processing thresholds not supplied."
+  },
+  "cases": [
+    {
+      "test_id": "UAT-S7-01",
+      "requirements": "S7",
+      "description": "Record a booked student check-in",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S7-02",
+      "requirements": "S7",
+      "description": "Reject an unregistered student at a registration-only event",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S7-03",
+      "requirements": "S7",
+      "description": "Reject a mismatching biometric during check-in",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S7-04",
+      "requirements": "S7; C11",
+      "description": "Reject check-in while the committee has closed it",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S8-01",
+      "requirements": "S8",
+      "description": "Record valid biometric-protected checkout",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S8-02",
+      "requirements": "S8",
+      "description": "Reject checkout without check-in",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S8-03",
+      "requirements": "S8; C11",
+      "description": "Reject checkout after it is closed",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S8-04",
+      "requirements": "S8; C4",
+      "description": "An IN token must not create an OUT attendance record",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S9-01",
+      "requirements": "S9",
+      "description": "Save an offline attendance scan as Pending",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S9-02",
+      "requirements": "S9",
+      "description": "Sync a genuine pending record within the three-month allowance",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S10-01",
+      "requirements": "S10",
+      "description": "Automatically synchronise valid pending attendance",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S10-02",
+      "requirements": "S10",
+      "description": "Explain a failed sync",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S11-01",
+      "requirements": "S11",
+      "description": "Credit an eligible verified attendance once",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S11-02",
+      "requirements": "S11; X6",
+      "description": "Missing checkout stays Incomplete with no award",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S11-03",
+      "requirements": "S11",
+      "description": "Reject a stay just below the default minimum",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S11-04",
+      "requirements": "S11",
+      "description": "Award points at exactly the default minimum",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S11-05",
+      "requirements": "S11",
+      "description": "Respect a club-defined minimum instead of defaulting to 20 minutes",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-S12-01",
+      "requirements": "S12",
+      "description": "Student sees removed points and the reason",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C4-01",
+      "requirements": "C4",
+      "description": "Display and rotate a full-screen QR every 10 seconds",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C4-02",
+      "requirements": "C4",
+      "description": "Mirror and scan a readable projector QR",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C5-01",
+      "requirements": "C5",
+      "description": "Keep prepared event QR rotating offline",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C5-02",
+      "requirements": "C5",
+      "description": "Block unprepared event projector mode offline",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C6-01",
+      "requirements": "C6",
+      "description": "Update the live attendance count",
+      "priority": "N",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "LOCAL-PB-C6-01",
+        "RDY-PB-03"
+      ],
+      "actual_result": "Production count query passed on local synthetic records. Automatic UI updates following genuine accepted attendance and update latency were not tested.",
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C7-01",
+      "requirements": "C7; X6",
+      "description": "Committee completes a forgotten checkout",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "UI-PB-C7-01",
+        "UI-PB-C7-02",
+        "LOCAL-PB-C7-01",
+        "LOCAL-PB-C7-02",
+        "LOCAL-PB-C7-03",
+        "LOCAL-PB-C7-04",
+        "LOCAL-PB-C7-05",
+        "LOCAL-PB-C7-06",
+        "LOCAL-PB-C7-07"
+      ],
+      "actual_result": "Two callback component checks and seven local persistence/connected-editor checks passed. No deployed committee authorization or genuine forgotten-checkout journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B03"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-A2-01",
+      "requirements": "A2",
+      "description": "Append a reversing ledger entry and update the total",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-A4-01",
+      "requirements": "A4",
+      "description": "Flag a network anomaly for review instead of automatically rejecting it",
+      "priority": "N",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-A4-02",
+      "requirements": "A4",
+      "description": "Show repeatedly failed attendance and its reasons in the review list",
+      "priority": "N",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X2-01",
+      "requirements": "X2",
+      "description": "Reject an expired forwarded QR image",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X2-02",
+      "requirements": "X2",
+      "description": "Recheck QR validity after biometric verification",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X3-01",
+      "requirements": "X3",
+      "description": "Late capture is rejected even when syncing later",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X4-01",
+      "requirements": "X4",
+      "description": "Reject altered sealed attendance data",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X5-01",
+      "requirements": "X5",
+      "description": "Ignore duplicate attendance and prevent repeated awards",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-X7-01",
+      "requirements": "X7; S9",
+      "description": "Reject an upload after the three-month deadline",
+      "priority": "Not separately specified (exception scenario)",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "",
+      "partial_evidence_methods": [],
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-C11-01",
+      "requirements": "C11",
+      "description": "Committee opens and closes attendance by showing or hiding the QR",
+      "priority": "M",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-O3-01",
+      "requirements": "O3",
+      "description": "Show club statistics across events and periods",
+      "priority": "N",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "UI-PB-O3-03",
+        "UI-PB-O3-04"
+      ],
+      "actual_result": "Controlled month navigation passed. Club participant-count check failed (five bookings versus three attended); expected metric needs confirmation. Authenticated aggregate journey not executed.",
+      "dependency_ids": [
+        "B02",
+        "B05"
+      ],
+      "finding_ids": [
+        "PB-O01"
+      ],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    },
+    {
+      "test_id": "UAT-O3-02",
+      "requirements": "O3",
+      "description": "Show the correct views, sign-ups and participants for one event",
+      "priority": "N",
+      "owner": "Person B / Atif",
+      "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "case_execution_date": "",
+      "partial_evidence_date": "2026-12-11",
+      "partial_evidence_methods": [
+        "UI-PB-O3-01",
+        "UI-PB-O3-02"
+      ],
+      "actual_result": "Controlled event-statistics UI passed for 12 views, five sign-ups and three attended, and for empty data. Authenticated retrieval and the complete committee journey were not executed.",
+      "dependency_ids": [
+        "B02",
+        "B05"
+      ],
+      "finding_ids": [],
+      "retest": "Not rerun during report preparation; agree snapshot and supply prerequisites before full-case execution."
+    }
+  ]
+}

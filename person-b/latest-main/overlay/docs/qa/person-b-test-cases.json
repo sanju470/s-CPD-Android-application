@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "source_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
   "template_source": "Lecture 05, printed slide 38 / PDF page 41",
   "fixture_state": "Approved student credentials supplied privately; live own participant query has 0 rows. Committee/second student and genuine attendance/ledger fixtures remain unavailable.",
@@ -17,10 +17,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-BOOKED; IN token issued at 10:00:00, verification completed at 10:00:05. MDP must generate authentic sealed QR/session data; no invented seal or mocked success response counts as acceptance evidence.",
       "expected_result": "Check-in is recorded for the correct student and event, with user-visible confirmation. Recording alone is not a verified points award.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": "UAT-S6-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S7-02",
@@ -35,10 +50,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-UNBOOKED; no booking; authentic current IN token.",
       "expected_result": "Student is notified that nothing was recorded; no attendance is accepted for this student/event.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": "UAT-S6-02",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S7-03",
@@ -53,10 +83,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; authentic IN token; biometric outcome = mismatch, not a fake app-level success callback.",
       "expected_result": "Student is notified that nothing was recorded and no check-in is accepted.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S7-04",
@@ -70,10 +115,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Close IN session at 10:00:04; attempt at 10:00:05 with a token issued at 10:00:00 to isolate closure from expiry.",
       "expected_result": "Student is notified that nothing was recorded; no check-in is accepted while closed.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": null,
       "note": "Requires a fixture that distinguishes a closed session from an expired token.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S8-01",
@@ -89,10 +149,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; OUT token issued 10:25:00; verification completed 10:25:05.",
       "expected_result": "Checkout is recorded for the same student/event.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": "UAT-S7-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S8-02",
@@ -107,10 +182,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; absent check-in; authentic current OUT token.",
       "expected_result": "Student is notified that nothing was recorded; no standalone valid checkout is accepted.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S8-03",
@@ -124,10 +214,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. OUT token issued 10:25:00; close OUT session 10:25:04; attempt 10:25:05.",
       "expected_result": "Student is notified that nothing was recorded; no checkout is accepted while closed.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S8-04",
@@ -142,10 +247,25 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN token with type IN; checkout context; attempt within 10 seconds of issuance.",
       "expected_result": "No OUT record is created from an IN token.",
-      "actual_result": "Full journey not run: authenticated Scan Attendance still stops at Coming soon. LIVE-PB-SCAN-01 failed; no QR/biometric recording occurred.",
+      "actual_result": "Entry prerequisite failed. No authentic QR capture, biometric decision or accepted/rejected attendance was tested for this case.",
       "legacy_id": "UAT-S7-02",
       "note": "Supplementary type-integrity case retained from the original plan. Confirm supported session semantics; new S8 no longer explicitly specifies this exact scenario.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S9-01",
@@ -161,10 +281,20 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; Wi-Fi/mobile data unavailable; locally captured record ID PB-REC-01; actual signed/sealed inputs supplied by MDP.",
       "expected_result": "Record is saved on the phone as Pending for later synchronisation; it is not presented as a verified server award.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-S8-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S9-02",
@@ -179,10 +309,20 @@
       ],
       "test_data": "EVENT-PB-01 on 1 Dec 2026; reconnect 1 Feb 2027, comfortably within three months. Dates are proposed controlled-clock fixtures, not a real wait.",
       "expected_result": "An otherwise valid record is not rejected solely for being offline for this within-window period; successful processing shows Success.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S10-01",
@@ -197,10 +337,20 @@
       ],
       "test_data": "Record PB-REC-01; actual offline-to-online transition; deadline not passed; observation timeout is pending agreement with MDP.",
       "expected_result": "Record synchronises automatically and displays Success after verification.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-S9-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S10-02",
@@ -215,10 +365,20 @@
       ],
       "test_data": "PB-REC-BAD-01; controlled invalid seal/time fixture; expected reason must match MDP documented validation outcome.",
       "expected_result": "Record displays Failed and opening it shows the correct understandable reason.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-S9-02",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S11-01",
@@ -233,10 +393,24 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout 10:25:00; baseline 10; award 5.",
       "expected_result": "Event earns 5 points and total becomes 15; history identifies the correct event.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": "UAT-S10-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S11-02",
@@ -250,10 +424,24 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout absent; baseline 10; no override.",
       "expected_result": "Attendance/event shows Incomplete and no 5-point award is given; total remains 10.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": "UAT-S10-02",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S11-03",
@@ -268,10 +456,24 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:19:59; duration 1199 seconds; baseline 10.",
       "expected_result": "No event points are awarded; total remains 10. Do not assume a particular under-duration label unless MDP specifies it.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S11-04",
@@ -286,10 +488,24 @@
       ],
       "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:20:00; duration 1200 seconds.",
       "expected_result": "The at-least-20-minute rule permits the 5-point award; total becomes 15.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": null,
       "note": "Inclusive boundary is supported by the current architecture wording; confirm timestamp precision when implementing.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S11-05",
@@ -304,10 +520,24 @@
       ],
       "test_data": "EVENT-PB-CUSTOM-01; minimum 30 minutes; duration 25 minutes; award 5; baseline 10.",
       "expected_result": "No award is given for this below-custom-minimum stay; total remains 10.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": null,
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-S12-01",
@@ -322,10 +552,24 @@
       ],
       "test_data": "Original award 5; reason \"Attendance invalidated after review\"; expected new total 10.",
       "expected_result": "Student sees 5 points removed and the supplied reason. Coordinate ledger/total checks with UAT-A2-01.",
-      "actual_result": "Live profile read/display consistency passed, but own participant query has 0 rows. Genuine award, incomplete-attendance and reversal/history journeys not run.",
+      "actual_result": "Own profile read and stored-total rendering passed; own participant count was zero. This does not verify the case-specific award, eligibility, incomplete status or removal reason.",
       "legacy_id": "UAT-S11-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C4-01",
@@ -340,11 +584,25 @@
       ],
       "test_data": "EVENT-PB-01; expected period 10 seconds; observe t=0,10,20,30 seconds. Measurement tolerance requires agreement.",
       "expected_result": "QR is full-screen, high-contrast and rotates every 10 seconds within the agreed tolerance.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
       "legacy_id": "UAT-C4-01",
       "note": null,
       "candidate_partial_evidence": "QR-PB-C4-01 failed: unchanged QR at 10-second boundary; actual rotation 15 seconds. Not a complete projector UAT.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C4-02",
@@ -359,10 +617,24 @@
       ],
       "test_data": "EVENT-PB-01; current authentic QR; specific display model/mirroring mode to record when executed.",
       "expected_result": "QR is readable on the mirrored display and the current token can be processed for eligible attendance.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
       "legacy_id": "UAT-C4-02",
       "note": "Physical mirroring/readability checks require documented manual evidence in addition to instrumented UI automation.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C5-01",
@@ -377,11 +649,25 @@
       ],
       "test_data": "EVENT-PB-01 prepared; all internet paths disabled; observe at least three refresh intervals.",
       "expected_result": "The QR keeps refreshing offline for the prepared event.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
       "legacy_id": "UAT-C5-01",
       "note": null,
       "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C5-02",
@@ -395,11 +681,25 @@
       ],
       "test_data": "EVENT-PB-UNPREPARED-01; preparation=false; actual connectivity offline.",
       "expected_result": "Connect once to prepare this event is shown; the session is not presented as ready.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
       "legacy_id": "UAT-C5-02",
       "note": null,
       "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C6-01",
@@ -414,11 +714,26 @@
       ],
       "test_data": "EVENT-PB-01; initial count 3; one new accepted student; expected count 4. Numeric latency limit is unresolved.",
       "expected_result": "Count becomes 4 within the numeric time limit agreed for within seconds.",
-      "actual_result": "Local count-query check passed. Genuine accepted scan, automatic live UI count and latency acceptance not run.",
+      "actual_result": "Production count query passed on local synthetic records. Automatic UI updates following genuine accepted attendance and update latency were not tested.",
       "legacy_id": "UAT-C6-01",
       "note": null,
       "partial_evidence": "LOCAL-PB-C6-01 verifies local count query only; genuine scan/live UI/latency not executed.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "LOCAL-PB-C6-01",
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B01",
+        "B02"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C7-01",
@@ -433,11 +748,31 @@
       ],
       "test_data": "EVENT-PB-01; STUDENT-BOOKED; accepted IN; OUT absent. Completion timestamp, justification and audit fields require policy clarification.",
       "expected_result": "The correct student attendance is completed. Do not invent an audit field or point-eligibility rule absent from the agreed policy.",
-      "actual_result": "Partial local integration passed: real editor, validation and persistence checks. Full authorised-committee/genuine-attendance journey not run.",
+      "actual_result": "Two callback component checks and seven local persistence/connected-editor checks passed. No deployed committee authorization or genuine forgotten-checkout journey was executed.",
       "legacy_id": "UAT-X5-01",
       "note": "C7 is now must-have and explicitly covers checkout completion. Its old analytics criterion has moved/reworked into optional O3.",
       "partial_evidence": "LOCAL-PB-C7-01..07: real local saves/connected page, no authorised login or authentic QR check-in; see local-emulator/results-2026-12-07.md",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "UI-PB-C7-01",
+        "UI-PB-C7-02",
+        "LOCAL-PB-C7-01",
+        "LOCAL-PB-C7-02",
+        "LOCAL-PB-C7-03",
+        "LOCAL-PB-C7-04",
+        "LOCAL-PB-C7-05",
+        "LOCAL-PB-C7-06",
+        "LOCAL-PB-C7-07"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B03"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-A2-01",
@@ -452,10 +787,20 @@
       ],
       "test_data": "EVENT-PB-01; award +5; reason \"Attendance invalidated after review\"; total before 15.",
       "expected_result": "A reversing -5 ledger entry is appended and total becomes 10. The original award remains traceable.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
       "legacy_id": "UAT-A2-01",
       "note": "Admin backend action/ledger observation must be documented; Compose-only interaction cannot prove a backend-console operation.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-A4-01",
@@ -469,10 +814,20 @@
       ],
       "test_data": "Proposed batch 10 records, 8 sharing one network; threshold must be confirmed before this can be a concrete acceptance oracle.",
       "expected_result": "Once the fixture exceeds the agreed threshold, the event is flagged for review rather than rejected solely for that network pattern.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
       "legacy_id": "UAT-A4-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-A4-02",
@@ -487,10 +842,20 @@
       ],
       "test_data": "Proposed student STUDENT-REPEAT-FAIL; 3 invalid records with distinct recorded reasons. Numeric flag threshold remains unconfirmed.",
       "expected_result": "Once the agreed threshold is reached, the student appears with the rejection reasons for each relevant record.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No controlled reversal, anomaly classification, review-list or repeated-failure processing fixture was exercised.",
       "legacy_id": "UAT-A4-02",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B03",
+        "B06"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X2-01",
@@ -505,11 +870,21 @@
       ],
       "test_data": "QR issued 10:00:00; begin scan after 10:00:11; supplied image is the same authentic expired token.",
       "expected_result": "Token is rejected and no valid attendance/award is created.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-X2-01",
       "note": "Expiry alone does not prove a fresh remote image relay can never succeed. Keep this limitation explicit.",
       "candidate_partial_evidence": "QR-PB-X2-01/02 failed local expiry boundaries at 10.001 and 29.999 seconds. Biometric/real replay/deployed validation untested.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X2-02",
@@ -524,11 +899,21 @@
       ],
       "test_data": "Token issued 10:00:00; scan starts 10:00:05; biometric verification completes 10:00:11.",
       "expected_result": "Record is rejected because the QR is no longer valid after the biometric check; no accepted check-in.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": null,
       "note": null,
       "candidate_partial_evidence": "QR-PB-X2-01/02 failed local expiry boundaries at 10.001 and 29.999 seconds. Biometric/real replay/deployed validation untested.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X3-01",
@@ -543,10 +928,20 @@
       ],
       "test_data": "Server session closed; captured token carries an out-of-window server time slot. Authentic controlled fixture required.",
       "expected_result": "No valid attendance or award is accepted from out-of-window evidence. Distinguish local rejection from later server failure.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-X3-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X4-01",
@@ -561,10 +956,20 @@
       ],
       "test_data": "Original event EVENT-PB-01 changed to EVENT-PB-OTHER-01; original seal unchanged; baseline total 10.",
       "expected_result": "Seal/integrity validation fails and no award is created for the altered record.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-X4-01",
       "note": "Controlled non-UI tamper setup plus observable processing; do not replace it with a UI-only fake rejection.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X5-01",
@@ -579,10 +984,20 @@
       ],
       "test_data": "Same PB-REC-01 ID/payload replayed; one accepted IN and OUT; award 5; baseline 10.",
       "expected_result": "Copies are ignored; only one accepted IN/OUT pair and one +5 award exist; total remains 15.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-X4-02",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-X7-01",
@@ -597,10 +1012,20 @@
       ],
       "test_data": "Proposed event end 1 Dec 2026 11:00 UTC+8; reconnect 2 Mar 2027 11:00 UTC+8; baseline 10. Confirm how three months is computed.",
       "expected_result": "Record is Failed with reason Sync deadline passed and no event points are given.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "No case execution recorded. No authentic offline capture, timing/tamper/replay processing or sync result was verified.",
       "legacy_id": "UAT-X6-01",
       "note": null,
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [],
+      "dependency_ids": [
+        "B01",
+        "B04"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-C11-01",
@@ -616,11 +1041,25 @@
       ],
       "test_data": "EVENT-PB-01; valid current IN/OUT tokens; opened and closed states; fixture must separate closure from token expiry.",
       "expected_result": "The middle button displays the rotating QR; open eligible scans can record attendance; scans while closed record nothing.",
-      "actual_result": "Not run - no execution evidence recorded for this acceptance case.",
+      "actual_result": "Committee entry prerequisite failed in a direct-hosted component. No authenticated projector/session/offline QR journey was executed.",
       "legacy_id": null,
       "note": "New attendance story assigned provisionally to Person B by feature ownership; confirm with partner.",
       "candidate_partial_evidence": "Projector prototype exists but no Prepare event/real session open-close integration is added; full acceptance remains blocked.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "RDY-PB-03"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B04"
+      ],
+      "finding_ids": [
+        "PB-F02"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-O3-01",
@@ -634,11 +1073,26 @@
       ],
       "test_data": "Proposed events: 2 in Nov 2026 and 1 in Dec 2026; year total 3; other expected totals explicitly seeded and recorded before execution.",
       "expected_result": "Displayed aggregate statistics and monthly/yearly event counts match the dataset.",
-      "actual_result": "Partial controlled statistics UI/calculation evidence exists on c83f0b0. Club participant metric still yields a candidate discrepancy; full authenticated aggregate journey not run.",
+      "actual_result": "Controlled month navigation passed. Club participant-count check failed (five bookings versus three attended); expected metric needs confirmation. Authenticated aggregate journey not executed.",
       "legacy_id": "UAT-C7-01",
       "note": "Replaces the old analytics interpretation of C7. Average time stayed is no longer a stated O3 criterion. Additional overall metrics need definition.",
       "partial_evidence": "Controlled UI evidence and existing unit regression; club participant metric remains pending definition.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "UI-PB-O3-03",
+        "UI-PB-O3-04"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B05"
+      ],
+      "finding_ids": [
+        "PB-O01"
+      ],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     },
     {
       "id": "UAT-O3-02",
@@ -652,11 +1106,24 @@
       ],
       "test_data": "EVENT-PB-STATS-01; views 12; sign-ups 5; participants 3. Define unique/repeat view counting and participant inclusion rules with MDP.",
       "expected_result": "Selected event shows 12 views, 5 sign-ups and 3 participants under the agreed metric definitions.",
-      "actual_result": "Partial controlled statistics UI/calculation evidence exists on c83f0b0. Club participant metric still yields a candidate discrepancy; full authenticated aggregate journey not run.",
+      "actual_result": "Controlled event-statistics UI passed for 12 views, five sign-ups and three attended, and for empty data. Authenticated retrieval and the complete committee journey were not executed.",
       "legacy_id": null,
       "note": null,
       "partial_evidence": "Controlled UI evidence and existing unit regression; club participant metric remains pending definition.",
-      "latest_evidence": "latest-main/execution-2026-12-11.md"
+      "latest_evidence": "latest-main/execution-2026-12-11.md",
+      "status": "Not run",
+      "status_scope": "Complete acceptance journey",
+      "complete_journey_executed": false,
+      "partial_evidence_methods": [
+        "UI-PB-O3-01",
+        "UI-PB-O3-02"
+      ],
+      "dependency_ids": [
+        "B02",
+        "B05"
+      ],
+      "finding_ids": [],
+      "results_register": "../../../../submission-preparation/2026-12-13/acceptance-results.json"
     }
   ],
   "previous_source_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
@@ -683,5 +1150,13 @@
     "unit_passes": 58,
     "own_participant_rows": 0,
     "completed_attendance_fixture": false
+  },
+  "last_runtime_execution_date": "2026-12-11",
+  "finalisation_scope": "Status/evidence reconciliation only; no new execution or assessment-build agreement.",
+  "complete_journey_outcomes": {
+    "Passed": 0,
+    "Failed": 0,
+    "Blocked": 0,
+    "Not run": 36
   }
 }

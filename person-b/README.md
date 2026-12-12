@@ -1,6 +1,12 @@
 # Person B — Atif's testing and handover
 
-Updated 12 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+Updated 13 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+
+## Report preparation and final case records: 13 December
+
+Start with the [Person B report contribution and assembly handover](submission-preparation/2026-12-13/README.md). It contains the readable PDF, editable report, all 36 case statuses with partial-evidence/dependency links, all 27 supplementary method outcomes and the combined-report draft. This prepares Person B for group-report assembly using recorded **c83f0b0 / 11 December** evidence. No app tests were rerun and no results were carried forward to a newer build. The current plan/JSON is reconciled; older downloadable ZIPs remain historical.
+
+The 36 complete acceptance journeys remain **Not run**; partial component checks and failed entry prerequisites are reported separately. An agreed snapshot, any required retests, Person A evidence integration and final combined PDF/ZIP assembly remain outstanding.
 
 ## Latest partner-package review: 12 December
 

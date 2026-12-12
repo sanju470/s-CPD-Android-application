@@ -2,6 +2,8 @@
 
 Use this folder for **MDP c83f0b0**, not the older person-b/overlay (17f35ee). The old overlay and v2/v3 packages remain historical evidence. This folder is QA source/docs, not a standalone Android app.
 
+**13 December preparation:** the [report contribution and 36-case result register](../submission-preparation/2026-12-13/README.md) reconciles the available evidence without a new app run. The tracked plan/JSON now includes explicit complete-journey statuses; the original 11 December versions are archived. The existing v4 ZIP is unchanged historical content, not a regenerated 13 December package.
+
 - [Run instructions](overlay/docs/qa/latest-main/README.md)
 - [Current results and raw evidence](overlay/docs/qa/latest-main/execution-2026-12-11.md)
 - [36 lecture-format acceptance designs](overlay/docs/qa/person-b-test-plan.md)
