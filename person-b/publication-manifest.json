@@ -3,7 +3,7 @@
   "branch": "person-b",
   "base_branch": "Person-A",
   "base_commit": "4c2cdef050370ab7a957721b66c40eda8179b035",
-  "previous_person_b_commit": "e38fa05293e3d58ef3372b3894425e7ac392e431",
+  "previous_person_b_commit": "72ab7d7a43b9eb3bc677b362b18ac8fcabdcdc94",
   "mdp_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
   "historical_overlay_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
   "files": [
@@ -24,13 +24,13 @@
     },
     {
       "path": "person-b/COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip",
-      "bytes": 274118,
-      "sha256": "9463f6e9b1559b9109320b94865c670b210bda5456863ab7d2d261adb0d2985e"
+      "bytes": 344431,
+      "sha256": "0c78911c9dc18ea177cbb66ea23b540006fea2404fda253e620fd5eee1e32dc1"
     },
     {
       "path": "person-b/final-delivery-572550d/build_delivery.py",
-      "bytes": 37859,
-      "sha256": "84f17ee754f985814b2bd0af26c23b1f0e9aaf0cfbd449f51b0bc25db3a608f6"
+      "bytes": 45758,
+      "sha256": "589ea1340f0f0a9a3a00dc66709e3e85687729274dc30094efabe346d52a7bce"
     },
     {
       "path": "person-b/final-delivery-572550d/case-records.csv",
@@ -39,8 +39,18 @@
     },
     {
       "path": "person-b/final-delivery-572550d/case-records.json",
-      "bytes": 159391,
-      "sha256": "1a1d0d029b81af4cf70a286b55efcc1a719ebcf4eb54864470c2137b7169d9d8"
+      "bytes": 177941,
+      "sha256": "e0e08bac7529d5763d30be097b6329fbea6b60376abbab6ad670f4bec7b9a99a"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/deferred-scope.csv",
+      "bytes": 20026,
+      "sha256": "c4138d1cc545e48c118292a1c880bda5516724f4cf4e2fedeffaa7d3f4e35f93"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/deferred-scope.json",
+      "bytes": 29755,
+      "sha256": "4fbfb4e4c4378240678eaaa40930ad07a547fef03e2906fad2eeb07a67f27747"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/assessed-user-stories.md",
@@ -69,8 +79,8 @@
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/delivery-summary.json",
-      "bytes": 903,
-      "sha256": "d71e81849808ae7377039906dd111d325501c0531bc90f2e27493b6532dd6294"
+      "bytes": 1194,
+      "sha256": "46843faa6dc21e670037ff6f8548e7863c987f98483477a951ec883213bcc415"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
@@ -168,14 +178,94 @@
       "sha256": "d4b646dfb85082e358fd1e272e0cc9393d0c2fdeda1e1b488f01785cfbbf81ca"
     },
     {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/README.md",
+      "bytes": 1780,
+      "sha256": "7a0bcf0b9c815ed7a98732eab63726591c1a6dbde984d824d8b4384bbcc20af3"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/receipt.json",
+      "bytes": 6008,
+      "sha256": "ea3f0dbaed31bf4674fb0d9cf81c668a02af367600ed5ce0157c6c55e0bbcbf2"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/results.csv",
+      "bytes": 10282,
+      "sha256": "516278b36167ea9985d246591ef4653de7d63c54904b31319eebbabc6cf8021b"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/results_classified.csv",
+      "bytes": 12023,
+      "sha256": "413e19fbced15c3182a42fcb68fc0cb039d581750f9b88915b42a3c175f9a231"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/summary.txt",
+      "bytes": 100,
+      "sha256": "05c33d7f712858936cc8f85d26c3c85be13cd5774fe28ba8df16f49ef5cbeb65"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/summary_classified.txt",
+      "bytes": 143,
+      "sha256": "ce66ea5bfc31a4f8dfe0ecc47d46e4da05a6c104e483104d6daa68a01657f1d6"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAAccessControlUatTest/results.xml",
+      "bytes": 3897,
+      "sha256": "3a3e2ada9b3c6b338665231396f78ac772003e3894cc84eb86bcd027cd327cb7"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAAuthenticationUatTest/results.xml",
+      "bytes": 3534,
+      "sha256": "6c2c9841553073eb0ab0fdc35b626d9913bb03e537b962b3069a73f0129dcbc8"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonABookingUatTest/results.xml",
+      "bytes": 3707,
+      "sha256": "d396edc736f4db9bb5cf3caea5e65c615672ff83616800aef2bdd62fd1c92140"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonADeviceSecurityUatTest/results.xml",
+      "bytes": 1672,
+      "sha256": "fc003b2d3cc9f56977f8c0dff1cbf387429019a2839ab6afe6d30f8e7f84136e"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAEventDiscoveryUatTest/results.xml",
+      "bytes": 2127,
+      "sha256": "37b02cce5329e9f625e50eec8a2c3fe16f0c2513ca19b30a6e64749c9612d5a6"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAEventLifecycleUatTest/results.xml",
+      "bytes": 4140,
+      "sha256": "a6f43c56792890fe06ea9ed9486bba5ceee7147f3af5e55a7f3dbea5e6864a3c"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAGapUatTest/results.xml",
+      "bytes": 2355,
+      "sha256": "3104547b6b2fca6f65cf5e5222e2f88ae9b45042bd382b7325d7ff6f94bfffd9"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonANiceToHaveUatTest/results.xml",
+      "bytes": 3061,
+      "sha256": "62226d73bc34843cf3dd4407d47cdb07189e9fc26aa73f73012bc2626d476221"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml/PersonAReminderUatTest/results.xml",
+      "bytes": 1738,
+      "sha256": "1c2c979bb963bc974bf16a2251ae685b58d2b5b6d5266a3cdf17374cf4fc49ca"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/partner-2026-12-13/xml-outcome-audit.json",
+      "bytes": 14489,
+      "sha256": "d12bab3e943b1e2e5600c76960639fa86ee49b94d5d6bbc6532a2b4c9cf2b464"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Evidence/private-input-cleanup.json",
       "bytes": 56,
       "sha256": "f77d4c1d7720d35ecd943bc38954804e2f5ffee7b7a39687cb259aa0d5df51cb"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/provided-input-hashes.json",
-      "bytes": 345,
-      "sha256": "2c1dbd77da5ea38ff8f84f8f076405488319895457d60feb0d1933579b19c7cd"
+      "bytes": 509,
+      "sha256": "bef9924aae72d4665a895abc07b8bf171372514065a2804890b95e89d59ba02f"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
@@ -374,8 +464,8 @@
     },
     {
       "path": "person-b/final-delivery-572550d/Final_SQA_Report.pdf",
-      "bytes": 44475,
-      "sha256": "2cb12e3f4d15a3ba13f32d2e78f0536ce83e9ac74402b64dc2e8af1eebee6f21"
+      "bytes": 46195,
+      "sha256": "aeca60f4f75bc62ca8871eb8154fbdad7e5a7ec3b3c18bfcd704fa5032abd354"
     },
     {
       "path": "person-b/final-delivery-572550d/Harness/firebase.json",
@@ -404,8 +494,8 @@
     },
     {
       "path": "person-b/final-delivery-572550d/manifest.json",
-      "bytes": 19430,
-      "sha256": "f0bbaeb4a1fffd0bad5f1d96b29aae3a2274b5da066df7039791988497d33d58"
+      "bytes": 23421,
+      "sha256": "2530ae9b9d11260b6a11fd22c09d1f89c7ce2d5c42cf998510d15fd3216b190b"
     },
     {
       "path": "person-b/final-delivery-572550d/method-results.csv",
@@ -414,8 +504,8 @@
     },
     {
       "path": "person-b/final-delivery-572550d/README.md",
-      "bytes": 1728,
-      "sha256": "8938fa5314970b7c59d0c9d17afc3b9237a64b34057ea659b310b85538a2bb2d"
+      "bytes": 2596,
+      "sha256": "9d89cbfe909bc92354759e391d4be1711e5dc6d48536a2aa73025e3ef943cec2"
     },
     {
       "path": "person-b/final-delivery-572550d/requirement-coverage.csv",
@@ -508,14 +598,34 @@
       "sha256": "ed80d1df1b783339f6d9e768995772b6bc98807d466349de77dddaba4f8b42ef"
     },
     {
+      "path": "person-b/final-delivery-572550d/submission_scope.py",
+      "bytes": 16087,
+      "sha256": "2302e89c98a6c4af6c55eac41d2c3e699fa78404fca4be4990236e22b5042fcc"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/SUBMISSION_STATUS.txt",
+      "bytes": 1953,
+      "sha256": "7197569146755c12db0d815a910d586ad72b921b74b82e11d354993981d3d95c"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/supplementary-check-designs.csv",
+      "bytes": 17310,
+      "sha256": "93a80db389bba9fc5830f9e6fbacaca53e8fa8b915a20efa61404e92264af15b"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/supplementary-check-designs.json",
+      "bytes": 25232,
+      "sha256": "c93bdf682a24ee6d07a56c1f2a250cace61c6349dff74cfe140f354afd20dd5b"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Test_Plan.pdf",
-      "bytes": 132289,
-      "sha256": "ba77b4e98283ad25b34deb7cb2cd090675e05cb5b38a7a30d352e29e56058301"
+      "bytes": 171323,
+      "sha256": "97426cb993a5ac0af0080221abb841e9f9f14bb5211edd399b1c36ebf0042778"
     },
     {
       "path": "person-b/final-delivery-verification-2026-12-14.json",
-      "bytes": 501,
-      "sha256": "312f517f01448563741c030f1f6e30f95087b901e5e4c79cea4128b3b39f1b92"
+      "bytes": 897,
+      "sha256": "072dc3330d02c3ae89c704bfcc7b9d73c4ca6e2844a2892d6a3e35b87466be4a"
     },
     {
       "path": "person-b/latest-main/overlay/app/build.gradle.kts",
@@ -1579,8 +1689,8 @@
     },
     {
       "path": "person-b/README.md",
-      "bytes": 9206,
-      "sha256": "7a64aeaafd43299c14e836a50d997799d13807b68518c27802b73493b7145f95"
+      "bytes": 9905,
+      "sha256": "fec222ac35ad748ae29536327584ce856e61ac0a72c9f6c068461cc496130d79"
     },
     {
       "path": "person-b/reviews/2026-12-12/comparison.json",
@@ -1652,7 +1762,10 @@
   "latest_reviewed_mdp_commit": "5df82f54588e2c49ef30e75d1356d3671d9c8d06",
   "partner_review_commit": "7abfa9b7ad305839e8161eff823920ffaee461f0",
   "last_runtime_execution_date": "2026-12-14",
-  "report_preparation": "Combined 109-design / 39-requirement delivery, 105 distinct instrumented methods counted with latest QR rerun, 431 separate MDP unit passes; complete Person B journeys remain Not run.",
+  "report_preparation": "Final partner receipt verified (108 checksums, 73 matching classified outcomes), primary XML/CSV evidence imported, 27 supplementary specifications and 36 case-level scope justifications added. No new app execution.",
   "previous_verified_mdp_commit": "c83f0b05083daff85028fdef72b7d8e391bea9aa",
-  "delivery_zip": "person-b/COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip"
+  "delivery_zip": "person-b/COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip",
+  "final_partner_archive": "PersonA_Submission_572550d.zip",
+  "final_partner_archive_sha256": "de98723fe3a0e80f2618329286ba8a5474799d31b3c039a4907c1372521fb065",
+  "coverage_status": "Partial; 27 implemented Person B supplementary methods have specifications and outcomes; 36 full business procedures remain deferred and not implemented/executed."
 }

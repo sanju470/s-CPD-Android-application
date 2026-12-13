@@ -1,0 +1,17 @@
+SUBMISSION FILES AND COVERAGE STATUS
+SQA Group 11 / MDP Group K - 14 December 2026
+
+Files: combined test-plan PDF, combined SQA-report PDF, Kotlin source, repeat instructions and evidence.
+Assessment snapshot: 572550d, matching the final partner package.
+
+Person A: 73 declared methods. Classified record 48 passed / 13 failed / 12 blocked; nine classified failures are source-inspection markers. The final partner XML/CSV has been verified and included. Its native representation is explained separately from the classification.
+
+Person B: 27 implemented supplementary methods, with 17 passed / 6 failed / 4 skipped. These now have individual lecture-format specifications in the combined plan. Local count/editor checks and controlled UI checks provide limited evidence; the supplied-account login failed and dependent live checks were skipped.
+
+The 36 planned Person B full business journeys are deferred and NOT implemented/executed as full-journey tests. Their actual status remains Not run. deferred-scope.csv/json and the plan's scope appendix identify each concrete blocker and the remaining external/SQA work. This review adds documentation/evidence, not runtime coverage, and does not certify that full coursework implementation/execution is complete.
+
+Completion of the original full scope needs working test login, committee/admin access and genuine isolated QR/attendance/ledger fixtures, together with an agreed implemented build. No new account/reset was supplied. Repeating the unchanged failed login is not a substitute for those prerequisites.
+
+The provided partner ZIP contains the account email in one logcat. That log and unreviewed recordings/protobuf data are omitted from this sanitised delivery. Primary XML/CSV records are retained byte-for-byte with receipt hashes.
+
+No Moodle upload or external message has been performed. Review the coverage statement before submitting the package as a limited assessment.

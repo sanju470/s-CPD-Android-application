@@ -1,0 +1,440 @@
+[
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_A3_01_serverRefusesApprovalEscalation",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_C9_02_nonCommitteeAccount_isRefused",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_C8_01_committeeView_hasNoApproveOrRejectAction",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_A3_02_studentAccount_cannotObtainCommitteeRole",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_C8_02_serverRefusesCommitteeStatusChange",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonAAccessControlUatTest",
+    "method": "uat_C9_01_committeeLogin_activeClub_getsClubSession",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_06_newPhone_requiresConfirmation",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_02b_blankEmail_showsErrorAndStays",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_07_replacementPhone_24HourAttendanceLock",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_05_firstLogin_enrolsDevice",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_03_emptyPassword_showsErrorAndStays",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_02_emptyEmail_showsErrorAndStays",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_04_incorrectCredentials_showsErrorAndStays",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAAuthenticationUatTest",
+    "method": "uat_S1_01_validStudentLogin_succeedsAsStudent",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S3_04_concurrentLastSeat_exactlyOneSucceeds",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S6_01_overlappingBooking_isBlockedWithClashWarning",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S6_02_adjacentBooking_isAllowed",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonABookingUatTest",
+    "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonADeviceSecurityUatTest",
+    "method": "uat_X1_01_secondPhoneCheckIn_isRejected",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonADeviceSecurityUatTest",
+    "method": "uat_X1_02_enrolledPhoneCheckIn_isAccepted",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_04_filterByDate_controlIsAvailable",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventDiscoveryUatTest",
+    "method": "uat_S2_05_filterByPoints_controlIsAvailable",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_03_endBeforeStart_isRejectedAndNothingSent",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C10_03_serverRejectsUpdateToApprovedEvent",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_02_missingRequiredFields_showFieldErrorsAndNothingSent",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C10_01_editPendingEvent_staysPending",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_01_validSubmission_isSentAndShowsPendingApproval",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C2_01b_onlyApprovedEvent_otherRowsEmpty",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C10_02b_pendingEvent_hasEdit",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C3_01_cancelApprovedEvent_needsConfirmationThenCancels",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_05_capacityAboveMaximum_isRejected",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C2_03b_pendingEvent_hasNoResubmit",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C2_01_eventsGroupedByStatus",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_03b_endEqualsStart_isRejectedAndNothingSent",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C1_04_missingEpf_blocksSubmission",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C2_03_resubmit_sendsEventBackForApproval",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C10_02_approvedEvent_hasNoEdit",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C3_01b_cancelledEvent_showsCancelled",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C2_02_rejectedEvent_showsReasonAndResubmit",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAEventLifecycleUatTest",
+    "method": "uat_C3_02_cancellation_notifiesEveryBookedStudent",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_S4_03_cancelledBooking_leavesProfileRegisteredList",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_A3_03_selfSignUp_onlyGrantsStudentRole",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_C12_06_addMemberWithInvalidStudentId_showsError",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_O3_04_noEvents_showsEmptyStatisticsState",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_C9_03_inactiveClubCommitteeLogin_showsError",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonAGapUatTest",
+    "method": "uat_S3_05_bookedEvent_appearsInProfileRegisteredList",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_C12_05_serverRefusesNonPresidentChanges",
+    "xml_representation": "Failure element",
+    "reason_category": "Prerequisite assumption"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_C12_01_committeeMember_viewsCommitteeAndMembersLists",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O3_01_clubStatistics_showTotalAndMonthCount",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O2_01_clubEvents_shownOnCalendar",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O1_02_eventAboutToStart_hasNotification",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O3_02_clubStatistics_showEventsPerYear",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_C12_04_nonPresident_seesNoAddEditOrRemove",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_C12_03_president_seesAddAndEditControls",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_O3_03_eventStatistics_showViewsSignUpsParticipants",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonANiceToHaveUatTest",
+    "method": "uat_C12_02_search_byNameOrId_filtersList",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAReminderUatTest",
+    "method": "uat_S13_02_notificationWhenCheckoutOpens",
+    "xml_representation": "Failure element",
+    "reason_category": "Missing-feature assumption"
+  },
+  {
+    "class": "PersonAReminderUatTest",
+    "method": "uat_S13_03_cancelBooking_cancelsScheduledReminders",
+    "xml_representation": "Passed",
+    "reason_category": "Passed"
+  },
+  {
+    "class": "PersonAReminderUatTest",
+    "method": "uat_S13_01_reminderScheduledOneHourBeforeStart",
+    "xml_representation": "Failure element",
+    "reason_category": "Assertion failure"
+  }
+]

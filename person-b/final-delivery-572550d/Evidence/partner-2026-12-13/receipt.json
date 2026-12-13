@@ -1,0 +1,112 @@
+{
+  "received_date": "2026-12-14",
+  "source_zip": "PersonA_Submission_572550d.zip",
+  "source_zip_sha256": "de98723fe3a0e80f2618329286ba8a5474799d31b3c039a4907c1372521fb065",
+  "checksum_entries_verified": 108,
+  "kotlin_files_identical_to_current_delivery": 10,
+  "test_plan_identical_to_current_design_source": true,
+  "case_methods_matched_between_xml_and_csv": 73,
+  "classified_counts": {
+    "Passed": 48,
+    "Failed": 13,
+    "Blocked": 12
+  },
+  "xml_representation": {
+    "Passed": 48,
+    "Failure elements": 25
+  },
+  "xml_failure_categories": {
+    "Prerequisite assumption": 9,
+    "Assertion failure": 7,
+    "Missing-feature assumption": 9
+  },
+  "cross_run_check": "All 73 classified outcomes agree with the separately retained 14 December rerun. Raw representations differ; the 13 December run supplied login arguments and the 14 December Person A rerun did not.",
+  "imported_files": [
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAAccessControlUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAAccessControlUatTest/results.xml",
+      "sha256": "3a3e2ada9b3c6b338665231396f78ac772003e3894cc84eb86bcd027cd327cb7",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAAuthenticationUatTest/debug/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAAuthenticationUatTest/results.xml",
+      "sha256": "6c2c9841553073eb0ab0fdc35b626d9913bb03e537b962b3069a73f0129dcbc8",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonABookingUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonABookingUatTest/results.xml",
+      "sha256": "d396edc736f4db9bb5cf3caea5e65c615672ff83616800aef2bdd62fd1c92140",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonADeviceSecurityUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonADeviceSecurityUatTest/results.xml",
+      "sha256": "fc003b2d3cc9f56977f8c0dff1cbf387429019a2839ab6afe6d30f8e7f84136e",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAEventDiscoveryUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAEventDiscoveryUatTest/results.xml",
+      "sha256": "37b02cce5329e9f625e50eec8a2c3fe16f0c2513ca19b30a6e64749c9612d5a6",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAEventLifecycleUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAEventLifecycleUatTest/results.xml",
+      "sha256": "a6f43c56792890fe06ea9ed9486bba5ceee7147f3af5e55a7f3dbea5e6864a3c",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAGapUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAGapUatTest/results.xml",
+      "sha256": "3104547b6b2fca6f65cf5e5222e2f88ae9b45042bd382b7325d7ff6f94bfffd9",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonANiceToHaveUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonANiceToHaveUatTest/results.xml",
+      "sha256": "62226d73bc34843cf3dd4407d47cdb07189e9fc26aa73f73012bc2626d476221",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/xml/PersonAReminderUatTest/TEST-Medium_Phone_API_37.0(AVD) - 17.xml",
+      "path": "Evidence/partner-2026-12-13/xml/PersonAReminderUatTest/results.xml",
+      "sha256": "1c2c979bb963bc974bf16a2251ae685b58d2b5b6d5266a3cdf17374cf4fc49ca",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/results.csv",
+      "path": "Evidence/partner-2026-12-13/results.csv",
+      "sha256": "516278b36167ea9985d246591ef4653de7d63c54904b31319eebbabc6cf8021b",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/results_classified.csv",
+      "path": "Evidence/partner-2026-12-13/results_classified.csv",
+      "sha256": "413e19fbced15c3182a42fcb68fc0cb039d581750f9b88915b42a3c175f9a231",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/summary.txt",
+      "path": "Evidence/partner-2026-12-13/summary.txt",
+      "sha256": "05c33d7f712858936cc8f85d26c3c85be13cd5774fe28ba8df16f49ef5cbeb65",
+      "transformation": "none"
+    },
+    {
+      "source_member": "evidence/run_572550d_final_2026-12-13_1535/summary_classified.txt",
+      "path": "Evidence/partner-2026-12-13/summary_classified.txt",
+      "sha256": "ce66ea5bfc31a4f8dfe0ecc47d46e4da05a6c104e483104d6daa68a01657f1d6",
+      "transformation": "none"
+    }
+  ],
+  "omitted_categories": [
+    "Original PDFs already merged/represented; input hashes retained",
+    "Videos: not required for primary result traceability and not privacy-reviewed",
+    "Logcat/protobuf/device metadata: not required; one logcat contains the supplied account email",
+    "Partner runner scripts: existing private-input runner is used; supplied script passes credentials in Gradle arguments"
+  ],
+  "privacy_finding": "One supplied logcat contains the supplied account email. No password literal was found by the known-value scan. The file and unreviewed video/protobuf material are not published in the delivery.",
+  "no_new_app_execution_for_this_import": true
+}

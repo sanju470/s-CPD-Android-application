@@ -13,4 +13,8 @@ Assessed application: eunicetws/Group-K-Scpd-Tracker at 572550dfd3485a7ab6e6a6a7
 
 The delivery reports incomplete/failed acceptance honestly; it does not claim that every planned journey was executed or passed. Existing unit passes and component checks do not substitute for full UAT. Read the report's test-layer and source-inspection classifications before interpreting totals.
 
+Coverage status is PARTIAL. The 36 full Person B business procedures are deferred and are not implemented/executed full-journey tests. supplementary-check-designs.csv/json specifies all 27 actual Person B methods; deferred-scope.csv/json records case-specific reasons and remaining work. This package being assembled does not certify complete coursework execution. No new app runs occurred merely to import identical partner source/evidence or document this disposition.
+
+The final partner ZIP's 108 checksum entries verified. Its primary XML/CSV records are now under Evidence/partner-2026-12-13. The ten source files and plan were unchanged, so they were not rerun. Receipt metadata explains the XML/CSV classification differences. A supplied login log containing the account email and unreviewed videos/protobuf files are omitted from this sanitised delivery.
+
 Before Moodle upload, inspect the two PDFs and verify the final ZIP contents/name. Only one group member uploads. No upload or external message was performed by the preparation workflow.

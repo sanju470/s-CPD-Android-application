@@ -9,8 +9,18 @@
     },
     {
       "path": "case-records.json",
-      "bytes": 159391,
-      "sha256": "1a1d0d029b81af4cf70a286b55efcc1a719ebcf4eb54864470c2137b7169d9d8"
+      "bytes": 177941,
+      "sha256": "e0e08bac7529d5763d30be097b6329fbea6b60376abbab6ad670f4bec7b9a99a"
+    },
+    {
+      "path": "deferred-scope.csv",
+      "bytes": 20026,
+      "sha256": "c4138d1cc545e48c118292a1c880bda5516724f4cf4e2fedeffaa7d3f4e35f93"
+    },
+    {
+      "path": "deferred-scope.json",
+      "bytes": 29755,
+      "sha256": "4fbfb4e4c4378240678eaaa40930ad07a547fef03e2906fad2eeb07a67f27747"
     },
     {
       "path": "Evidence/assessed-user-stories.md",
@@ -39,8 +49,8 @@
     },
     {
       "path": "Evidence/delivery-summary.json",
-      "bytes": 903,
-      "sha256": "d71e81849808ae7377039906dd111d325501c0531bc90f2e27493b6532dd6294"
+      "bytes": 1194,
+      "sha256": "46843faa6dc21e670037ff6f8548e7863c987f98483477a951ec883213bcc415"
     },
     {
       "path": "Evidence/live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
@@ -138,14 +148,94 @@
       "sha256": "d4b646dfb85082e358fd1e272e0cc9393d0c2fdeda1e1b488f01785cfbbf81ca"
     },
     {
+      "path": "Evidence/partner-2026-12-13/README.md",
+      "bytes": 1780,
+      "sha256": "7a0bcf0b9c815ed7a98732eab63726591c1a6dbde984d824d8b4384bbcc20af3"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/receipt.json",
+      "bytes": 6008,
+      "sha256": "ea3f0dbaed31bf4674fb0d9cf81c668a02af367600ed5ce0157c6c55e0bbcbf2"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/results.csv",
+      "bytes": 10282,
+      "sha256": "516278b36167ea9985d246591ef4653de7d63c54904b31319eebbabc6cf8021b"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/results_classified.csv",
+      "bytes": 12023,
+      "sha256": "413e19fbced15c3182a42fcb68fc0cb039d581750f9b88915b42a3c175f9a231"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/summary.txt",
+      "bytes": 100,
+      "sha256": "05c33d7f712858936cc8f85d26c3c85be13cd5774fe28ba8df16f49ef5cbeb65"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/summary_classified.txt",
+      "bytes": 143,
+      "sha256": "ce66ea5bfc31a4f8dfe0ecc47d46e4da05a6c104e483104d6daa68a01657f1d6"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAAccessControlUatTest/results.xml",
+      "bytes": 3897,
+      "sha256": "3a3e2ada9b3c6b338665231396f78ac772003e3894cc84eb86bcd027cd327cb7"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAAuthenticationUatTest/results.xml",
+      "bytes": 3534,
+      "sha256": "6c2c9841553073eb0ab0fdc35b626d9913bb03e537b962b3069a73f0129dcbc8"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonABookingUatTest/results.xml",
+      "bytes": 3707,
+      "sha256": "d396edc736f4db9bb5cf3caea5e65c615672ff83616800aef2bdd62fd1c92140"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonADeviceSecurityUatTest/results.xml",
+      "bytes": 1672,
+      "sha256": "fc003b2d3cc9f56977f8c0dff1cbf387429019a2839ab6afe6d30f8e7f84136e"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAEventDiscoveryUatTest/results.xml",
+      "bytes": 2127,
+      "sha256": "37b02cce5329e9f625e50eec8a2c3fe16f0c2513ca19b30a6e64749c9612d5a6"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAEventLifecycleUatTest/results.xml",
+      "bytes": 4140,
+      "sha256": "a6f43c56792890fe06ea9ed9486bba5ceee7147f3af5e55a7f3dbea5e6864a3c"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAGapUatTest/results.xml",
+      "bytes": 2355,
+      "sha256": "3104547b6b2fca6f65cf5e5222e2f88ae9b45042bd382b7325d7ff6f94bfffd9"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonANiceToHaveUatTest/results.xml",
+      "bytes": 3061,
+      "sha256": "62226d73bc34843cf3dd4407d47cdb07189e9fc26aa73f73012bc2626d476221"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml/PersonAReminderUatTest/results.xml",
+      "bytes": 1738,
+      "sha256": "1c2c979bb963bc974bf16a2251ae685b58d2b5b6d5266a3cdf17374cf4fc49ca"
+    },
+    {
+      "path": "Evidence/partner-2026-12-13/xml-outcome-audit.json",
+      "bytes": 14489,
+      "sha256": "d12bab3e943b1e2e5600c76960639fa86ee49b94d5d6bbc6532a2b4c9cf2b464"
+    },
+    {
       "path": "Evidence/private-input-cleanup.json",
       "bytes": 56,
       "sha256": "f77d4c1d7720d35ecd943bc38954804e2f5ffee7b7a39687cb259aa0d5df51cb"
     },
     {
       "path": "Evidence/provided-input-hashes.json",
-      "bytes": 345,
-      "sha256": "2c1dbd77da5ea38ff8f84f8f076405488319895457d60feb0d1933579b19c7cd"
+      "bytes": 509,
+      "sha256": "bef9924aae72d4665a895abc07b8bf171372514065a2804890b95e89d59ba02f"
     },
     {
       "path": "Evidence/qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
@@ -344,8 +434,8 @@
     },
     {
       "path": "Final_SQA_Report.pdf",
-      "bytes": 44475,
-      "sha256": "2cb12e3f4d15a3ba13f32d2e78f0536ce83e9ac74402b64dc2e8af1eebee6f21"
+      "bytes": 46195,
+      "sha256": "aeca60f4f75bc62ca8871eb8154fbdad7e5a7ec3b3c18bfcd704fa5032abd354"
     },
     {
       "path": "Harness/firebase.json",
@@ -379,8 +469,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1728,
-      "sha256": "8938fa5314970b7c59d0c9d17afc3b9237a64b34057ea659b310b85538a2bb2d"
+      "bytes": 2596,
+      "sha256": "9d89cbfe909bc92354759e391d4be1711e5dc6d48536a2aa73025e3ef943cec2"
     },
     {
       "path": "requirement-coverage.csv",
@@ -473,9 +563,24 @@
       "sha256": "ed80d1df1b783339f6d9e768995772b6bc98807d466349de77dddaba4f8b42ef"
     },
     {
+      "path": "SUBMISSION_STATUS.txt",
+      "bytes": 1953,
+      "sha256": "7197569146755c12db0d815a910d586ad72b921b74b82e11d354993981d3d95c"
+    },
+    {
+      "path": "supplementary-check-designs.csv",
+      "bytes": 17310,
+      "sha256": "93a80db389bba9fc5830f9e6fbacaca53e8fa8b915a20efa61404e92264af15b"
+    },
+    {
+      "path": "supplementary-check-designs.json",
+      "bytes": 25232,
+      "sha256": "c93bdf682a24ee6d07a56c1f2a250cace61c6349dff74cfe140f354afd20dd5b"
+    },
+    {
       "path": "Test_Plan.pdf",
-      "bytes": 132289,
-      "sha256": "ba77b4e98283ad25b34deb7cb2cd090675e05cb5b38a7a30d352e29e56058301"
+      "bytes": 171323,
+      "sha256": "97426cb993a5ac0af0080221abb841e9f9f14bb5211edd399b1c36ebf0042778"
     }
   ]
 }

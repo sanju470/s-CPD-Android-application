@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="8" failures="4" errors="0" skipped="0" time="0.000" timestamp="2026-12-13T12:17:52" hostname="localhost">
+  <testsuite name="com.example.myapplication.PersonAAuthenticationUatTest" tests="8" failures="4" errors="0" skipped="0" time="74.435" timestamp="2026-12-13T12:17:52" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="uat_S1_06_newPhone_requiresConfirmation" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="8.230">
+      <failure>org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device replacement prompt in LoginPage or AuthManager.logIn
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.notImplemented(PersonAUatTestHelpers.kt:93)
+	at com.example.myapplication.PersonAAuthenticationUatTest.uat_S1_06_newPhone_requiresConfirmation(PersonAAuthenticationUatTest.kt:145)
+</failure>
+    </testcase>
+    <testcase name="uat_S1_02b_blankEmail_showsErrorAndStays" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="8.243" />
+    <testcase name="uat_S1_07_replacementPhone_24HourAttendanceLock" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="2.244">
+      <failure>org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment time is stored, and Check In is a Coming Soon page
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.notImplemented(PersonAUatTestHelpers.kt:93)
+	at com.example.myapplication.PersonAAuthenticationUatTest.uat_S1_07_replacementPhone_24HourAttendanceLock(PersonAAuthenticationUatTest.kt:151)
+</failure>
+    </testcase>
+    <testcase name="uat_S1_05_firstLogin_enrolsDevice" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="1.694">
+      <failure>org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment: KeystoreManager only encrypts the session id; no device key is sent to functions/index.js
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.notImplemented(PersonAUatTestHelpers.kt:93)
+	at com.example.myapplication.PersonAAuthenticationUatTest.uat_S1_05_firstLogin_enrolsDevice(PersonAAuthenticationUatTest.kt:137)
+</failure>
+    </testcase>
+    <testcase name="uat_S1_03_emptyPassword_showsErrorAndStays" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="3.174" />
+    <testcase name="uat_S1_02_emptyEmail_showsErrorAndStays" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="3.274" />
+    <testcase name="uat_S1_04_incorrectCredentials_showsErrorAndStays" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="13.958" />
+    <testcase name="uat_S1_01_validStudentLogin_succeedsAsStudent" classname="com.example.myapplication.PersonAAuthenticationUatTest" time="33.618">
+      <failure>androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 30000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:809)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:378)
+	at com.example.myapplication.PersonAAuthenticationUatTest.uat_S1_01_validStudentLogin_succeedsAsStudent(PersonAAuthenticationUatTest.kt:84)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

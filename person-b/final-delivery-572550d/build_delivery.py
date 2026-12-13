@@ -5,7 +5,8 @@ Original attachment inputs are read locally; the delivery preserves extracted
 case designs, source hashes and fresh execution records without private inputs.
 """
 from pathlib import Path
-import json,re,csv,io,hashlib,zipfile,shutil,xml.etree.ElementTree as ET
+import json,re,csv,io,hashlib,zipfile,shutil,sys,xml.etree.ElementTree as ET
+sys.dont_write_bytecode=True
 from collections import Counter
 from html import escape
 from pypdf import PdfReader
@@ -13,6 +14,7 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import getSampleStyleSheet,ParagraphStyle
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak,KeepTogether
+from submission_scope import supplementary_designs,deferral_records
 
 HERE=Path(__file__).resolve().parent
 WORKSPACE=HERE.parents[2]
@@ -129,7 +131,19 @@ for c in b_cases:
   if not fixture.exists():c['actual_result']='Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.'
   else:c['actual_result']='Full award/history/reversal journey not run. The supplied live participant fixture was inspected separately; stored-total rendering and a reader result do not establish points awarding, eligibility or reversal.'
 
-save(HERE/'case-records.json',{'prepared_date':DATE,'sqa_group':'11','mdp_group':'K','snapshot':SNAPSHOT,'cases':all_cases})
+supplementary=supplementary_designs(methods)
+deferrals=deferral_records(b_cases)
+for case,deferred in zip(b_cases,deferrals):
+ assert case['case_key']==deferred['case_key']
+ case.update({'scope_disposition':deferred['scope_disposition'],'scope_reason':deferred['reason'],
+              'full_business_procedure_automated':False,'remaining_action':deferred['remaining_action']})
+save(HERE/'supplementary-check-designs.json',supplementary)
+csvout('supplementary-check-designs.csv',supplementary)
+save(HERE/'deferred-scope.json',deferrals)
+csvout('deferred-scope.csv',deferrals)
+save(HERE/'case-records.json',{'prepared_date':DATE,'sqa_group':'11','mdp_group':'K','snapshot':SNAPSHOT,
+ 'coverage_status':'Partial automated assessment; 36 full business procedures deferred and not implemented/executed as full journeys.',
+ 'cases':all_cases})
 csvout('case-records.csv',[{k:c.get(k,'') for k in ['case_key','original_id','owner','requirements','description','approach','outcome','raw_outcome','actual_result','evidence','evidence_scope']} for c in all_cases])
 csvout('method-results.csv',methods)
 
@@ -170,11 +184,12 @@ def pdf(path,flow,title):
  doc.build(flow,onFirstPage=footer,onLaterPages=footer)
 
 cover=[p('s-CPD - Combined Test Plan','Title'),p('COMP3033 Coursework 2 | SQA Group 11 / MDP Group K | Atif and Sanjivan'),
+ p('**Scope status: partial automated assessment.** The delivered source contains 73 Person A methods and 27 Person B supplementary methods (including declared skip markers). The 36 planned Person B full business journeys remain deferred; they are not 36 completed or delivered full-journey tests.'),
  table(['Document control','Value'],[['Assessment snapshot',SNAPSHOT],['Plan finalised',DATE],['Requirements',"docs/User Stories.md at the selected commit; all 39 IDs have at least one design"],['Design inventory','73 Person A cases + 36 Person B cases = 109 distinct designs, with overlap where several cases cover a story'],['Source basis','Attached fixed Person A package; Person B lecture-format designs and snapshot-compatible Kotlin sources']]),
  heading('1. Scope and ownership'),p('Person A covers login/access, discovery, booking, event lifecycle, membership and calendars. Person B covers attendance, QR, offline sync, points/reversals, exceptional attendance and the primary O3 statistics scope. Person A\'s additional O3 checks are retained as supplementary coverage, including the yearly-count assertion. C12/O1/O2 are now included in Person A\'s fixed package; the earlier allocation gap is closed.'),
  p('Canonical case keys use PA-UAT-... and PB-UAT-... throughout this delivery. Original IDs remain traceable to the Kotlin class/method and the author\'s design. In particular PA-UAT-O3-01 and PB-UAT-O3-01 are different designs; they are not duplicate executions or interchangeable outcomes.'),
  p('The user selected the partner\'s 572550d snapshot for delivery. This is an explicit coursework testing cut-off, not a claim that MDP confirmed it as the official release candidate. Newer main 5df82f5 includes scanner/device/offline changes after this cut-off; those changes are not assessed here.'),
- heading('2. Strategy and limitations'),p('Apply equivalence partitions, boundary values, state transitions and negative tests to the current stories. Use Kotlin Compose instrumented tests in androidTest. Controlled component/UI checks, source-inspection markers, local manager/database checks and actual live account checks keep separate outcomes. MDP unit tests are supplementary regression evidence, not SQA UAT coverage.'),
+ heading('2. Strategy and limitations'),p('Apply equivalence partitions, boundary values, state transitions and negative tests to the current stories. Use Kotlin Compose instrumented tests in androidTest. Controlled component/UI checks, source-inspection markers, local manager/database checks and actual live account checks keep separate outcomes. MDP unit tests are supplementary regression evidence, not SQA UAT coverage. The scope appendix gives a specific dependency and remaining action for each deferred journey. Justification records the limitation; it does not create execution evidence or complete the missing automation.'),
  p('Missing deployed roles, genuine attendance/ledger fixtures, controlled clocks, real QR/biometrics and approved shared reset/write procedures limit full journeys. Shared business records are read-only; disposable local Firestore fixtures are used for persistence checks. The original 10-second QR requirement is retained; the selected implementation uses 7-second slots and additional validation tolerance.')]
 cover += [PageBreak(),heading('3. Environment and execution rules'),table(['Item','Configuration'],[['Application','s-CPD, application ID com.scpd_tracker.myapplication, namespace com.example.myapplication'],['Build','MDP wrapper/AGP/Kotlin configuration at 572550d; instrumentation Compose BOM restored by the test-only patch'],['Device','Medium_Phone_API_37.0 / emulator-5554'],['Local backend','Disposable demo-sqa-local Firestore on port 8085; no production rules are deployed'],['Live backend','Approved supplied student only; private runtime input; no shared business writes'],['Reproduction','Source/ and Harness/ contain setup and commands; Evidence/ preserves raw outputs and source hashes']]),
  p('Passed means the assertions at the stated layer completed as expected. Failed means an observed assertion contradicted its oracle. Blocked means an assumption or prerequisite prevented that check. Not run is used where no complete acceptance-case attempt is evidenced. Declarative NOT IMPLEMENTED skips are separately labelled source-inspection findings, not automated UI failures. Every case result is in case-records.csv and the report. A partial-method pass does not complete a full journey.'),
@@ -185,6 +200,17 @@ for c in all_cases:
  if 'method' in c:rows.append(['Automated source',c['class']+'#'+c['method']])
  # Avoid a dangling heading. Whole cases can flow to the next page if required.
  cover += [Spacer(1,8),KeepTogether([heading(c['case_key'],2),table(['Lecture field','Specification'],rows)])]
+cover += [PageBreak(),heading('6. Implemented Person B supplementary check designs'),
+ p('These 27 lecture-format specifications describe the Person B methods actually present in Source/ and represented in the fresh execution records. They supplement the original 36 business-journey designs and are not counted as 27 additional full end-to-end acceptances. Outcomes: 17 passed, 6 failed, 4 skipped. S1 remains Person A ownership; the supporting live login check is listed here only as a Person B prerequisite check.')]
+for c in supplementary:
+ rows=[['ID / requirement scope',c['test_id']+' / '+c['requirement_scope']],['Description',c['description']],
+       ['Pre-conditions',c['pre_conditions']],['Procedure',c['procedure']],['Test data',c['test_data']],
+       ['Expected result',c['expected_result']],['Actual result',c['actual_result']],
+       ['Source / evidence',c['class']+'#'+c['method']+' / '+c['evidence']]]
+ cover += [Spacer(1,8),KeepTogether([heading(c['test_id'],2),table(['Lecture field','Implemented check'],rows)])]
+cover += [PageBreak(),heading('7. Deferred full-journey scope and justification'),
+ p('All 36 rows below remain Not run as complete business journeys. No new execution is claimed by this audit and their full business procedures are not automated on the selected build. The observed entry failures, failed login and unavailable approved fixtures explain deferral. The module brief permits justified limitations in the scope section; it also requires implementation and execution of the automated suite. This appendix does not assert that the missing full-scenario automation requirement has been fulfilled.'),
+ table(['Deferred design','Reason / supporting evidence','Remaining external and SQA work'],[[c['case_key']+' / Not run',c['reason']+' Evidence: '+c['supporting_evidence'],c['remaining_action']] for c in deferrals],widths=[88,225,182])]
 pdf(HERE/'Test_Plan.pdf',cover,'Combined Test Plan - SQA Group 11 / MDP K')
 
 a_counts=Counter('Failed' if c['outcome'].startswith('Failed') else c['outcome'] for c in a_cases)
@@ -195,15 +221,18 @@ for author,mode,label in [('Person A','normal','Person A runtime method outcomes
  if selected:run_rows.append([label,str(counts['Passed']),str(counts['Failed']),str(counts['Skipped']),str(len(selected))])
 unit_tests=sum(x['tests'] for x in units);unit_failed=sum(x['failures']+x['errors'] for x in units)
 report=[p('s-CPD - Final SQA Report','Title'),p('COMP3033 Coursework 2 | SQA Group 11 / MDP Group K | Atif and Sanjivan | 14 December 2026'),
+ p('**Coverage statement: partial automated UAT evidence; full planned UAT is not complete.** This is a deliverable report of the work actually performed, not certification that every coursework implementation/execution task is fulfilled. The 36 Person B full business procedures are deferred, not implemented/executed full-journey tests.'),
  heading('1. Executive assessment'),p('This report assesses the explicitly selected 572550d snapshot. The suite provides useful evidence for controlled login validation, discovery/booking/event-management screens, membership/calendar/statistics components and local attendance persistence. It does not demonstrate complete acceptance of the attendance, sealed offline-sync, points/reversal or suspicious-record workflows. Missing features, fixtures and account prerequisites remain visible rather than being counted as passes.'),
  table(['Assessment record','Value'],[['Application commit',SNAPSHOT],['Group scope','109 designs across all 39 requirement/scenario IDs'],['Latest repository review','MDP main 5df82f5 on 14 December; partner branch unchanged at 7abfa9b; Person B started from e38fa05'],['Selected cut-off','Match partner fixed package, as requested by Atif. Newer scanner/device-key changes are outside the assessed build.'],['Runtime record','Fresh local records generated for this delivery where executable; see per-class transcripts and run JSON. Historical results are not transferred between builds.']]),
  heading('2. Execution summary'),table(['Executed layer','Pass','Fail','Skip','Methods'],run_rows),
  p('Raw instrumentation skips include both declared missing-feature markers and unavailable prerequisites. Person A\'s classified case record distinguishes those categories: '+str(a_counts['Passed'])+' passed / '+str(a_counts['Failed'])+' failed (including source-inspection findings) / '+str(a_counts['Blocked'])+' blocked. This is assessed case/check coverage at the stated layer, not a claim of that many complete end-to-end journeys.'),
  p('All 36 Person B complete designs remain Not run as full journeys; their component/local/live methods have separate outcomes below. Do not add these 36 to an executed-test denominator. Existing MDP unit regression: '+str(unit_tests)+' tests, '+str(unit_failed)+' failures/errors, '+str(sum(x['skipped'] for x in units))+' skipped. It does not replace UI UAT coverage.'),
+ PageBreak(),heading('3. Environment, provenance and interpretation'),
  p('The supplied-account login did not produce the expected Student role/session in this run. Its raw assertion failed; the four dependent live checks were skipped without repeated login attempts. This is an unresolved account/backend prerequisite, not a confirmed authentication defect or evidence of wrong credentials. No fresh own-profile/history read or authenticated-scanner result is claimed.'),
- PageBreak(),heading('3. Environment, provenance and interpretation'),p('Tests used Medium_Phone_API_37.0, the pinned MDP wrapper and Kotlin Compose/JUnit instrumented sources. Only test sources and the small build configuration patch were added to the application checkout. Source/ contains Kotlin only; no APK or production implementation is submitted. Local Firestore writes target demo-sqa-local and assert that environment before touching records. Shared business records are not modified.'),
+ p('Tests used Medium_Phone_API_37.0, the pinned MDP wrapper and Kotlin Compose/JUnit instrumented sources. Only test sources and the small build configuration patch were added to the application checkout. Source/ contains Kotlin only; no APK or production implementation is submitted. Local Firestore writes target demo-sqa-local and assert that environment before touching records. Shared business records are not modified.'),
  p('Screens are hosted directly in Compose tests unless a method explicitly states otherwise. A login-screen/session assertion is not proof of full launcher navigation. Injecting a committee container is not committee authentication. Local allow-all fixture rules do not prove deployed server authorization. Callback-only checks do not prove persistence; connected editor tests are identified separately. The live supplied account is not assumed to be student-only for authorization claims.'),
- p('The attached fixed report is newer than the partner GitHub branch. Its separately attached report PDF differs from the PDF inside the ZIP; the separate FIXED document is treated as the supplied correction. Its raw XML/CSV/video references are absent from the ZIP. Fresh included transcripts provide independently inspectable results where rerun; remaining partner historical claims are not silently certified. The app source is pinned, but the shared Firebase backend/account state is not frozen. Live results describe the execution date and cannot establish that deployed services match the historical source cut-off.'),
+ p('The final PersonA_Submission_572550d.zip supersedes the earlier attachment. All 108 supplied checksum entries verify; its ten Kotlin files and plan match those already used. The previously missing primary XML/CSV evidence is now imported byte-for-byte under Evidence/partner-2026-12-13 with an archive-path/hash receipt. All 73 class/method keys and classified outcomes agree with the independently retained 14 December rerun. One supplied logcat exposes the account email; that log, unreviewed video/protobuf material and unnecessary scripts are not exported.'),
+ p('The partner XML represents 48 passing cases and 25 failure elements: seven assertion failures, nine prerequisite assumptions and nine missing-feature assumptions. Its CSV tool interprets these as 48/16/9, then reclassifies three failed login prerequisites to obtain 48 passed / 13 failed / 12 blocked. Our 14 December status-code record is 48 passed / 4 failed / 21 skipped because the three Person A login/role methods received no credential arguments. Keep these representations and run dates separate. The source is pinned, but shared Firebase/backend/account state is not frozen.'),
  p('The fixed helper now requires callback completion and A3-02 requires the expected committee refusal message. Source inspection confirms those repairs; no old timeout-based pass is carried forward. Tests needing unavailable committee/second-student/shared-write fixtures remain blocked. Authentication results do not establish role exclusivity or permission enforcement. The QR rotation assertion was strengthened after its first run: checking only one boundary did not establish stability throughout the first 10 seconds. The earlier source/transcript is retained under validation-history; only the latest QR rerun is counted in the main method summary.'),
  heading('4. Findings and limitations')]
 findings=[
@@ -241,18 +270,19 @@ case_table.setStyle(TableStyle([('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',
 report += [PageBreak(),heading('5. Case-by-case execution record'),p('PA/PB prefixes disambiguate the authors\' original IDs. Source-inspection failures are explicitly labelled and do not imply that an assumed/skipped method exercised missing functionality. Passed controlled-data tests prove only their listed assertions. Full Person B journeys remain unexecuted; partial methods are shown separately.'),case_table]
 report += [PageBreak(),heading('6. Supplementary method-level record'),p('Exact class/method names, raw outcomes and transcript paths are preserved in method-results.csv. The following are Person B and existing MDP profile methods only; Person A methods are individually mapped in section 5.'),
  table(['Method ID / author','Exact method','Raw result / evidence'],[[m['test_id']+' / '+m['author'],m['class'].split('.')[-1]+'#'+m['method'],m['raw_outcome']+' / '+m['evidence']] for m in methods if m['author']!='Person A'],widths=[112,220,163]),
- PageBreak(),heading('7. Blockers, exclusions and retest needs'),p('No approved committee/inactive-club account, second student, dedicated shared-write/reset policy or genuine attended/ledger fixture was supplied. Missing prerequisites are recorded rather than bypassed. Authentic QR capture, biometric decisions, sealed offline records, deadline processing, point awards/reversals and anomaly review are not established by local tests. These are limitations of coverage, not exclusions silently removed from the plan.'),
+ PageBreak(),heading('7. Blockers, exclusions and retest needs'),p('No approved committee/inactive-club account, second student, dedicated shared-write/reset policy or genuine attended/ledger fixture was supplied. Atif confirmed there was no account reset or new access after the failed login; that unchanged attempt was not repeated. Missing prerequisites are recorded rather than bypassed. Authentic QR capture, biometric decisions, sealed offline records, deadline processing, point awards/reversals and anomaly review are not established by local tests. These are limitations of coverage, not exclusions silently removed from the plan.'),
+ p('The plan now specifies all 27 delivered Person B supplementary methods in the lecture format and includes a 36-row deferral matrix with concrete reasons, evidence and remaining external/SQA actions. This documentation adds no tests or coverage. The 36 full procedures remain not automated/executed on this snapshot. Acknowledging justified scope limitations does not establish that full-suite implementation and execution are complete.'),
  p('Confirm timing/metric oracles where ambiguous: exact three-month deadline calculation, processing/live-update latency, biometric recheck boundaries, view/participant inclusion, admin anomaly thresholds and the old IN-at-checkout case. The forwarded-photo expiry test cannot establish that every fresh relay is impossible.'),
  heading('8. Recommendations and quality decision'),p('Prioritise the missing attendance entry/device/verification paths and required booking/filter/cancellation behaviours. Reconcile the 10-second QR requirement with the implemented timing. Provide role-verified test accounts, genuine attendance/ledger data, a test backend and an agreed reset process. Resolve the yearly-count and participant-metric questions, and retest on the agreed assessment build.'),
  p('The selected snapshot is not demonstrated to satisfy all acceptance requirements. This is a valid QA outcome: the delivery documents working assertions, failures and blocked/unexecuted coverage transparently. No conclusion about the newer scanner/device-key implementation on 5df82f5 is inferred. The final source and evidence are reproducible for 572550d, and no overall end-to-end pass rate is invented.'),
  heading('9. Evidence and integrity'),p('Evidence/ contains each fresh instrumentation transcript, structured per-class results, repository review, assessed user stories, unit-result XML and source/hash inventories. The package manifest hashes every delivered file except itself. The supplied ZIP and corrected report hashes are recorded separately. The entire original source repository, google-services.json, credentials, app-private input, APKs and Gradle caches are excluded from this source-only delivery.')]
 pdf(HERE/'Final_SQA_Report.pdf',report,'Final SQA Report - SQA Group 11 / MDP K')
 
-summary={'snapshot':SNAPSHOT,'designed_cases':109,'requirement_ids':39,'person_a_classified':dict(a_counts),'person_b_complete_journeys':{'Not run':36},'raw_layers':run_rows,'unit_tests':unit_tests,'unit_failures_errors':unit_failed,'runtime_methods':len(methods)}
+summary={'snapshot':SNAPSHOT,'designed_cases':109,'requirement_ids':39,'person_a_classified':dict(a_counts),'person_b_complete_journeys':{'Not run':36},'person_b_implemented_supplementary_designs':27,'coverage_status':'Partial; 36 full business procedures are deferred and are not implemented/executed full-journey tests.','partner_final_evidence_verified':True,'new_app_execution_for_receipt_or_scope_documentation':False,'raw_layers':run_rows,'unit_tests':unit_tests,'unit_failures_errors':unit_failed,'runtime_methods':len(methods)}
 save(EVIDENCE/'delivery-summary.json',summary)
 source_hashes=[{'path':p.relative_to(HERE).as_posix(),'sha256':digest(p),'bytes':p.stat().st_size} for p in sorted(SOURCES.glob('*.kt'))]
 save(EVIDENCE/'source-hashes.json',source_hashes)
-inputs=[Path(r'C:\Users\Atif\Downloads\PersonA_Deliverables_572550d_FIXED.zip'),Path(r'C:\Users\Atif\Downloads\PersonA_Final_Report_Section_FIXED.pdf')]
+inputs=[Path(r'C:\Users\Atif\Downloads\PersonA_Deliverables_572550d_FIXED.zip'),Path(r'C:\Users\Atif\Downloads\PersonA_Final_Report_Section_FIXED.pdf'),Path(r'C:\Users\Atif\Downloads\PersonA_Submission_572550d.zip')]
 save(EVIDENCE/'provided-input-hashes.json',[{'name':x.name,'sha256':digest(x),'bytes':x.stat().st_size} for x in inputs])
 (HERE/'README.md').write_text('''# COMP3033 Assignment 2 - SQA Group 11 / MDP Group K
 
@@ -269,11 +299,33 @@ Assessed application: eunicetws/Group-K-Scpd-Tracker at 572550dfd3485a7ab6e6a6a7
 
 The delivery reports incomplete/failed acceptance honestly; it does not claim that every planned journey was executed or passed. Existing unit passes and component checks do not substitute for full UAT. Read the report's test-layer and source-inspection classifications before interpreting totals.
 
+Coverage status is PARTIAL. The 36 full Person B business procedures are deferred and are not implemented/executed full-journey tests. supplementary-check-designs.csv/json specifies all 27 actual Person B methods; deferred-scope.csv/json records case-specific reasons and remaining work. This package being assembled does not certify complete coursework execution. No new app runs occurred merely to import identical partner source/evidence or document this disposition.
+
+The final partner ZIP's 108 checksum entries verified. Its primary XML/CSV records are now under Evidence/partner-2026-12-13. The ten source files and plan were unchanged, so they were not rerun. Receipt metadata explains the XML/CSV classification differences. A supplied login log containing the account email and unreviewed videos/protobuf files are omitted from this sanitised delivery.
+
 Before Moodle upload, inspect the two PDFs and verify the final ZIP contents/name. Only one group member uploads. No upload or external message was performed by the preparation workflow.
+''',encoding='utf-8')
+(HERE/'SUBMISSION_STATUS.txt').write_text('''SUBMISSION FILES AND COVERAGE STATUS
+SQA Group 11 / MDP Group K - 14 December 2026
+
+Files: combined test-plan PDF, combined SQA-report PDF, Kotlin source, repeat instructions and evidence.
+Assessment snapshot: 572550d, matching the final partner package.
+
+Person A: 73 declared methods. Classified record 48 passed / 13 failed / 12 blocked; nine classified failures are source-inspection markers. The final partner XML/CSV has been verified and included. Its native representation is explained separately from the classification.
+
+Person B: 27 implemented supplementary methods, with 17 passed / 6 failed / 4 skipped. These now have individual lecture-format specifications in the combined plan. Local count/editor checks and controlled UI checks provide limited evidence; the supplied-account login failed and dependent live checks were skipped.
+
+The 36 planned Person B full business journeys are deferred and NOT implemented/executed as full-journey tests. Their actual status remains Not run. deferred-scope.csv/json and the plan's scope appendix identify each concrete blocker and the remaining external/SQA work. This review adds documentation/evidence, not runtime coverage, and does not certify that full coursework implementation/execution is complete.
+
+Completion of the original full scope needs working test login, committee/admin access and genuine isolated QR/attendance/ledger fixtures, together with an agreed implemented build. No new account/reset was supplied. Repeating the unchanged failed login is not a substitute for those prerequisites.
+
+The provided partner ZIP contains the account email in one logcat. That log and unreviewed recordings/protobuf data are omitted from this sanitised delivery. Primary XML/CSV records are retained byte-for-byte with receipt hashes.
+
+No Moodle upload or external message has been performed. Review the coverage statement before submitting the package as a limited assessment.
 ''',encoding='utf-8')
 manifest=[]
 for path in sorted(HERE.rglob('*')):
- if path.is_file() and path.name!='manifest.json' and path.name!='build_delivery.py':manifest.append({'path':path.relative_to(HERE).as_posix(),'bytes':path.stat().st_size,'sha256':digest(path)})
+ if path.is_file() and path.name not in ['manifest.json','build_delivery.py','submission_scope.py'] and '__pycache__' not in path.parts:manifest.append({'path':path.relative_to(HERE).as_posix(),'bytes':path.stat().st_size,'sha256':digest(path)})
 save(HERE/'manifest.json',{'prepared':DATE,'snapshot':SNAPSHOT,'files':manifest})
 output=WORKSPACE/'output/qa';output.mkdir(parents=True,exist_ok=True)
 zip_path=output/'COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip'

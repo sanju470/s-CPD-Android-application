@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="7" failures="2" errors="0" skipped="0" time="0.000" timestamp="2026-12-13T08:04:16" hostname="localhost">
+  <testsuite name="com.example.myapplication.PersonAGapUatTest" tests="7" failures="2" errors="0" skipped="0" time="38.071" timestamp="2026-12-13T08:04:16" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved" classname="com.example.myapplication.PersonAGapUatTest" time="15.810" />
+    <testcase name="uat_S4_03_cancelledBooking_leavesProfileRegisteredList" classname="com.example.myapplication.PersonAGapUatTest" time="4.162" />
+    <testcase name="uat_A3_03_selfSignUp_onlyGrantsStudentRole" classname="com.example.myapplication.PersonAGapUatTest" time="2.035">
+      <failure>org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no self-signup in the app: AuthManager.signUp has no callers and accounts are created by admin AddUser
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.notImplemented(PersonAUatTestHelpers.kt:93)
+	at com.example.myapplication.PersonAGapUatTest.uat_A3_03_selfSignUp_onlyGrantsStudentRole(PersonAGapUatTest.kt:127)
+</failure>
+    </testcase>
+    <testcase name="uat_C12_06_addMemberWithInvalidStudentId_showsError" classname="com.example.myapplication.PersonAGapUatTest" time="9.560" />
+    <testcase name="uat_O3_04_noEvents_showsEmptyStatisticsState" classname="com.example.myapplication.PersonAGapUatTest" time="2.603" />
+    <testcase name="uat_C9_03_inactiveClubCommitteeLogin_showsError" classname="com.example.myapplication.PersonAGapUatTest" time="1.754">
+      <failure>org.junit.AssumptionViolatedException: BLOCKED: needs a committee test account whose club is inactive; none provided by MDP
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.blocked(PersonAUatTestHelpers.kt:89)
+	at com.example.myapplication.PersonAGapUatTest.uat_C9_03_inactiveClubCommitteeLogin_showsError(PersonAGapUatTest.kt:121)
+</failure>
+    </testcase>
+    <testcase name="uat_S3_05_bookedEvent_appearsInProfileRegisteredList" classname="com.example.myapplication.PersonAGapUatTest" time="2.147" />
+  </testsuite>
+</testsuites>

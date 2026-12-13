@@ -3,6 +3,7 @@
   "sqa_group": "11",
   "mdp_group": "K",
   "snapshot": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+  "coverage_status": "Partial automated assessment; 36 full business procedures deferred and not implemented/executed as full journeys.",
   "cases": [
     {
       "case_key": "PA-UAT-A1-01",
@@ -1856,7 +1857,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S7-02",
@@ -1885,7 +1890,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S7-03",
@@ -1914,7 +1923,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S7-04",
@@ -1943,7 +1956,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S8-01",
@@ -1973,7 +1990,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S8-02",
@@ -2002,7 +2023,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S8-03",
@@ -2031,7 +2056,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S8-04",
@@ -2061,7 +2090,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure."
     },
     {
       "case_key": "PB-UAT-S9-01",
@@ -2088,7 +2121,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-S9-02",
@@ -2114,7 +2151,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-S10-01",
@@ -2140,7 +2181,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-S10-02",
@@ -2166,7 +2211,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-S11-01",
@@ -2196,7 +2245,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-S11-02",
@@ -2226,7 +2279,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-S11-03",
@@ -2256,7 +2313,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-S11-04",
@@ -2286,7 +2347,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-S11-05",
@@ -2316,7 +2381,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-S12-01",
@@ -2346,7 +2415,11 @@
       ],
       "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
       "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks."
     },
     {
       "case_key": "PB-UAT-C4-01",
@@ -2377,7 +2450,11 @@
       ],
       "actual_result": "Full authenticated projector/mirroring journey not run. Standalone projector UI and 10-second timing checks executed separately; the results below do not establish deployment or room/projector readability.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks."
     },
     {
       "case_key": "PB-UAT-C4-02",
@@ -2405,7 +2482,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks."
     },
     {
       "case_key": "PB-UAT-C5-01",
@@ -2433,7 +2514,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks."
     },
     {
       "case_key": "PB-UAT-C5-02",
@@ -2460,7 +2545,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks."
     },
     {
       "case_key": "PB-UAT-C6-01",
@@ -2489,7 +2578,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: LOCAL-PB-C6-01=Passed, RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt; normal-PersonBReadinessTest-20261214-023245.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "Local production count/editor persistence is tested, but genuine accepted attendance and approved deployed committee access are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide committee and genuine attendance/reset fixtures. SQA: complete the authorised end-to-end count/update or forgotten-checkout procedure."
     },
     {
       "case_key": "PB-UAT-C7-01",
@@ -2526,7 +2619,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-C7-01=Passed, UI-PB-C7-02=Passed, LOCAL-PB-C7-01=Passed, LOCAL-PB-C7-02=Passed, LOCAL-PB-C7-03=Passed, LOCAL-PB-C7-04=Passed, LOCAL-PB-C7-05=Passed, LOCAL-PB-C7-06=Passed, LOCAL-PB-C7-07=Passed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt; local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt; local-PersonBLocalAttendanceUiTest-20261214-023815.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "Local production count/editor persistence is tested, but genuine accepted attendance and approved deployed committee access are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide committee and genuine attendance/reset fixtures. SQA: complete the authorised end-to-end count/update or forgotten-checkout procedure."
     },
     {
       "case_key": "PB-UAT-A2-01",
@@ -2552,7 +2649,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "No approved administrator action mechanism, isolated ledger/anomaly fixtures or server processing thresholds/reset procedure was provided.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply approved controlled admin actions and expected ledger/review fixtures. SQA: automate app-facing outcomes and record any manual backend step."
     },
     {
       "case_key": "PB-UAT-A4-01",
@@ -2577,7 +2678,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "No approved administrator action mechanism, isolated ledger/anomaly fixtures or server processing thresholds/reset procedure was provided.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply approved controlled admin actions and expected ledger/review fixtures. SQA: automate app-facing outcomes and record any manual backend step."
     },
     {
       "case_key": "PB-UAT-A4-02",
@@ -2603,7 +2708,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "No approved administrator action mechanism, isolated ledger/anomaly fixtures or server processing thresholds/reset procedure was provided.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply approved controlled admin actions and expected ledger/review fixtures. SQA: automate app-facing outcomes and record any manual backend step."
     },
     {
       "case_key": "PB-UAT-X2-01",
@@ -2632,7 +2741,11 @@
       ],
       "actual_result": "Full camera/biometric/relay journey not run. Token expiry/grace logic was checked separately against the unchanged 10-second oracle; no biometric completion or live attack was exercised.",
       "evidence": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-X2-02",
@@ -2661,7 +2774,11 @@
       ],
       "actual_result": "Full camera/biometric/relay journey not run. Token expiry/grace logic was checked separately against the unchanged 10-second oracle; no biometric completion or live attack was exercised.",
       "evidence": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-X3-01",
@@ -2687,7 +2804,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-X4-01",
@@ -2713,7 +2834,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-X5-01",
@@ -2739,7 +2864,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-X7-01",
@@ -2766,7 +2895,11 @@
       "partial_methods": [],
       "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
       "evidence": "",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "A genuine sealed offline/verification record cannot be captured through the selected placeholder route; controlled clocks/network processing and reset fixtures were not supplied.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: supply a supported capture/sync build and authentic sealed fixtures, reset policy and clock/network controls. SQA: then automate and run the case-specific processing outcome."
     },
     {
       "case_key": "PB-UAT-C11-01",
@@ -2795,7 +2928,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks."
     },
     {
       "case_key": "PB-UAT-O3-01",
@@ -2823,7 +2960,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-O3-03=Passed, UI-PB-O3-04=Failed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "Controlled statistics components are covered, but authenticated club/event aggregate fixtures and agreed participant/view inclusion definitions are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: confirm metric rules and supply committee/event fixtures. SQA: implement the full authenticated retrieval/navigation comparison."
     },
     {
       "case_key": "PB-UAT-O3-02",
@@ -2851,7 +2992,11 @@
       ],
       "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-O3-01=Passed, UI-PB-O3-02=Passed. These checks do not establish the planned authenticated business outcome.",
       "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt",
-      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes",
+      "scope_disposition": "Deferred - unavailable prerequisites",
+      "scope_reason": "Controlled statistics components are covered, but authenticated club/event aggregate fixtures and agreed participant/view inclusion definitions are unavailable.",
+      "full_business_procedure_automated": false,
+      "remaining_action": "MDP: confirm metric rules and supply committee/event fixtures. SQA: implement the full authenticated retrieval/navigation comparison."
     }
   ]
 }

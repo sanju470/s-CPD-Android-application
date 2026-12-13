@@ -1,0 +1,74 @@
+TestId,Class,Method,Status,Seconds,Note
+UAT-A1-01,PersonAAccessControlUatTest,uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee,PASSED,27.933,
+UAT-A1-02,PersonAAccessControlUatTest,uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee,PASSED,3.795,
+UAT-A3-01,PersonAAccessControlUatTest,uat_A3_01_serverRefusesApprovalEscalation,BLOCKED,2.999,BLOCKED: same dependency as C8-02: no Firestore rules in the repository and no approved test event for a write test
+UAT-A3-02,PersonAAccessControlUatTest,uat_A3_02_studentAccount_cannotObtainCommitteeRole,FAILED,22.130,"java.lang.AssertionError: Expected the server's committee refusal, got: Incorrect Email or Password"
+UAT-A3-03,PersonAGapUatTest,uat_A3_03_selfSignUp_onlyGrantsStudentRole,FAILED (not implemented),2.035,NOT IMPLEMENTED: no self-signup in the app: AuthManager.signUp has no callers and accounts are created by admin AddUser
+UAT-C1-01,PersonAEventLifecycleUatTest,uat_C1_01_validSubmission_isSentAndShowsPendingApproval,PASSED,2.196,
+UAT-C1-02,PersonAEventLifecycleUatTest,uat_C1_02_missingRequiredFields_showFieldErrorsAndNothingSent,PASSED,3.200,
+UAT-C1-03,PersonAEventLifecycleUatTest,uat_C1_03_endBeforeStart_isRejectedAndNothingSent,PASSED,15.360,
+UAT-C1-03b,PersonAEventLifecycleUatTest,uat_C1_03b_endEqualsStart_isRejectedAndNothingSent,PASSED,3.277,
+UAT-C1-04,PersonAEventLifecycleUatTest,uat_C1_04_missingEpf_blocksSubmission,PASSED,2.212,
+UAT-C1-05,PersonAEventLifecycleUatTest,uat_C1_05_capacityAboveMaximum_isRejected,PASSED,2.324,
+UAT-C10-01,PersonAEventLifecycleUatTest,uat_C10_01_editPendingEvent_staysPending,PASSED,2.475,
+UAT-C10-02,PersonAEventLifecycleUatTest,uat_C10_02_approvedEvent_hasNoEdit,PASSED,2.346,
+UAT-C10-02b,PersonAEventLifecycleUatTest,uat_C10_02b_pendingEvent_hasEdit,PASSED,2.107,
+UAT-C10-03,PersonAEventLifecycleUatTest,uat_C10_03_serverRejectsUpdateToApprovedEvent,BLOCKED,2.481,BLOCKED: needs a committee test account and an approved test event; no Firestore rules are in the repo to confirm server enforcement
+UAT-C12-01,PersonANiceToHaveUatTest,uat_C12_01_committeeMember_viewsCommitteeAndMembersLists,PASSED,5.858,
+UAT-C12-02,PersonANiceToHaveUatTest,uat_C12_02_search_byNameOrId_filtersList,PASSED,6.437,
+UAT-C12-03,PersonANiceToHaveUatTest,uat_C12_03_president_seesAddAndEditControls,PASSED,3.233,
+UAT-C12-04,PersonANiceToHaveUatTest,uat_C12_04_nonPresident_seesNoAddEditOrRemove,PASSED,3.175,
+UAT-C12-05,PersonANiceToHaveUatTest,uat_C12_05_serverRefusesNonPresidentChanges,BLOCKED,5.048,BLOCKED: no firestore.rules in the repository and no test Firebase project; president-only server enforcement cannot be checked without writing to the shared production project
+UAT-C12-06,PersonAGapUatTest,uat_C12_06_addMemberWithInvalidStudentId_showsError,PASSED,9.560,
+UAT-C2-01,PersonAEventLifecycleUatTest,uat_C2_01_eventsGroupedByStatus,PASSED,2.713,
+UAT-C2-01b,PersonAEventLifecycleUatTest,uat_C2_01b_onlyApprovedEvent_otherRowsEmpty,PASSED,1.965,
+UAT-C2-02,PersonAEventLifecycleUatTest,uat_C2_02_rejectedEvent_showsReasonAndResubmit,PASSED,2.360,
+UAT-C2-03,PersonAEventLifecycleUatTest,uat_C2_03_resubmit_sendsEventBackForApproval,PASSED,2.960,
+UAT-C2-03b,PersonAEventLifecycleUatTest,uat_C2_03b_pendingEvent_hasNoResubmit,PASSED,2.035,
+UAT-C3-01,PersonAEventLifecycleUatTest,uat_C3_01_cancelApprovedEvent_needsConfirmationThenCancels,PASSED,4.034,
+UAT-C3-01b,PersonAEventLifecycleUatTest,uat_C3_01b_cancelledEvent_showsCancelled,PASSED,2.750,
+UAT-C3-02,PersonAEventLifecycleUatTest,uat_C3_02_cancellation_notifiesEveryBookedStudent,FAILED (not implemented),1.752,NOT IMPLEMENTED: EventManager.cancelEvent only sets status CANCELLED; no notification is sent to booked students (DEF-02)
+UAT-C3-03,PersonAGapUatTest,uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved,PASSED,15.810,
+UAT-C8-01,PersonAAccessControlUatTest,uat_C8_01_committeeView_hasNoApproveOrRejectAction,PASSED,3.688,
+UAT-C8-02,PersonAAccessControlUatTest,uat_C8_02_serverRefusesCommitteeStatusChange,BLOCKED,2.145,BLOCKED: no firestore.rules in the repository (firebase.json lists functions and storage only); a live write test needs an MDP-approved test event on the shared project
+UAT-C9-01,PersonAAccessControlUatTest,uat_C9_01_committeeLogin_activeClub_getsClubSession,BLOCKED,1.640,BLOCKED: no 'committeeEmail' instrumentation argument (approved test account not supplied)
+UAT-C9-02,PersonAAccessControlUatTest,uat_C9_02_nonCommitteeAccount_isRefused,FAILED,22.613,"java.lang.AssertionError: Expected the server's refusal message, got: Incorrect Email or Password"
+UAT-C9-03,PersonAGapUatTest,uat_C9_03_inactiveClubCommitteeLogin_showsError,BLOCKED,1.754,BLOCKED: needs a committee test account whose club is inactive; none provided by MDP
+UAT-O1-01,PersonANiceToHaveUatTest,uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails,PASSED,2.847,
+UAT-O1-02,PersonANiceToHaveUatTest,uat_O1_02_eventAboutToStart_hasNotification,PASSED,2.600,
+UAT-O2-01,PersonANiceToHaveUatTest,uat_O2_01_clubEvents_shownOnCalendar,PASSED,4.245,
+UAT-O3-01,PersonANiceToHaveUatTest,uat_O3_01_clubStatistics_showTotalAndMonthCount,PASSED,11.256,
+UAT-O3-02,PersonANiceToHaveUatTest,uat_O3_02_clubStatistics_showEventsPerYear,FAILED,3.455,"java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)"
+UAT-O3-03,PersonANiceToHaveUatTest,uat_O3_03_eventStatistics_showViewsSignUpsParticipants,PASSED,2.347,
+UAT-O3-04,PersonAGapUatTest,uat_O3_04_noEvents_showsEmptyStatisticsState,PASSED,2.603,
+UAT-S1-01,PersonAAuthenticationUatTest,uat_S1_01_validStudentLogin_succeedsAsStudent,FAILED,34.574,androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 30000 ms
+UAT-S1-02,PersonAAuthenticationUatTest,uat_S1_02_emptyEmail_showsErrorAndStays,PASSED,4.023,
+UAT-S1-02b,PersonAAuthenticationUatTest,uat_S1_02b_blankEmail_showsErrorAndStays,PASSED,9.312,
+UAT-S1-03,PersonAAuthenticationUatTest,uat_S1_03_emptyPassword_showsErrorAndStays,PASSED,2.902,
+UAT-S1-04,PersonAAuthenticationUatTest,uat_S1_04_incorrectCredentials_showsErrorAndStays,PASSED,14.973,
+UAT-S1-05,PersonAAuthenticationUatTest,uat_S1_05_firstLogin_enrolsDevice,FAILED (not implemented),2.852,NOT IMPLEMENTED: no device enrolment: KeystoreManager only encrypts the session id; no device key is sent to functions/index.js
+UAT-S1-06,PersonAAuthenticationUatTest,uat_S1_06_newPhone_requiresConfirmation,FAILED (not implemented),17.080,NOT IMPLEMENTED: no device replacement prompt in LoginPage or AuthManager.logIn
+UAT-S1-07,PersonAAuthenticationUatTest,uat_S1_07_replacementPhone_24HourAttendanceLock,FAILED (not implemented),2.396,"NOT IMPLEMENTED: no device enrolment time is stored, and Check In is a Coming Soon page"
+UAT-S13-01,PersonAReminderUatTest,uat_S13_01_reminderScheduledOneHourBeforeStart,FAILED,0.011,"java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]"
+UAT-S13-02,PersonAReminderUatTest,uat_S13_02_notificationWhenCheckoutOpens,FAILED (not implemented),0.002,NOT IMPLEMENTED: no check-out window exists to trigger it (attendance pages are Coming Soon; owned by Person B)
+UAT-S13-03,PersonAReminderUatTest,uat_S13_03_cancelBooking_cancelsScheduledReminders,PASSED,0.145,
+UAT-S2-01,PersonAEventDiscoveryUatTest,uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover,PASSED,2.127,
+UAT-S2-02,PersonAEventDiscoveryUatTest,uat_S2_02_filterByEventName_matchesCaseInsensitive,PASSED,2.172,
+UAT-S2-03,PersonAEventDiscoveryUatTest,uat_S2_03_filterByClub_showsOnlySelectedClubEvents,PASSED,3.154,
+UAT-S2-04,PersonAEventDiscoveryUatTest,uat_S2_04_filterByDate_controlIsAvailable,FAILED,8.710,"java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option"
+UAT-S2-05,PersonAEventDiscoveryUatTest,uat_S2_05_filterByPoints_controlIsAvailable,FAILED,2.773,"java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option"
+UAT-S2-06,PersonAEventDiscoveryUatTest,uat_S2_06_noMatchingSearch_showsEmptyState,PASSED,2.033,
+UAT-S3-01,PersonABookingUatTest,uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats,PASSED,2.991,
+UAT-S3-02,PersonABookingUatTest,uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel,PASSED,3.729,
+UAT-S3-03,PersonABookingUatTest,uat_S3_03_lastSeatBoundary_transitionsEventToFull,PASSED,15.860,
+UAT-S3-04,PersonABookingUatTest,uat_S3_04_concurrentLastSeat_exactlyOneSucceeds,BLOCKED,2.561,BLOCKED: needs two approved test student accounts and a seeded one-seat event on a test Firebase project
+UAT-S3-05,PersonAGapUatTest,uat_S3_05_bookedEvent_appearsInProfileRegisteredList,PASSED,2.147,
+UAT-S4-01,PersonABookingUatTest,uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount,PASSED,4.895,
+UAT-S4-02,PersonABookingUatTest,uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking,BLOCKED,3.161,BLOCKED: needs a test student account with an attended participation record in Firestore
+UAT-S4-03,PersonAGapUatTest,uat_S4_03_cancelledBooking_leavesProfileRegisteredList,PASSED,4.162,
+UAT-S5-01,PersonABookingUatTest,uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp,PASSED,5.702,
+UAT-S5-02,PersonABookingUatTest,uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton,PASSED,4.956,
+UAT-S6-01,PersonABookingUatTest,uat_S6_01_overlappingBooking_isBlockedWithClashWarning,FAILED (not implemented),2.789,NOT IMPLEMENTED: no overlap check in ParticipationManager.signUp or EventRules; no clash warning exists (DEF-01)
+UAT-S6-02,PersonABookingUatTest,uat_S6_02_adjacentBooking_isAllowed,BLOCKED,2.977,"BLOCKED: depends on S6-01: without a clash check every booking is allowed, so this boundary proves nothing yet"
+UAT-X1-01,PersonADeviceSecurityUatTest,uat_X1_01_secondPhoneCheckIn_isRejected,FAILED (not implemented),0.001,NOT IMPLEMENTED: no per-device signing key and no check-in flow (Check In tab is Coming Soon)
+UAT-X1-02,PersonADeviceSecurityUatTest,uat_X1_02_enrolledPhoneCheckIn_isAccepted,FAILED (not implemented),0.000,NOT IMPLEMENTED: no check-in flow or biometric prompt in this build (Check In tab is Coming Soon)

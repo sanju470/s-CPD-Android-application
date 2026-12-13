@@ -10,6 +10,10 @@
   "person_b_complete_journeys": {
     "Not run": 36
   },
+  "person_b_implemented_supplementary_designs": 27,
+  "coverage_status": "Partial; 36 full business procedures are deferred and are not implemented/executed full-journey tests.",
+  "partner_final_evidence_verified": true,
+  "new_app_execution_for_receipt_or_scope_documentation": false,
   "raw_layers": [
     [
       "Person A runtime method outcomes",

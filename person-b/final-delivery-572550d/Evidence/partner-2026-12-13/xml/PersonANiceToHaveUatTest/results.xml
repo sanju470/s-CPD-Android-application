@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="11" failures="2" errors="0" skipped="0" time="0.000" timestamp="2026-12-13T07:47:24" hostname="localhost">
+  <testsuite name="com.example.myapplication.PersonANiceToHaveUatTest" tests="11" failures="2" errors="0" skipped="0" time="50.501" timestamp="2026-12-13T07:47:24" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="uat_C12_05_serverRefusesNonPresidentChanges" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="5.048">
+      <failure>org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository and no test Firebase project; president-only server enforcement cannot be checked without writing to the shared production project
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.blocked(PersonAUatTestHelpers.kt:89)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_C12_05_serverRefusesNonPresidentChanges(PersonANiceToHaveUatTest.kt:129)
+</failure>
+    </testcase>
+    <testcase name="uat_C12_01_committeeMember_viewsCommitteeAndMembersLists" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="5.858" />
+    <testcase name="uat_O3_01_clubStatistics_showTotalAndMonthCount" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="11.256" />
+    <testcase name="uat_O2_01_clubEvents_shownOnCalendar" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="4.245" />
+    <testcase name="uat_O1_02_eventAboutToStart_hasNotification" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="2.600" />
+    <testcase name="uat_O3_02_clubStatistics_showEventsPerYear" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="3.455">
+      <failure>java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_O3_02_clubStatistics_showEventsPerYear(PersonANiceToHaveUatTest.kt:197)
+</failure>
+    </testcase>
+    <testcase name="uat_C12_04_nonPresident_seesNoAddEditOrRemove" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="3.175" />
+    <testcase name="uat_C12_03_president_seesAddAndEditControls" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="3.233" />
+    <testcase name="uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="2.847" />
+    <testcase name="uat_O3_03_eventStatistics_showViewsSignUpsParticipants" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="2.347" />
+    <testcase name="uat_C12_02_search_byNameOrId_filtersList" classname="com.example.myapplication.PersonANiceToHaveUatTest" time="6.437" />
+  </testsuite>
+</testsuites>
