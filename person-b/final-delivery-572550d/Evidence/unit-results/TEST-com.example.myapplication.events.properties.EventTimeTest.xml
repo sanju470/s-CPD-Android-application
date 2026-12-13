@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.properties.EventTimeTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.586Z" hostname="DESKTOP-ARFTRCL" time="0.007">
+  <properties/>
+  <testcase name="thirtyMinutesBeforeStart_isOngoing" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <testcase name="pendingRejectedOrCancelledEvent_isNotApproved" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <testcase name="pendingEvent_isNotInAnySection" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <testcase name="duringEvent_isOngoing" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.0"/>
+  <testcase name="afterEnd_isPrevious" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <testcase name="atEndTime_isPrevious" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.0"/>
+  <testcase name="hourBeforeStart_isUpcoming" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <testcase name="thirtyOneMinutesBeforeStart_isStillUpcoming" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.0"/>
+  <testcase name="approvedEvent_isApproved" classname="com.example.myapplication.events.properties.EventTimeTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

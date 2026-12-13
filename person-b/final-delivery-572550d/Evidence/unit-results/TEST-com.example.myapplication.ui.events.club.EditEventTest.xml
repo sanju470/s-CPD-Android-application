@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.events.club.EditEventTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:53.317Z" hostname="DESKTOP-ARFTRCL" time="0.038">
+  <properties/>
+  <testcase name="loadEvent_fillsTheFormAndKeepsTheEventId" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.013"/>
+  <testcase name="newEvent_hasNoEventId" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.0"/>
+  <testcase name="failedSubmit_keepsTheFormAndTheEventId" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.006"/>
+  <testcase name="successfulDraftSave_marksDraftSaved" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.004"/>
+  <testcase name="submittingASavedEventWithoutAnEpf_isNotSaved" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.0"/>
+  <testcase name="loadEvent_splitsTheEpfFromTheAttachments" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.001"/>
+  <testcase name="successfulSubmit_marksSubmitted" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.003"/>
+  <testcase name="loadEvent_withoutAnEpf_hasNoEpf" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.001"/>
+  <testcase name="savingASavedDraft_savesChangesAsDraftNotANewDraft" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.005"/>
+  <testcase name="submittingASavedEvent_savesChangesAsPendingNotCreate" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.004"/>
+  <testcase name="savingASavedDraftWithoutAnEpf_isAllowed" classname="com.example.myapplication.ui.events.club.EditEventTest" time="0.001"/>
+  <system-out><![CDATA[Error: java.lang.Exception: This event is approved and can no longer be edited]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

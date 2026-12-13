@@ -1,0 +1,47 @@
+[
+  {
+    "mode": "qr-retest",
+    "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+    "file": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
+    "sha256": "7cf6f53932fcf470245f029dc173a4b331517ba3b58aaa00ea33d7d523073f92",
+    "complete": true,
+    "seconds": 29.08,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "projector_rotatesAtRequiredTenSecondBoundary",
+        "raw_outcome": "Failed",
+        "detail": "org.junit.ComparisonFailure: C4: QR must remain unchanged throughout the first 10-second interval expected:<...andidate-event:IN:42[8:BKGSG3FV]> but was:<...andidate-event:IN:42[9:JW8XDPRQ]>",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "backupCode_isHiddenUntilRequestedAndCanBeHiddenAgain",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "switchingToCheckout_hidesBackupAndShowsCheckoutHeading",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "token_isRejectedAfterTenSecondValidityLimit",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: X2: verification after 10 seconds must reject the original code",
+        "status_code": -2
+      }
+    ]
+  }
+]

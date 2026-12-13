@@ -1,0 +1,8 @@
+{
+  "private_input_absence_independently_checked": true,
+  "local_database_stopped": true,
+  "local_port_mapping_removed_by_runner": true,
+  "emulator_started_for_this_run_stop_requested": true,
+  "shared_business_records_written": false,
+  "authentication_cleanup": "Suite signs out and requests revocation when a saved session exists; no independent server revocation claim."
+}

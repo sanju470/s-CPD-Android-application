@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.notifications.properties.NotificationRulesTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.840Z" hostname="DESKTOP-ARFTRCL" time="0.019">
+  <properties/>
+  <testcase name="newestFirst_putsTheNewestFirst" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.009"/>
+  <testcase name="newestFirst_noNotifications_isEmpty" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.001"/>
+  <testcase name="timeText_morning_showsAm" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.001"/>
+  <testcase name="newestFirst_aNotificationWithoutATimeGoesLast" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.001"/>
+  <testcase name="timeText_noTimeYet_isEmpty" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.001"/>
+  <testcase name="timeText_noon_showsTwelvePm" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.002"/>
+  <testcase name="timeText_afternoon_showsPm" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.0"/>
+  <testcase name="timeText_midnight_showsTwelveAm" classname="com.example.myapplication.notifications.properties.NotificationRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

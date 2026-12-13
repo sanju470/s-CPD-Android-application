@@ -1,0 +1,53 @@
+{
+  "snapshot": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+  "designed_cases": 109,
+  "requirement_ids": 39,
+  "person_a_classified": {
+    "Passed": 48,
+    "Blocked": 12,
+    "Failed": 13
+  },
+  "person_b_complete_journeys": {
+    "Not run": 36
+  },
+  "raw_layers": [
+    [
+      "Person A runtime method outcomes",
+      "48",
+      "4",
+      "21",
+      "73"
+    ],
+    [
+      "Person B component/readiness/projector",
+      "9",
+      "5",
+      "0",
+      "14"
+    ],
+    [
+      "Person B local persistence/editor",
+      "8",
+      "0",
+      "0",
+      "8"
+    ],
+    [
+      "Person B live supplied student",
+      "0",
+      "1",
+      "4",
+      "5"
+    ],
+    [
+      "Existing MDP profile regression",
+      "5",
+      "0",
+      "0",
+      "5"
+    ]
+  ],
+  "unit_tests": 431,
+  "unit_failures_errors": 0,
+  "runtime_methods": 105
+}

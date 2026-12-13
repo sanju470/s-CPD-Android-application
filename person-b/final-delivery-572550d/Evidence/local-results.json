@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "local",
+    "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+    "file": "local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt",
+    "sha256": "faf81e752d3269b1d23e98651144ed9d6d0a57bed70ccde32ccb5240be7b11f4",
+    "complete": true,
+    "seconds": 10.758,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "newParticipant_createsIdentifiedAttendanceWithServerTimestamp",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "repeatedSave_hasOneRowAndReaderReturnsLatestCheckout",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "updateExistingBooking_persistsTimesAndPreservesMetadata",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "attendedCount_excludesOtherEventsAndUnattendedBookings",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendancePersistenceTest",
+        "method": "clearingCheckout_removesPreviouslyStoredTimestamp",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  },
+  {
+    "mode": "local",
+    "class": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+    "file": "local-PersonBLocalAttendanceUiTest-20261214-023815.txt",
+    "sha256": "e43ee0a8cb607d6d1e12a8edf70d3d4b9e92fc15f63d624077768688daf62855",
+    "complete": true,
+    "seconds": 34.654,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "validCheckout_persistsAndReloadsOnConnectedPage",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "checkoutBeforeCheckin_keepsEditorAndStoredCheckin",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBLocalAttendanceUiTest",
+        "method": "invalidCheckout_keepsEditorAndDoesNotWriteTimestamp",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  }
+]

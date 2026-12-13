@@ -1,0 +1,187 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonANiceToHaveUatTest:
+INSTRUMENTATION_STATUS: test=uat_C12_05_serverRefusesNonPresidentChanges
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository and no test Firebase project; president-only server enforcement cannot be checked without writing to the shared production project
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.blocked(PersonAUatTestHelpers.kt:89)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_C12_05_serverRefusesNonPresidentChanges(PersonANiceToHaveUatTest.kt:129)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonANiceToHaveUatTest:
+INSTRUMENTATION_STATUS: test=uat_C12_05_serverRefusesNonPresidentChanges
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C12_01_committeeMember_viewsCommitteeAndMembersLists
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C12_01_committeeMember_viewsCommitteeAndMembersLists
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O3_01_clubStatistics_showTotalAndMonthCount
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_O3_01_clubStatistics_showTotalAndMonthCount
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O2_01_clubEvents_shownOnCalendar
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_O2_01_clubEvents_shownOnCalendar
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O1_02_eventAboutToStart_hasNotification
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_O1_02_eventAboutToStart_hasNotification
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O3_02_clubStatistics_showEventsPerYear
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_O3_02_clubStatistics_showEventsPerYear(PersonANiceToHaveUatTest.kt:197)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_O3_02_clubStatistics_showEventsPerYear(com.example.myapplication.PersonANiceToHaveUatTest):
+java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_O3_02_clubStatistics_showEventsPerYear(PersonANiceToHaveUatTest.kt:197)
+
+INSTRUMENTATION_STATUS: test=uat_O3_02_clubStatistics_showEventsPerYear
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C12_04_nonPresident_seesNoAddEditOrRemove
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C12_04_nonPresident_seesNoAddEditOrRemove
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C12_03_president_seesAddAndEditControls
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C12_03_president_seesAddAndEditControls
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_O3_03_eventStatistics_showViewsSignUpsParticipants
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_O3_03_eventStatistics_showViewsSignUpsParticipants
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C12_02_search_byNameOrId_filtersList
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonANiceToHaveUatTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C12_02_search_byNameOrId_filtersList
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 104.203
+There was 1 failure:
+1) uat_O3_02_clubStatistics_showEventsPerYear(com.example.myapplication.PersonANiceToHaveUatTest)
+java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonANiceToHaveUatTest.uat_O3_02_clubStatistics_showEventsPerYear(PersonANiceToHaveUatTest.kt:197)
+
+FAILURES!!!
+Tests run: 11,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

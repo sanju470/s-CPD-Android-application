@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.clubs.ClubPeopleTest" tests="42" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:50.599Z" hostname="DESKTOP-ARFTRCL" time="0.217">
+  <properties/>
+  <testcase name="positionError_blankAsksForAPosition" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.071"/>
+  <testcase name="withoutDuplicates_keepsDifferentRolesOfOnePerson" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="presidentOf_noPresidentYet" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="hasRole_falseForAnotherRoleOfTheSamePerson" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="canManage_nobodyWhenThereIsNoPresident" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="isBlocked_untilTheBlockEnds" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="positionText_isThePositionSavedInTheMembership" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="positionText_ignoresSpacesAroundThePosition" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.0"/>
+  <testcase name="positionError_presidentIsOnlyALabel" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="isPresident_memberRowIsNot" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.003"/>
+  <testcase name="search_findsByName" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.042"/>
+  <testcase name="withoutDuplicates_keepsOneRowForTheSamePersonAndRole" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="hasRole_trueForTheSamePersonAndRole" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="search_ignoresSpacesAroundTheText" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="canManage_onlyThePresident" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="search_findsByStudentId" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.003"/>
+  <testcase name="blockedUntil_removedBeforeSeptember_isThisSeptember" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="blockedUntil_removedInDecember_isNextYear" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="blockedUntil_removedOnTheLastDayOfAugust_isTheNextDay" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="canManage_nobodyWhenLoggedOut" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="unblockDateText_writesFirstSeptemberOfThatYear" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="isPresident_followsTheIsPresidentField" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="ofRole_keepsOnlyThatRole" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="positionLabel_namesEachRole" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="isBlocked_neverRemovedIsNotBlocked" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="presidentOf_findsTheCommitteeMemberWhoIsPresident" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.0"/>
+  <testcase name="search_blankKeepsEveryone" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="studentIdError_anIdHasNoError" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="positionError_aPositionHasNoError" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="sortedByName_ignoresCapitalLetters" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="positionError_overTheLimitIsNotAllowed" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="search_ignoresCapitalLetters" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="blockedUntil_removedOnFirstSeptember_isNextYear" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="search_withNoMatch_isEmpty" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="blockedMessage_saysWhenTheyCanJoin" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.002"/>
+  <testcase name="hasRole_falseForSomeoneNotInTheClub" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="ofRole_withNobodyInTheRole_isEmpty" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="positionText_withoutAPosition_showsTheRole" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.0"/>
+  <testcase name="positionError_atTheLimitIsAllowed" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.001"/>
+  <testcase name="withoutDuplicates_keepsTheRowWithAPosition" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.003"/>
+  <testcase name="studentIdError_blankAsksForAnId" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <testcase name="positionError_vicePresidentIsAllowed" classname="com.example.myapplication.clubs.ClubPeopleTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

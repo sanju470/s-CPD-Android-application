@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.clubs.MembershipDocumentTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:50.996Z" hostname="DESKTOP-ARFTRCL" time="0.043">
+  <properties/>
+  <testcase name="missingRole_isReadFromTheDocumentId" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.019"/>
+  <testcase name="positionWithSpacesAround_isTrimmed" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="fieldThatIsThere_winsOverTheDocumentId" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.003"/>
+  <testcase name="noPositionField_givesABlankPosition" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="unknownRoleEverywhere_isNull" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="knownClubIdWithUnderscore_endsWhereItIs" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="blankField_isReadFromTheDocumentId" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.0"/>
+  <testcase name="documentIdOfAnotherForm_withNoFields_isNull" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.0"/>
+  <testcase name="noFields_areReadFromTheDocumentId" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.002"/>
+  <testcase name="missingUid_isReadFromTheDocumentId" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="isPresidentField_isRead" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.004"/>
+  <testcase name="allFields_areUsedAsTheyAre" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <testcase name="roleFromName_ignoresCapitalLettersAndSpaces" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.0"/>
+  <testcase name="positionField_isRead" classname="com.example.myapplication.clubs.MembershipDocumentTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

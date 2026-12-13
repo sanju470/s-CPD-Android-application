@@ -1,6 +1,12 @@
 # Person B — Atif's testing and handover
 
-Updated 13 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+Updated 14 December 2026. This folder contains Person B's QA work and the reconciled combined test package. It is an **overlay for the MDP Android project**, not a standalone Android application. This branch starts from Person-A (`4c2cdef`); the existing Person A files are preserved.
+
+## Final combined delivery: SQA Group 11 / MDP Group K
+
+Use the [final delivery folder](final-delivery-572550d/README.md) and [submission ZIP](COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip). The assessed commit is **572550d**, matching the supplied fixed partner package at Atif's request. The package contains one combined test-plan PDF, one combined final-report PDF, Kotlin source-only UI tests/helpers, repeat instructions and fresh evidence. All 109 designs are traced across the 39 current requirement/scenario IDs. PA-/PB- case prefixes keep overlapping statistics designs distinct.
+
+MDP main was also rechecked at **5df82f5**; its newer scanner/device-key/offline changes are outside this selected cut-off. Person A's GitHub branch remains at 7abfa9b, so the newer fixed attachment is attributed separately. The final report preserves failures, source-inspection classifications and unexecuted journeys; it does not claim full acceptance. Earlier c83f0b0 reports and working ZIPs below remain historical.
 
 ## Report preparation and final case records: 13 December
 
@@ -14,7 +20,7 @@ The received 11-file Person A package exactly matches the ZIP on `Person-a-(sub)
 
 **MDP main is now d23571a. Person B's last verified execution remains c83f0b0 below.** No tests were rerun for this duplicate-package review. Agree the assessed version and port/retest affected sources before presenting our older results as evidence for the new main.
 
-## Last verified tests: c83f0b0, 11 December
+## Historical c83f0b0 tests: 11 December
 
 **Start with [latest-main/README.md](latest-main/README.md)** for c83f0b0. This ports Person B to the latest schema/APIs and includes actual student authentication/read-only results: **19 passed / 3 failed local checks; 4 passed / 1 failed live checks; 58 unit passes**. All eight local database/editor methods passed. The student has no participant records, so genuine history/award tests remain unavailable. The scanner still shows Coming soon after successful login.
 

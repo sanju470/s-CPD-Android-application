@@ -1,0 +1,13 @@
+{
+  "zip_integrity": "passed",
+  "files": 96,
+  "case_records": 109,
+  "requirements": 39,
+  "runtime_methods": 105,
+  "existing_unit_tests": 431,
+  "partner_sources_unchanged": true,
+  "private_value_scan": "passed",
+  "production_kotlin_unchanged": true,
+  "zip_sha256": "9463f6e9b1559b9109320b94865c670b210bda5456863ab7d2d261adb0d2985e",
+  "pdf_layout_review": "All 57 plan pages and 17 report pages rendered and visually inspected; focused findings pages checked at readable size."
+}

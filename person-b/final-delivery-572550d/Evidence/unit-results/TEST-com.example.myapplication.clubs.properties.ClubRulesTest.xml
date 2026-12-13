@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.clubs.properties.ClubRulesTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:51.166Z" hostname="DESKTOP-ARFTRCL" time="0.069">
+  <properties/>
+  <testcase name="popularity_mostMembersFirst" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.017"/>
+  <testcase name="categories_keepOnlyTicked" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.003"/>
+  <testcase name="alphabetical_ignoresCapitals" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.036"/>
+  <testcase name="joinedClub_isJoined" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.001"/>
+  <testcase name="isBase64_encodedText_isTrue" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.002"/>
+  <testcase name="name_matchesIgnoringCase" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.0"/>
+  <testcase name="isBase64_emptyOrWrongLengthOrWrongLetters_isFalse" classname="com.example.myapplication.clubs.properties.ClubRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

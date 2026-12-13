@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.properties.EventValidationTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.601Z" hostname="DESKTOP-ARFTRCL" time="0.063">
+  <properties/>
+  <testcase name="dateEndBeforeStart_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.002"/>
+  <testcase name="zeroTarget_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="blankCategory_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="everyWrongField_isReportedAtOnce" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="zeroCapacity_meansNoLimit" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="blankVenue_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="blankActivityType_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="endBeforeStart_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="validEvent_hasNoError" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="overMaxCapacity_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="negativeCapacity_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="endEqualToStart_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="startInThePast_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="bigTarget_isAllowed" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="noDates_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="draftPendingAndDeniedEventsCanBeEdited" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.002"/>
+  <testcase name="search_matchesTitleVenueAndIgnoresCase" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.017"/>
+  <testcase name="overMaxPoints_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.007"/>
+  <testcase name="zeroPoints_isAllowed" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.001"/>
+  <testcase name="isFull_whenBookedReachesCapacity" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.004"/>
+  <testcase name="dateInThePast_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.003"/>
+  <testcase name="epf_isNeeded" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.005"/>
+  <testcase name="blankTitle_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="onlyPendingOrApprovedCanBeCancelled" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <testcase name="negativePoints_isRejected" classname="com.example.myapplication.events.properties.EventValidationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

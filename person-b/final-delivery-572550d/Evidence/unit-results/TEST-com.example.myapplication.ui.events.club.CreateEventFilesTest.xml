@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.events.club.CreateEventFilesTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:53.239Z" hostname="DESKTOP-ARFTRCL" time="0.025">
+  <properties/>
+  <testcase name="setPosterAlternativeText_changesOnlyThatPoster" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.011"/>
+  <testcase name="removePoster_removesOnlyThatOne" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.001"/>
+  <testcase name="addAttachment_keepsThemInOrderAndClearsTheMessage" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.001"/>
+  <testcase name="setPosterAlternativeText_positionOutsideTheList_changesNothing" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.004"/>
+  <testcase name="removeAttachment_removesOnlyThatOne" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.0"/>
+  <testcase name="removeAttachment_positionOutsideTheList_changesNothing" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.0"/>
+  <testcase name="removePoster_positionOutsideTheList_changesNothing" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.001"/>
+  <testcase name="showMessage_showsTheMessageOnTheForm" classname="com.example.myapplication.ui.events.club.CreateEventFilesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

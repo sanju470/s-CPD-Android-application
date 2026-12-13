@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.components.LoadingAnimationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.892Z" hostname="DESKTOP-ARFTRCL" time="0.022">
+  <properties/>
+  <testcase name="countOfThree" classname="com.example.myapplication.ui.components.LoadingAnimationTest" time="0.015"/>
+  <testcase name="animalLoops" classname="com.example.myapplication.ui.components.LoadingAnimationTest" time="0.006"/>
+  <testcase name="animalLoopsBack" classname="com.example.myapplication.ui.components.LoadingAnimationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

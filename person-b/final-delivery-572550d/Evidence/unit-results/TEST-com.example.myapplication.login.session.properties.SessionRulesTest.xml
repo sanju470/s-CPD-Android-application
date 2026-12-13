@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.login.session.properties.SessionRulesTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.773Z" hostname="DESKTOP-ARFTRCL" time="0.054">
+  <properties/>
+  <testcase name="studentRole_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.007"/>
+  <testcase name="accessToken_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.003"/>
+  <testcase name="sessionIdNotText_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.002"/>
+  <testcase name="accessTokenWithoutExpiry_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="blankSessionId_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="accessTokenWithIntExpiry_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="missingSessionId_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.002"/>
+  <testcase name="timeout_isUnreachable" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.009"/>
+  <testcase name="serverError_isUnreachable" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="noCode_isUnreachable" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="expiryWithoutAccessToken_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="noClubId_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.005"/>
+  <testcase name="rotatedId_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="expiryNotANumber_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.003"/>
+  <testcase name="invalidArgument_isInvalid" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.002"/>
+  <testcase name="unknownRole_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="committeeRole_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="replyNotAMap_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.002"/>
+  <testcase name="missingRole_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="noNetwork_isUnreachable" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="noRotatedId_isNull" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="clubId_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="sessionId_isRead" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <testcase name="permissionDenied_isInvalid" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.001"/>
+  <testcase name="unauthenticated_isInvalid" classname="com.example.myapplication.login.session.properties.SessionRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.events.club.CreateDraftTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.922Z" hostname="DESKTOP-ARFTRCL" time="0.31">
+  <properties/>
+  <testcase name="failedSaveWithoutAMessage_usesADefault" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.283"/>
+  <testcase name="failedSave_keepsTheFormAndShowsTheMessage" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.008"/>
+  <testcase name="titleOnly_savesADraftNotAnEvent" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.001"/>
+  <testcase name="noEpfAndNoDate_stillSavesADraft" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.003"/>
+  <testcase name="successfulSave_clearsTheFormAndMarksDraftSaved" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.007"/>
+  <testcase name="textInANumberBox_doesNotSaveADraft" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.001"/>
+  <testcase name="noTitle_doesNotSaveADraft" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.002"/>
+  <testcase name="secondTapWhileSaving_isIgnored" classname="com.example.myapplication.ui.events.club.CreateDraftTest" time="0.001"/>
+  <system-out><![CDATA[Error: java.lang.ExceptionError: java.lang.Exception: No network]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

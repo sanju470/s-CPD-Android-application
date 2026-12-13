@@ -1,0 +1,14 @@
+{
+  "reason": "A boundary-only assertion did not establish stability throughout the required first 10 seconds. Pinned implementation uses 7-second slots. Add the missing stability assertion, retain initial transcript and count only latest rerun.",
+  "previous_source_sha256": "68aa4c06f485c47a38e108b101475edb2d6588b1eced4e25f1d20481350ce545",
+  "latest_evidence": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
+  "latest_raw_counts": {
+    "Passed": 3,
+    "Failed": 2
+  },
+  "initial_raw_counts": {
+    "Passed": 4,
+    "Failed": 1
+  },
+  "counting_rule": "Latest run counted once; initial source/transcript retained only for harness history."
+}

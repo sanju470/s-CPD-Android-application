@@ -1,5 +1,7 @@
 # Latest-main Person B handover — 11 December 2026
 
+**Historical snapshot:** the [final combined delivery prepared 14 December](../final-delivery-572550d/README.md) aligns both contributions to 572550d and contains newer execution evidence. This folder remains the original c83f0b0 handover; do not transfer its results to a different build.
+
 Use this folder for **MDP c83f0b0**, not the older person-b/overlay (17f35ee). The old overlay and v2/v3 packages remain historical evidence. This folder is QA source/docs, not a standalone Android app.
 
 **13 December preparation:** the [report contribution and 36-case result register](../submission-preparation/2026-12-13/README.md) reconciles the available evidence without a new app run. The tracked plan/JSON now includes explicit complete-journey statuses; the original 11 December versions are archived. The existing v4 ZIP is unchanged historical content, not a regenerated 13 December package.

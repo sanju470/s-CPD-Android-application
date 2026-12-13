@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.EventMediaLinkTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.327Z" hostname="DESKTOP-ARFTRCL" time="0.005">
+  <properties/>
+  <testcase name="posterTooBigMessage_showsTheLimit" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.001"/>
+  <testcase name="httpAddress_isALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <testcase name="base64Text_isNotALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.001"/>
+  <testcase name="httpsAddress_isALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <testcase name="linkInTheMiddleOfText_isNotALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <testcase name="otherWebSchemes_areNotLinks" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <testcase name="blankText_isNotALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <testcase name="linkWithSpacesAround_isALink" classname="com.example.myapplication.events.EventMediaLinkTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

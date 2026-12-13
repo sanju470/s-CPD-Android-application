@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.events.component.EventPiecesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:53.364Z" hostname="DESKTOP-ARFTRCL" time="0.427">
+  <properties/>
+  <testcase name="labelText_notRequired_addsAColonOnly" classname="com.example.myapplication.ui.events.component.EventPiecesTest" time="0.26"/>
+  <testcase name="eventSessions_noListOfDates_usesTheStartAndEnd" classname="com.example.myapplication.ui.events.component.EventPiecesTest" time="0.001"/>
+  <testcase name="labelText_required_addsARedStar" classname="com.example.myapplication.ui.events.component.EventPiecesTest" time="0.163"/>
+  <testcase name="eventSessions_withAListOfDates_usesTheList" classname="com.example.myapplication.ui.events.component.EventPiecesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

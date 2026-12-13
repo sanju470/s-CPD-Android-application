@@ -1,5 +1,7 @@
 # Person B report and final case records - 13 December 2026
 
+**Superseded for delivery:** use the [combined 14 December package](../../final-delivery-572550d/README.md), which aligns both contributions to 572550d and includes fresh execution records. This dated contribution is preserved as historical evidence.
+
 Prepared from the recorded 11 December runs on **c83f0b05083daff85028fdef72b7d8e391bea9aa**. This is Person B's contribution for group-report assembly, not a new test run or the final combined coursework ZIP.
 
 - [Readable report PDF](output/pdf/PersonB_Final_Report_Contribution.pdf)

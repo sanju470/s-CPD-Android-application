@@ -1,0 +1,776 @@
+[
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAAccessControlUatTest",
+    "file": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+    "sha256": "4925e169d7a6e79520cccd8426e233012ca20c79431125aa357371f0b3e08b4a",
+    "complete": true,
+    "seconds": 68.566,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_A3_01_serverRefusesApprovalEscalation",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: same dependency as C8-02: no Firestore rules in the repository and no approved test event for a write test",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_C9_02_nonCommitteeAccount_isRefused",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_C8_01_committeeView_hasNoApproveOrRejectAction",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_A3_02_studentAccount_cannotObtainCommitteeRole",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_C8_02_serverRefusesCommitteeStatusChange",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository (firebase.json lists functions and storage only); a live write test needs an MDP-approved test event on the shared project",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAccessControlUatTest",
+        "method": "uat_C9_01_committeeLogin_activeClub_getsClubSession",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no 'committeeEmail' instrumentation argument (approved test account not supplied)",
+        "status_code": -4
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+    "file": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+    "sha256": "51a4849e172535c245341a274288b4a3893313f37aae8ba0b2d90c4a980ec829",
+    "complete": true,
+    "seconds": 67.773,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_06_newPhone_requiresConfirmation",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device replacement prompt in LoginPage or AuthManager.logIn",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_02b_blankEmail_showsErrorAndStays",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_07_replacementPhone_24HourAttendanceLock",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment time is stored, and Check In is a Coming Soon page",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_05_firstLogin_enrolsDevice",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment: KeystoreManager only encrypts the session id; no device key is sent to functions/index.js",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_03_emptyPassword_showsErrorAndStays",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_02_emptyEmail_showsErrorAndStays",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_04_incorrectCredentials_showsErrorAndStays",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAAuthenticationUatTest",
+        "method": "uat_S1_01_validStudentLogin_succeedsAsStudent",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+        "status_code": -4
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonABookingUatTest",
+    "file": "normal-PersonABookingUatTest-20261214-022329.txt",
+    "sha256": "c990072592be45f83b9e03d0a25a9d1451fc715d47a1de0fab0bfaed063269a4",
+    "complete": true,
+    "seconds": 78.655,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S3_04_concurrentLastSeat_exactlyOneSucceeds",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: needs two approved test student accounts and a seeded one-seat event on a test Firebase project",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: needs a test student account with an attended participation record in Firestore",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S6_01_overlappingBooking_isBlockedWithClashWarning",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no overlap check in ParticipationManager.signUp or EventRules; no clash warning exists (DEF-01)",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S6_02_adjacentBooking_isAllowed",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: depends on S6-01: without a clash check every booking is allowed, so this boundary proves nothing yet",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonABookingUatTest",
+        "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonADeviceSecurityUatTest",
+    "file": "normal-PersonADeviceSecurityUatTest-20261214-022447.txt",
+    "sha256": "39fb880a52a23011fafaafb161e09585902e7d31f8a0efa45a87209927783de2",
+    "complete": true,
+    "seconds": 15.4,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonADeviceSecurityUatTest",
+        "method": "uat_X1_01_secondPhoneCheckIn_isRejected",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no per-device signing key and no check-in flow (Check In tab is Coming Soon)",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonADeviceSecurityUatTest",
+        "method": "uat_X1_02_enrolledPhoneCheckIn_isAccepted",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no check-in flow or biometric prompt in this build (Check In tab is Coming Soon)",
+        "status_code": -4
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+    "file": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+    "sha256": "7ec80920ecc04181b6446579a5383855fa8957c102fec67c0e1cc53351948c5c",
+    "complete": true,
+    "seconds": 69.438,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_04_filterByDate_controlIsAvailable",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventDiscoveryUatTest",
+        "method": "uat_S2_05_filterByPoints_controlIsAvailable",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option",
+        "status_code": -2
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+    "file": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+    "sha256": "c1acea1a1e3b088bb38de6edbae910544c6967a2232c3a11e4b10783a172a70e",
+    "complete": true,
+    "seconds": 188.366,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_03_endBeforeStart_isRejectedAndNothingSent",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C10_03_serverRejectsUpdateToApprovedEvent",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: needs a committee test account and an approved test event; no Firestore rules are in the repo to confirm server enforcement",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_02_missingRequiredFields_showFieldErrorsAndNothingSent",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C10_01_editPendingEvent_staysPending",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_01_validSubmission_isSentAndShowsPendingApproval",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C2_01b_onlyApprovedEvent_otherRowsEmpty",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C10_02b_pendingEvent_hasEdit",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C3_01_cancelApprovedEvent_needsConfirmationThenCancels",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_05_capacityAboveMaximum_isRejected",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C2_03b_pendingEvent_hasNoResubmit",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C2_01_eventsGroupedByStatus",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_03b_endEqualsStart_isRejectedAndNothingSent",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C1_04_missingEpf_blocksSubmission",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C2_03_resubmit_sendsEventBackForApproval",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C10_02_approvedEvent_hasNoEdit",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C3_01b_cancelledEvent_showsCancelled",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C2_02_rejectedEvent_showsReasonAndResubmit",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAEventLifecycleUatTest",
+        "method": "uat_C3_02_cancellation_notifiesEveryBookedStudent",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: EventManager.cancelEvent only sets status CANCELLED; no notification is sent to booked students (DEF-02)",
+        "status_code": -4
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAGapUatTest",
+    "file": "normal-PersonAGapUatTest-20261214-022920.txt",
+    "sha256": "445da8728e2849dac708da432d03933b1e505d1d2e962efaab882ff9f15efb70",
+    "complete": true,
+    "seconds": 76.715,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_S4_03_cancelledBooking_leavesProfileRegisteredList",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_A3_03_selfSignUp_onlyGrantsStudentRole",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no self-signup in the app: AuthManager.signUp has no callers and accounts are created by admin AddUser",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_C12_06_addMemberWithInvalidStudentId_showsError",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_O3_04_noEvents_showsEmptyStatisticsState",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_C9_03_inactiveClubCommitteeLogin_showsError",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: needs a committee test account whose club is inactive; none provided by MDP",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAGapUatTest",
+        "method": "uat_S3_05_bookedEvent_appearsInProfileRegisteredList",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+    "file": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+    "sha256": "f50728de45e23d72482bb13a87a75927ca3e857d09244eadd663e3d1a410f852",
+    "complete": true,
+    "seconds": 115.246,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_C12_05_serverRefusesNonPresidentChanges",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository and no test Firebase project; president-only server enforcement cannot be checked without writing to the shared production project",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_C12_01_committeeMember_viewsCommitteeAndMembersLists",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O3_01_clubStatistics_showTotalAndMonthCount",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O2_01_clubEvents_shownOnCalendar",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O1_02_eventAboutToStart_hasNotification",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O3_02_clubStatistics_showEventsPerYear",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_C12_04_nonPresident_seesNoAddEditOrRemove",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_C12_03_president_seesAddAndEditControls",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_O3_03_eventStatistics_showViewsSignUpsParticipants",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonANiceToHaveUatTest",
+        "method": "uat_C12_02_search_byNameOrId_filtersList",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonAReminderUatTest",
+    "file": "normal-PersonAReminderUatTest-20261214-023232.txt",
+    "sha256": "6a79983f6634a17e5e857f82e9a085f585f4c5cd465fb90606e40ae1326e1f3c",
+    "complete": true,
+    "seconds": 13.067,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonAReminderUatTest",
+        "method": "uat_S13_02_notificationWhenCheckoutOpens",
+        "raw_outcome": "Skipped",
+        "detail": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no check-out window exists to trigger it (attendance pages are Coming Soon; owned by Person B)",
+        "status_code": -4
+      },
+      {
+        "class": "com.example.myapplication.PersonAReminderUatTest",
+        "method": "uat_S13_03_cancelBooking_cancelsScheduledReminders",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonAReminderUatTest",
+        "method": "uat_S13_01_reminderScheduledOneHourBeforeStart",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]",
+        "status_code": -2
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonBReadinessTest",
+    "file": "normal-PersonBReadinessTest-20261214-023245.txt",
+    "sha256": "779525533e2baf9081ba9126fc0a5a5f5271b38fac3d0e12a4fbab710c779c5a",
+    "complete": true,
+    "seconds": 53.853,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBReadinessTest",
+        "method": "profileTab_opensProfileAndExplainsMissingLogin",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBReadinessTest",
+        "method": "scanTab_doesNotStopAtComingSoon",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBReadinessTest",
+        "method": "committeeAttendance_doesNotStopAtComingSoon",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+    "file": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt",
+    "sha256": "cd7fd73a497cb166790d4339cac35d9dbb43263f2b1f8b4048d26936bcff03c9",
+    "complete": true,
+    "seconds": 73.601,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "clubStatistics_countsAttendedStudentsRatherThanEverySignup",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Expected statistics row 'Average number of participants' to show '3'",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "eventStatistics_showsViewsSignupsAndActualParticipants",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "attendanceEditor_forwardsCheckoutAndClosesAfterSuccessfulCallback",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "clubStatistics_monthNavigationChangesEventCount",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "eventStatistics_emptyDataShowsZeroCounts",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBStatisticsAndAttendanceUiTest",
+        "method": "attendanceEditor_keepsDialogAndExplainsRejectedSave",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+    "file": "normal-PersonBProjectorSnapshotTest-20261214-023453.txt",
+    "sha256": "8c0d4065d67e65580675113fcaf5acf379927f561470346fc95d9f38c9a783bc",
+    "complete": true,
+    "seconds": 59.829,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "projector_rotatesAtRequiredTenSecondBoundary",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "backupCode_isHiddenUntilRequestedAndCanBeHiddenAgain",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "switchingToCheckout_hidesBackupAndShowsCheckoutHeading",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBProjectorSnapshotTest",
+        "method": "token_isRejectedAfterTenSecondValidityLimit",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: X2: verification after 10 seconds must reject the original code",
+        "status_code": -2
+      }
+    ]
+  },
+  {
+    "mode": "normal",
+    "class": "com.example.myapplication.ui.user.ProfileContentTest",
+    "file": "normal-ProfileContentTest-20261214-023553.txt",
+    "sha256": "2619fa86bc94df2ab9719e936145e194d72f1ec0408f91edd0e084b2f995b1e4",
+    "complete": true,
+    "seconds": 34.296,
+    "tests": [
+      {
+        "class": "com.example.myapplication.ui.user.ProfileContentTest",
+        "method": "sectionTitles_openTheirOwnSeeAll",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.ui.user.ProfileContentTest",
+        "method": "error",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.ui.user.ProfileContentTest",
+        "method": "loadingScreen",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.ui.user.ProfileContentTest",
+        "method": "showsStudentDetails",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.ui.user.ProfileContentTest",
+        "method": "noEventsYet",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      }
+    ]
+  }
+]

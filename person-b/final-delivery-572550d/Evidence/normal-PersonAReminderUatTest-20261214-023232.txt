@@ -1,0 +1,75 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAReminderUatTest:
+INSTRUMENTATION_STATUS: test=uat_S13_02_notificationWhenCheckoutOpens
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no check-out window exists to trigger it (attendance pages are Coming Soon; owned by Person B)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.notImplemented(PersonAUatTestHelpers.kt:93)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_02_notificationWhenCheckoutOpens(PersonAReminderUatTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAReminderUatTest:
+INSTRUMENTATION_STATUS: test=uat_S13_02_notificationWhenCheckoutOpens
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S13_03_cancelBooking_cancelsScheduledReminders
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S13_03_cancelBooking_cancelsScheduledReminders
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S13_01_reminderScheduledOneHourBeforeStart
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAReminderUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderScheduledOneHourBeforeStart(PersonAReminderUatTest.kt:56)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S13_01_reminderScheduledOneHourBeforeStart(com.example.myapplication.PersonAReminderUatTest):
+java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderScheduledOneHourBeforeStart(PersonAReminderUatTest.kt:56)
+
+INSTRUMENTATION_STATUS: test=uat_S13_01_reminderScheduledOneHourBeforeStart
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 1.526
+There was 1 failure:
+1) uat_S13_01_reminderScheduledOneHourBeforeStart(com.example.myapplication.PersonAReminderUatTest)
+java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAReminderUatTest.uat_S13_01_reminderScheduledOneHourBeforeStart(PersonAReminderUatTest.kt:56)
+
+FAILURES!!!
+Tests run: 3,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

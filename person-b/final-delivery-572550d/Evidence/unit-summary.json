@@ -1,0 +1,234 @@
+[
+  {
+    "class": "com.example.myapplication.calendar.CalendarRulesTest",
+    "tests": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.calendar.CalendarRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.ClubPeopleTest",
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.ClubPeopleTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.ClubStatisticsTest",
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.ClubStatisticsTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.MembershipDocumentTest",
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.MembershipDocumentTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.MembershipTest",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.MembershipTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.properties.ClubDetailsRulesTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.properties.ClubDetailsRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.clubs.properties.ClubRulesTest",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.clubs.properties.ClubRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.courses.CourseManagerTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.courses.CourseManagerTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.CreateEventTest",
+    "tests": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.CreateEventTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.EventFormTest",
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.EventFormTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.EventMediaLinkTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.EventMediaLinkTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.EventStatisticsTest",
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.EventStatisticsTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.ParticipationIdTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.ParticipationIdTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.properties.EventFilterTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.properties.EventFilterTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.properties.EventRulesTest",
+    "tests": 50,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.properties.EventRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.properties.EventTimeTest",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.properties.EventTimeTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.properties.EventValidationTest",
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.properties.EventValidationTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.events.properties.ParticipationTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.events.properties.ParticipationTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.login.authentication.LoginRulesTest",
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.login.authentication.LoginRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.login.session.properties.SessionRulesTest",
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.login.session.properties.SessionRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.notifications.properties.NotificationRulesTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.notifications.properties.NotificationRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.notifications.properties.ReminderRulesTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.notifications.properties.ReminderRulesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.components.LoadingAnimationTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.components.LoadingAnimationTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.events.club.CreateDraftTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.events.club.CreateDraftTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.events.club.CreateEventFilesTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.events.club.CreateEventFilesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.events.club.CreateEventViewModelTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.events.club.CreateEventViewModelTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.events.club.EditEventTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.events.club.EditEventTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.ui.events.component.EventPiecesTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.ui.events.component.EventPiecesTest.xml"
+  },
+  {
+    "class": "com.example.myapplication.user.ProfileRulesTest",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "evidence": "unit-results/TEST-com.example.myapplication.user.ProfileRulesTest.xml"
+  }
+]

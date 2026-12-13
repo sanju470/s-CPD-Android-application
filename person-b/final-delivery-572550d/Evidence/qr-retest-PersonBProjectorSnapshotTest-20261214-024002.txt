@@ -1,0 +1,113 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBProjectorSnapshotTest:
+INSTRUMENTATION_STATUS: test=previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=previousSlotGrace_doesNotAcceptCodeAlmostThirtySecondsOld
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=projector_rotatesAtRequiredTenSecondBoundary
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stack=org.junit.ComparisonFailure: C4: QR must remain unchanged throughout the first 10-second interval expected:<...andidate-event:IN:42[8:BKGSG3FV]> but was:<...andidate-event:IN:42[9:JW8XDPRQ]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.projector_rotatesAtRequiredTenSecondBoundary(PersonBProjectorSnapshotTest.kt:30)
+
+INSTRUMENTATION_STATUS: stream=
+Error in projector_rotatesAtRequiredTenSecondBoundary(com.example.myapplication.PersonBProjectorSnapshotTest):
+org.junit.ComparisonFailure: C4: QR must remain unchanged throughout the first 10-second interval expected:<...andidate-event:IN:42[8:BKGSG3FV]> but was:<...andidate-event:IN:42[9:JW8XDPRQ]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.projector_rotatesAtRequiredTenSecondBoundary(PersonBProjectorSnapshotTest.kt:30)
+
+INSTRUMENTATION_STATUS: test=projector_rotatesAtRequiredTenSecondBoundary
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=backupCode_isHiddenUntilRequestedAndCanBeHiddenAgain
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=backupCode_isHiddenUntilRequestedAndCanBeHiddenAgain
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=switchingToCheckout_hidesBackupAndShowsCheckoutHeading
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=switchingToCheckout_hidesBackupAndShowsCheckoutHeading
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=token_isRejectedAfterTenSecondValidityLimit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBProjectorSnapshotTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=5
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: X2: verification after 10 seconds must reject the original code
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.token_isRejectedAfterTenSecondValidityLimit(PersonBProjectorSnapshotTest.kt:39)
+
+INSTRUMENTATION_STATUS: stream=
+Error in token_isRejectedAfterTenSecondValidityLimit(com.example.myapplication.PersonBProjectorSnapshotTest):
+java.lang.AssertionError: X2: verification after 10 seconds must reject the original code
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.token_isRejectedAfterTenSecondValidityLimit(PersonBProjectorSnapshotTest.kt:39)
+
+INSTRUMENTATION_STATUS: test=token_isRejectedAfterTenSecondValidityLimit
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 24.544
+There were 2 failures:
+1) projector_rotatesAtRequiredTenSecondBoundary(com.example.myapplication.PersonBProjectorSnapshotTest)
+org.junit.ComparisonFailure: C4: QR must remain unchanged throughout the first 10-second interval expected:<...andidate-event:IN:42[8:BKGSG3FV]> but was:<...andidate-event:IN:42[9:JW8XDPRQ]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.projector_rotatesAtRequiredTenSecondBoundary(PersonBProjectorSnapshotTest.kt:30)
+2) token_isRejectedAfterTenSecondValidityLimit(com.example.myapplication.PersonBProjectorSnapshotTest)
+java.lang.AssertionError: X2: verification after 10 seconds must reject the original code
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.example.myapplication.PersonBProjectorSnapshotTest.token_isRejectedAfterTenSecondValidityLimit(PersonBProjectorSnapshotTest.kt:39)
+
+FAILURES!!!
+Tests run: 5,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

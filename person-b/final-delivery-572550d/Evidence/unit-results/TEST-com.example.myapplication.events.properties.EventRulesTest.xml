@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.properties.EventRulesTest" tests="50" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.487Z" hostname="DESKTOP-ARFTRCL" time="0.089">
+  <properties/>
+  <testcase name="draftWithSessionEndingBeforeItStarts_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="capacityBoundaries" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="validEvent_hasNoErrors" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="search_matchesTitle" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.003"/>
+  <testcase name="search_matchesVenue" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="pastEvent_cannotBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="approvedAndCancelledEvent_cannotBeEdited" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="sessionEndingBeforeItStarts_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="search_matchesDescription" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="search_withNoMatch_givesNothing" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.006"/>
+  <testcase name="draftWithOnlyATitle_hasNoErrors" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="onlyDeniedEvent_canBeResubmitted" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.004"/>
+  <testcase name="draftNumbers_stillNeedToBeInRange" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="search_ignoresSpacesAroundTheQuery" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="rejectedAndCancelledEvent_cannotBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="startExactlyNow_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="eventThatCannotBeCancelledByStatus_cannotBeCancelledEvenIfNotOver" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="statusLabels_areShownToTheClub" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="draftWithoutATitle_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="bookedOverCapacity_isFull" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="noMaximumSignUp_isNeverFull" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="pendingAndApprovedEvent_canBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="endSameAsStart_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="rejectedEvent_isOnlyInDenied" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="eventThatEndedExactlyNow_cannotBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.003"/>
+  <testcase name="blankSearch_keepsEveryEvent" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.007"/>
+  <testcase name="firstErrorOfAFieldIsKept" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="eventThatHasStartedButNotEnded_canBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="canCancelAt_pendingOrApprovedBeforeTheEnd_isTrue" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="canCancelAt_atOrAfterTheEnd_isFalse" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="draftPendingAndDeniedEvent_canBeEdited" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="onlyDraft_canBeDeleted" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="endBeforeStart_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="startInThePast_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="pointsBoundaries" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="eventNotOverYet_canBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="targetParticipants_mustBeAtLeastOne" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="blankTitleVenueCategoryAndActivityType_areRequired" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="draftEvent_cannotBeCancelled" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="oneSpotLeft_isNotFull" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="draftEvent_isOnlyInDrafts" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="deniedEvent_cannotBeCancelledOrDeleted" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="canCancelAt_statusThatCannotBeCancelled_isFalse" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="search_ignoresUpperAndLowerCase" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="noDates_asksForAtLeastOneDate" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="cancelledEvent_isInNoRow" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="oneSessionInThePast_isNotAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.002"/>
+  <testcase name="bookedEqualsCapacity_isFull" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <testcase name="pendingEvent_isOnlyInPendingApproval" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.0"/>
+  <testcase name="draftWithDatesInThePast_isAllowed" classname="com.example.myapplication.events.properties.EventRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

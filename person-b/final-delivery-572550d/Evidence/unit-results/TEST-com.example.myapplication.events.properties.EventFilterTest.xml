@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.properties.EventFilterTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.440Z" hostname="DESKTOP-ARFTRCL" time="0.029">
+  <properties/>
+  <testcase name="noCategoriesPicked_keepsEveryEvent" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.004"/>
+  <testcase name="pickedCategory_keepsOnlyClubsInIt" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <testcase name="noJoinedClubs_keepsNoEvents" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <testcase name="clubWithNoCategory_isLeftOutWhenCategoriesPicked" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <testcase name="joinedClub_isFromJoinedClubs" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <testcase name="pickedClub_keepsOnlyItsEvents" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.002"/>
+  <testcase name="recent_newestFirst_undatedLast" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.008"/>
+  <testcase name="popularity_mostFirst" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.006"/>
+  <testcase name="noClubsPicked_keepsEveryEvent" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <testcase name="recent_oldestFirst_undatedStillLast" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.0"/>
+  <testcase name="popularity_leastFirst" classname="com.example.myapplication.events.properties.EventFilterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

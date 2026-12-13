@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.user.ProfileRulesTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:53.804Z" hostname="DESKTOP-ARFTRCL" time="0.045">
+  <properties/>
+  <testcase name="switchMessage_showsTheReasonOrAGeneralMessage" classname="com.example.myapplication.user.ProfileRulesTest" time="0.016"/>
+  <testcase name="profileInfo_everythingSaved_isShown" classname="com.example.myapplication.user.ProfileRulesTest" time="0.003"/>
+  <testcase name="mustPickClub_committeeOfTwoClubs_isTrue" classname="com.example.myapplication.user.ProfileRulesTest" time="0.003"/>
+  <testcase name="isRegistered_notSignedUp_isFalse" classname="com.example.myapplication.user.ProfileRulesTest" time="0.001"/>
+  <testcase name="selectedClubName_committeeClub_givesItsName" classname="com.example.myapplication.user.ProfileRulesTest" time="0.002"/>
+  <testcase name="isPreviouslyJoined_attendedAndEnded_isTrue" classname="com.example.myapplication.user.ProfileRulesTest" time="0.004"/>
+  <testcase name="clubOptions_unknownName_showsTheId" classname="com.example.myapplication.user.ProfileRulesTest" time="0.001"/>
+  <testcase name="clubOptions_showsNamesInTheSameOrder" classname="com.example.myapplication.user.ProfileRulesTest" time="0.004"/>
+  <testcase name="isRegistered_eventEnded_isFalse" classname="com.example.myapplication.user.ProfileRulesTest" time="0.0"/>
+  <testcase name="participationFor_findsTheSignUpOfTheEvent" classname="com.example.myapplication.user.ProfileRulesTest" time="0.0"/>
+  <testcase name="isPreviouslyJoined_didNotAttend_isFalse" classname="com.example.myapplication.user.ProfileRulesTest" time="0.001"/>
+  <testcase name="mustPickClub_oneClubOrSwitchingToStudent_isFalse" classname="com.example.myapplication.user.ProfileRulesTest" time="0.0"/>
+  <testcase name="profileInfo_nothingSaved_showsDashes" classname="com.example.myapplication.user.ProfileRulesTest" time="0.0"/>
+  <testcase name="participationFor_noSignUp_isNull" classname="com.example.myapplication.user.ProfileRulesTest" time="0.001"/>
+  <testcase name="isRegistered_signedUpAndNotEnded_isTrue" classname="com.example.myapplication.user.ProfileRulesTest" time="0.002"/>
+  <testcase name="selectedClubName_noClubOrAnotherClub_isNull" classname="com.example.myapplication.user.ProfileRulesTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

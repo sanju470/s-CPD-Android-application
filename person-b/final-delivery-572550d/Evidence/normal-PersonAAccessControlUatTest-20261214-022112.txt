@@ -1,0 +1,146 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAAccessControlUatTest:
+INSTRUMENTATION_STATUS: test=uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_A3_01_serverRefusesApprovalEscalation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: same dependency as C8-02: no Firestore rules in the repository and no approved test event for a write test
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.blocked(PersonAUatTestHelpers.kt:89)
+	at com.example.myapplication.PersonAAccessControlUatTest.uat_A3_01_serverRefusesApprovalEscalation(PersonAAccessControlUatTest.kt:198)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_A3_01_serverRefusesApprovalEscalation
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C9_02_nonCommitteeAccount_isRefused
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.requireArgs(PersonAUatTestHelpers.kt:84)
+	at com.example.myapplication.PersonAAccessControlUatTest.uat_C9_02_nonCommitteeAccount_isRefused(PersonAAccessControlUatTest.kt:122)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C9_02_nonCommitteeAccount_isRefused
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C8_01_committeeView_hasNoApproveOrRejectAction
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_C8_01_committeeView_hasNoApproveOrRejectAction
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_A3_02_studentAccount_cannotObtainCommitteeRole
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.requireArgs(PersonAUatTestHelpers.kt:84)
+	at com.example.myapplication.PersonAAccessControlUatTest.uat_A3_02_studentAccount_cannotObtainCommitteeRole(PersonAAccessControlUatTest.kt:208)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_A3_02_studentAccount_cannotObtainCommitteeRole
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C8_02_serverRefusesCommitteeStatusChange
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository (firebase.json lists functions and storage only); a live write test needs an MDP-approved test event on the shared project
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.blocked(PersonAUatTestHelpers.kt:89)
+	at com.example.myapplication.PersonAAccessControlUatTest.uat_C8_02_serverRefusesCommitteeStatusChange(PersonAAccessControlUatTest.kt:94)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C8_02_serverRefusesCommitteeStatusChange
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C9_01_committeeLogin_activeClub_getsClubSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAAccessControlUatTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=8
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: BLOCKED: no 'committeeEmail' instrumentation argument (approved test account not supplied)
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.myapplication.PersonAUatTestHelpers.requireArgs(PersonAUatTestHelpers.kt:84)
+	at com.example.myapplication.PersonAAccessControlUatTest.uat_C9_01_committeeLogin_activeClub_getsClubSession(PersonAAccessControlUatTest.kt:105)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_C9_01_committeeLogin_activeClub_getsClubSession
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_RESULT: stream=
+
+Time: 53.475
+
+OK (8 tests)
+
+
+INSTRUMENTATION_CODE: -1

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.ui.events.club.CreateEventViewModelTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:53.272Z" hostname="DESKTOP-ARFTRCL" time="0.037">
+  <properties/>
+  <testcase name="secondTapWhileSubmitting_isIgnored" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.008"/>
+  <testcase name="validForm_callsCreateWithTheClubId" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.002"/>
+  <testcase name="invalidForm_showsErrorsAndNeverCallsTheServer" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.0"/>
+  <testcase name="failure_keepsTheFormAndShowsTheMessage" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.004"/>
+  <testcase name="failureWithoutAMessage_usesADefault" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.004"/>
+  <testcase name="noDate_showsDateError" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.004"/>
+  <testcase name="textInANumberBox_showsError" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.002"/>
+  <testcase name="missingEpf_blocksSubmit" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.002"/>
+  <testcase name="datesAreSaved" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.004"/>
+  <testcase name="success_clearsTheFormAndShowsSubmitted" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.002"/>
+  <testcase name="editingAField_clearsOnlyThatFieldsError" classname="com.example.myapplication.ui.events.club.CreateEventViewModelTest" time="0.001"/>
+  <system-out><![CDATA[Error: java.lang.Exception: You are not a committee member of this clubError: java.lang.Exception]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

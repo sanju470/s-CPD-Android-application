@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.login.authentication.LoginRulesTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.727Z" hostname="DESKTOP-ARFTRCL" time="0.027">
+  <properties/>
+  <testcase name="credentialsError_emailAndPasswordTyped_hasNoError" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.005"/>
+  <testcase name="credentialsError_emptyPassword_asksForBoth" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <testcase name="shouldSignOut_sameUser_signsOut" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <testcase name="shouldSignOut_nobodyLoggedIn_doesNotSignOut" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.003"/>
+  <testcase name="credentialsError_passwordOfOnlySpaces_isNotEmpty" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.004"/>
+  <testcase name="credentialsError_emptyEmail_asksForBoth" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.0"/>
+  <testcase name="nameError_nameTyped_hasNoError" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <testcase name="failureMessage_withAReason_showsTheReason" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <testcase name="shouldSignOut_nobodyLoggedInEitherTime_doesNotSignOut" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.0"/>
+  <testcase name="shouldSignOut_differentUserLoggedIn_doesNotSignOut" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.0"/>
+  <testcase name="nameError_emptyOrOnlySpaces_isRequired" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <testcase name="failureMessage_withoutAReason_showsAGeneralMessage" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.003"/>
+  <testcase name="credentialsError_emailOfOnlySpaces_countsAsEmpty" classname="com.example.myapplication.login.authentication.LoginRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

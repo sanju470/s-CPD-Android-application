@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.calendar.CalendarRulesTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:50.220Z" hostname="DESKTOP-ARFTRCL" time="0.309">
+  <properties/>
+  <testcase name="dayKey_ofACalendar_isTheSameNumber" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.015"/>
+  <testcase name="groupByDay_eventWithSeveralDates_usesTheDates" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.148"/>
+  <testcase name="timeText_usesTheTwentyFourHourClock" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.029"/>
+  <testcase name="dayKey_putsTheYearMonthAndDayInOneNumber" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.0"/>
+  <testcase name="firstDayOffset_countsFromSunday" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <testcase name="groupByDay_veryLongEvent_stopsAtTheMaximum" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <testcase name="daysInMonth_handlesALeapYear" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.002"/>
+  <testcase name="groupByDay_eventOverSeveralDays_isOnEveryDay" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.002"/>
+  <testcase name="dateText_severalDays_writesBothEnds" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <testcase name="colorIndex_isAlwaysWithinTheColours" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <testcase name="approvedSoonestFirst_keepsOnlyApprovedInOrder" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.023"/>
+  <testcase name="groupByDay_sameDay_earliestStartFirst" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.012"/>
+  <testcase name="dateText_oneDay_writesTheWholeMonthName" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.005"/>
+  <testcase name="groupByDay_oneDayEvent_isOnThatDayOnly" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.002"/>
+  <testcase name="dateRanges_withAListOfDates_usesTheList" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <testcase name="dateRanges_noListOfDates_usesTheStartAndEnd" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.004"/>
+  <testcase name="weekRows_fitsEveryDay" classname="com.example.myapplication.calendar.CalendarRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

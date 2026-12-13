@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.EventStatisticsTest" tests="28" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.342Z" hostname="DESKTOP-ARFTRCL" time="0.068">
+  <properties/>
+  <testcase name="participants_areThoseMarkedAsAttended" classname="com.example.myapplication.events.EventStatisticsTest" time="0.009"/>
+  <testcase name="summarize_participantPieLeavesOutThoseWhoDidNotAttend" classname="com.example.myapplication.events.EventStatisticsTest" time="0.008"/>
+  <testcase name="byCourse_blankCourse_isCountedAsOther" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="summarize_nobody_isAllZero" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="readTimes_checkOutBeforeCheckIn_isNotAllowed" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="byCourse_countsEachCourseOnce" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="search_findsByNameOrStudentId" classname="com.example.myapplication.events.EventStatisticsTest" time="0.003"/>
+  <testcase name="averageTimeOfDay_noTimes_isADash" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="averageTimeOfDay_ignoresWhichDayItIs" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="readTimes_badCheckIn_saysSo" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_timesOfThoseWhoDidNotAttend_areIgnored" classname="com.example.myapplication.events.EventStatisticsTest" time="0.0"/>
+  <testcase name="averageTimeOfDay_padsHoursAndMinutes" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_noTarget_hasNoTargetPercent" classname="com.example.myapplication.events.EventStatisticsTest" time="0.0"/>
+  <testcase name="percent_roundsAndHandlesNothing" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="readTimes_badCheckOut_saysSo" classname="com.example.myapplication.events.EventStatisticsTest" time="0.0"/>
+  <testcase name="search_blankKeepsEveryone" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="sortedByName_ignoresCapitalLetters" classname="com.example.myapplication.events.EventStatisticsTest" time="0.004"/>
+  <testcase name="summarize_targetReachedCanBeOver100" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="readTimes_blankTimesAreNone" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_signUpsAndMemberPercent" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="formatForInput_isTheFormTimeFormat" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="summarize_pieByCourse" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="formatTime_noTime_isADash" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="readTimes_readsBothTimes" classname="com.example.myapplication.events.EventStatisticsTest" time="0.004"/>
+  <testcase name="summarize_participantsCountOnlyThoseWhoAttended" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="summarize_averageCheckInAndOut" classname="com.example.myapplication.events.EventStatisticsTest" time="0.002"/>
+  <testcase name="readTimes_checkOutAtCheckIn_isAllowed" classname="com.example.myapplication.events.EventStatisticsTest" time="0.001"/>
+  <testcase name="formatTime_showsDayAndTime" classname="com.example.myapplication.events.EventStatisticsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

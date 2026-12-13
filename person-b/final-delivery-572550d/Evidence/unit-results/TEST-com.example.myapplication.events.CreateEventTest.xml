@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.CreateEventTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:51.312Z" hostname="DESKTOP-ARFTRCL" time="0.914">
+  <properties/>
+  <testcase name="rulesNeedEpf" classname="com.example.myapplication.events.CreateEventTest" time="0.006"/>
+  <testcase name="dateEndBeforeStart" classname="com.example.myapplication.events.CreateEventTest" time="0.014"/>
+  <testcase name="rulesNeedCategory" classname="com.example.myapplication.events.CreateEventTest" time="0.013"/>
+  <testcase name="bigTargetAllowed" classname="com.example.myapplication.events.CreateEventTest" time="0.006"/>
+  <testcase name="epfRequired" classname="com.example.myapplication.events.CreateEventTest" time="0.332"/>
+  <testcase name="dateOverMidnight" classname="com.example.myapplication.events.CreateEventTest" time="0.022"/>
+  <testcase name="rulesAcceptValidEvent" classname="com.example.myapplication.events.CreateEventTest" time="0.01"/>
+  <testcase name="shrinkPoster" classname="com.example.myapplication.events.CreateEventTest" time="0.001"/>
+  <testcase name="blankPointsMeansNoScpd" classname="com.example.myapplication.events.CreateEventTest" time="0.013"/>
+  <testcase name="twoDigits" classname="com.example.myapplication.events.CreateEventTest" time="0.002"/>
+  <testcase name="datesAreSorted" classname="com.example.myapplication.events.CreateEventTest" time="0.014"/>
+  <testcase name="dateRangeMakesOneDatePerDay" classname="com.example.myapplication.events.CreateEventTest" time="0.018"/>
+  <testcase name="targetParticipants" classname="com.example.myapplication.events.CreateEventTest" time="0.008"/>
+  <testcase name="rulesCheckEveryDate" classname="com.example.myapplication.events.CreateEventTest" time="0.007"/>
+  <testcase name="defaultAlternativeText" classname="com.example.myapplication.events.CreateEventTest" time="0.401"/>
+  <testcase name="categoryAndActivityTypeRequired" classname="com.example.myapplication.events.CreateEventTest" time="0.008"/>
+  <testcase name="maxPosters" classname="com.example.myapplication.events.CreateEventTest" time="0.006"/>
+  <testcase name="oneDateWithTimes" classname="com.example.myapplication.events.CreateEventTest" time="0.003"/>
+  <testcase name="linkOrBase64" classname="com.example.myapplication.events.CreateEventTest" time="0.001"/>
+  <testcase name="badPoints" classname="com.example.myapplication.events.CreateEventTest" time="0.004"/>
+  <testcase name="datesSetStartAndEnd" classname="com.example.myapplication.events.CreateEventTest" time="0.006"/>
+  <testcase name="smallPosterStaysSame" classname="com.example.myapplication.events.CreateEventTest" time="0.001"/>
+  <testcase name="noDates" classname="com.example.myapplication.events.CreateEventTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.clubs.MembershipTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:51.049Z" hostname="DESKTOP-ARFTRCL" time="0.03">
+  <properties/>
+  <testcase name="committeeOfOtherClubsOnly_isNotCommitteeOf" classname="com.example.myapplication.clubs.MembershipTest" time="0.0"/>
+  <testcase name="noCommitteeClubs_picksNothing" classname="com.example.myapplication.clubs.MembershipTest" time="0.0"/>
+  <testcase name="lastClubNoLongerCommittee_picksFirst" classname="com.example.myapplication.clubs.MembershipTest" time="0.001"/>
+  <testcase name="memberOfTheClub_isNotCommitteeOf" classname="com.example.myapplication.clubs.MembershipTest" time="0.0"/>
+  <testcase name="noLastClub_picksFirst" classname="com.example.myapplication.clubs.MembershipTest" time="0.001"/>
+  <testcase name="roleFromName_readsSavedRoles" classname="com.example.myapplication.clubs.MembershipTest" time="0.0"/>
+  <testcase name="noCommitteeClubs_isNotCommitteeOf" classname="com.example.myapplication.clubs.MembershipTest" time="0.002"/>
+  <testcase name="membershipId_isClubThenUserThenRole" classname="com.example.myapplication.clubs.MembershipTest" time="0.016"/>
+  <testcase name="lastClubStillCommittee_keepsIt" classname="com.example.myapplication.clubs.MembershipTest" time="0.0"/>
+  <testcase name="committeeOfTheClub_isCommitteeOf" classname="com.example.myapplication.clubs.MembershipTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

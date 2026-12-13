@@ -1,0 +1,40 @@
+requirement,case_keys,coverage_scope
+A1,PA-UAT-A1-01; PA-UAT-A1-02,Design coverage only; see execution-layer limitations
+A2,PB-UAT-A2-01,Design coverage only; see execution-layer limitations
+A3,PA-UAT-A3-01; PA-UAT-A3-02; PA-UAT-A3-03,Design coverage only; see execution-layer limitations
+A4,PB-UAT-A4-01; PB-UAT-A4-02,Design coverage only; see execution-layer limitations
+C1,PA-UAT-C1-01; PA-UAT-C1-02; PA-UAT-C1-03; PA-UAT-C1-03b; PA-UAT-C1-04; PA-UAT-C1-05,Design coverage only; see execution-layer limitations
+C2,PA-UAT-C2-01; PA-UAT-C2-01b; PA-UAT-C2-02; PA-UAT-C2-03; PA-UAT-C2-03b,Design coverage only; see execution-layer limitations
+C3,PA-UAT-C3-01; PA-UAT-C3-01b; PA-UAT-C3-02; PA-UAT-C3-03,Design coverage only; see execution-layer limitations
+C4,PB-UAT-S8-04; PB-UAT-C4-01; PB-UAT-C4-02,Design coverage only; see execution-layer limitations
+C5,PB-UAT-C5-01; PB-UAT-C5-02,Design coverage only; see execution-layer limitations
+C6,PB-UAT-C6-01,Design coverage only; see execution-layer limitations
+C7,PB-UAT-C7-01,Design coverage only; see execution-layer limitations
+C8,PA-UAT-C8-01; PA-UAT-C8-02,Design coverage only; see execution-layer limitations
+C9,PA-UAT-C9-01; PA-UAT-C9-02; PA-UAT-C9-03,Design coverage only; see execution-layer limitations
+C10,PA-UAT-C10-01; PA-UAT-C10-02; PA-UAT-C10-02b; PA-UAT-C10-03,Design coverage only; see execution-layer limitations
+C11,PB-UAT-S7-04; PB-UAT-S8-03; PB-UAT-C11-01,Design coverage only; see execution-layer limitations
+C12,PA-UAT-C12-01; PA-UAT-C12-02; PA-UAT-C12-03; PA-UAT-C12-04; PA-UAT-C12-05; PA-UAT-C12-06,Design coverage only; see execution-layer limitations
+O1,PA-UAT-O1-01; PA-UAT-O1-02,Design coverage only; see execution-layer limitations
+O2,PA-UAT-O2-01,Design coverage only; see execution-layer limitations
+O3,PA-UAT-O3-01; PA-UAT-O3-02; PA-UAT-O3-03; PA-UAT-O3-04; PB-UAT-O3-01; PB-UAT-O3-02,Design coverage only; see execution-layer limitations
+S1,PA-UAT-S1-01; PA-UAT-S1-02; PA-UAT-S1-02b; PA-UAT-S1-03; PA-UAT-S1-04; PA-UAT-S1-05; PA-UAT-S1-06; PA-UAT-S1-07,Design coverage only; see execution-layer limitations
+S2,PA-UAT-S2-01; PA-UAT-S2-02; PA-UAT-S2-03; PA-UAT-S2-04; PA-UAT-S2-05; PA-UAT-S2-06,Design coverage only; see execution-layer limitations
+S3,PA-UAT-S3-01; PA-UAT-S3-02; PA-UAT-S3-03; PA-UAT-S3-04; PA-UAT-S3-05,Design coverage only; see execution-layer limitations
+S4,PA-UAT-S4-01; PA-UAT-S4-02; PA-UAT-S4-03,Design coverage only; see execution-layer limitations
+S5,PA-UAT-S5-01; PA-UAT-S5-02,Design coverage only; see execution-layer limitations
+S6,PA-UAT-S6-01; PA-UAT-S6-02,Design coverage only; see execution-layer limitations
+S7,PB-UAT-S7-01; PB-UAT-S7-02; PB-UAT-S7-03; PB-UAT-S7-04,Design coverage only; see execution-layer limitations
+S8,PB-UAT-S8-01; PB-UAT-S8-02; PB-UAT-S8-03; PB-UAT-S8-04,Design coverage only; see execution-layer limitations
+S9,PB-UAT-S9-01; PB-UAT-S9-02; PB-UAT-X7-01,Design coverage only; see execution-layer limitations
+S10,PB-UAT-S10-01; PB-UAT-S10-02,Design coverage only; see execution-layer limitations
+S11,PB-UAT-S11-01; PB-UAT-S11-02; PB-UAT-S11-03; PB-UAT-S11-04; PB-UAT-S11-05,Design coverage only; see execution-layer limitations
+S12,PB-UAT-S12-01,Design coverage only; see execution-layer limitations
+S13,PA-UAT-S13-01; PA-UAT-S13-02; PA-UAT-S13-03,Design coverage only; see execution-layer limitations
+X1,PA-UAT-X1-01; PA-UAT-X1-02,Design coverage only; see execution-layer limitations
+X2,PB-UAT-X2-01; PB-UAT-X2-02,Design coverage only; see execution-layer limitations
+X3,PB-UAT-X3-01,Design coverage only; see execution-layer limitations
+X4,PB-UAT-X4-01,Design coverage only; see execution-layer limitations
+X5,PB-UAT-X5-01,Design coverage only; see execution-layer limitations
+X6,PB-UAT-S11-02; PB-UAT-C7-01,Design coverage only; see execution-layer limitations
+X7,PB-UAT-X7-01,Design coverage only; see execution-layer limitations

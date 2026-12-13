@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.events.EventFormTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-13T18:20:52.271Z" hostname="DESKTOP-ARFTRCL" time="0.049">
+  <properties/>
+  <testcase name="formatSession_usesTheGivenTimeZone" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="makeSession_keepsTheMinutes" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="fromEvent_fillsEveryBox" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="formatSession_overMidnight_showsBothDays" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="parseDateTime_rejectsBlankText" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="parseDateTime_rejectsExtraTextAtTheBack" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="makeSession_canEndOnAnotherDay" classname="com.example.myapplication.events.EventFormTest" time="0.003"/>
+  <testcase name="makeSession_joinsTheDaysAndTimes" classname="com.example.myapplication.events.EventFormTest" time="0.003"/>
+  <testcase name="parseDateTime_readsHoursAndMinutes" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="parseDateTime_ignoresSpacesAroundTheText" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="parseDateTime_rejectsADayThatDoesNotExist" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="fromEvent_olderEventWithoutSessions_usesItsStartAndEnd" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="parseDateTime_usesTheGivenTimeZone" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="formatSession_sameDay_showsTheDayOnce" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="parseDateTime_readsADate" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="formatDay_canUseAnotherPattern" classname="com.example.myapplication.events.EventFormTest" time="0.001"/>
+  <testcase name="formatDay_usesDayMonthYearByDefault" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="parseDateTime_rejectsTheWrongFormat" classname="com.example.myapplication.events.EventFormTest" time="0.005"/>
+  <testcase name="parseDateTime_rejectsATimeThatDoesNotExist" classname="com.example.myapplication.events.EventFormTest" time="0.003"/>
+  <testcase name="formatWholeNumber_zeroIsBlank" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <testcase name="fromEvent_draftWithOnlyATitle_leavesTheRestBlank" classname="com.example.myapplication.events.EventFormTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

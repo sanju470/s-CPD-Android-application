@@ -1,0 +1,127 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonAEventDiscoveryUatTest:
+INSTRUMENTATION_STATUS: test=uat_S2_04_filterByDate_controlIsAvailable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_04_filterByDate_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:123)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S2_04_filterByDate_controlIsAvailable(com.example.myapplication.PersonAEventDiscoveryUatTest):
+java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_04_filterByDate_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:123)
+
+INSTRUMENTATION_STATUS: test=uat_S2_04_filterByDate_controlIsAvailable
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_02_filterByEventName_matchesCaseInsensitive
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_02_filterByEventName_matchesCaseInsensitive
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_06_noMatchingSearch_showsEmptyState
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_06_noMatchingSearch_showsEmptyState
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_03_filterByClub_showsOnlySelectedClubEvents
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=uat_S2_03_filterByClub_showsOnlySelectedClubEvents
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=uat_S2_05_filterByPoints_controlIsAvailable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonAEventDiscoveryUatTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=6
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_05_filterByPoints_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:134)
+
+INSTRUMENTATION_STATUS: stream=
+Error in uat_S2_05_filterByPoints_controlIsAvailable(com.example.myapplication.PersonAEventDiscoveryUatTest):
+java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_05_filterByPoints_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:134)
+
+INSTRUMENTATION_STATUS: test=uat_S2_05_filterByPoints_controlIsAvailable
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 59.671
+There were 2 failures:
+1) uat_S2_04_filterByDate_controlIsAvailable(com.example.myapplication.PersonAEventDiscoveryUatTest)
+java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_04_filterByDate_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:123)
+2) uat_S2_05_filterByPoints_controlIsAvailable(com.example.myapplication.PersonAEventDiscoveryUatTest)
+java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonAEventDiscoveryUatTest.uat_S2_05_filterByPoints_controlIsAvailable(PersonAEventDiscoveryUatTest.kt:134)
+
+FAILURES!!!
+Tests run: 6,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

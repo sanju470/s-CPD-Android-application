@@ -1,0 +1,2857 @@
+{
+  "prepared_date": "2026-12-14",
+  "sqa_group": "11",
+  "mdp_group": "K",
+  "snapshot": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+  "cases": [
+    {
+      "case_key": "PA-UAT-A1-01",
+      "original_id": "UAT-A1-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "A1"
+      ],
+      "description": "once the admin sets Approved, students see the event and the committee sees \"Approved\"",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-A1-01. 2. Execute PersonAAccessControlUatTest#uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "once the admin sets Approved, students see the event and the committee sees \"Approved\"",
+      "method": "uat_A1_01_approvedEvent_visibleToStudentsAndApprovedToCommittee",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-A1-02",
+      "original_id": "UAT-A1-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "A1"
+      ],
+      "description": "once the admin sets Rejected with a reason, students never see it and the committee sees the reason",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-A1-02. 2. Execute PersonAAccessControlUatTest#uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "once the admin sets Rejected with a reason, students never see it and the committee sees the reason",
+      "method": "uat_A1_02_rejectedEvent_hiddenFromStudentsAndReasonShownToCommittee",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-A3-01",
+      "original_id": "UAT-A3-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "A3"
+      ],
+      "description": "the server refuses a committee account changing approval status",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-A3-01. 2. Execute PersonAAccessControlUatTest#uat_A3_01_serverRefusesApprovalEscalation. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the server refuses a committee account changing approval status",
+      "method": "uat_A3_01_serverRefusesApprovalEscalation",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: same dependency as C8-02: no Firestore rules in the repository and no approved test event for a write test",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-A3-02",
+      "original_id": "UAT-A3-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "A3"
+      ],
+      "description": "an ordinary (student-only) account cannot obtain a committee role",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-A3-02. 2. Execute PersonAAccessControlUatTest#uat_A3_02_studentAccount_cannotObtainCommitteeRole. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an ordinary (student-only) account cannot obtain a committee role",
+      "method": "uat_A3_02_studentAccount_cannotObtainCommitteeRole",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-A3-03",
+      "original_id": "UAT-A3-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "A3"
+      ],
+      "description": "self-signup in the app only grants the student role (feature absent; admin AddUser only)",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-A3-03. 2. Execute PersonAGapUatTest#uat_A3_03_selfSignUp_onlyGrantsStudentRole. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "self-signup in the app only grants the student role (feature absent; admin AddUser only)",
+      "method": "uat_A3_03_selfSignUp_onlyGrantsStudentRole",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no self-signup in the app: AuthManager.signUp has no callers and accounts are created by admin AddUser",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-C1-01",
+      "original_id": "UAT-C1-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "a complete, valid form is submitted and reported as Pending approval",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-01. 2. Execute PersonAEventLifecycleUatTest#uat_C1_01_validSubmission_isSentAndShowsPendingApproval. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a complete, valid form is submitted and reported as Pending approval",
+      "method": "uat_C1_01_validSubmission_isSentAndShowsPendingApproval",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C1-02",
+      "original_id": "UAT-C1-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "empty required fields are highlighted with messages and nothing is sent",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-02. 2. Execute PersonAEventLifecycleUatTest#uat_C1_02_missingRequiredFields_showFieldErrorsAndNothingSent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "empty required fields are highlighted with messages and nothing is sent",
+      "method": "uat_C1_02_missingRequiredFields_showFieldErrorsAndNothingSent",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C1-03",
+      "original_id": "UAT-C1-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "an end time before the start time is rejected and nothing is sent",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-03. 2. Execute PersonAEventLifecycleUatTest#uat_C1_03_endBeforeStart_isRejectedAndNothingSent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an end time before the start time is rejected and nothing is sent",
+      "method": "uat_C1_03_endBeforeStart_isRejectedAndNothingSent",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C1-03b",
+      "original_id": "UAT-C1-03b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "End equals start is rejected and nothing sent",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-03b. 2. Execute PersonAEventLifecycleUatTest#uat_C1_03b_endEqualsStart_isRejectedAndNothingSent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "End equals start is rejected and nothing sent",
+      "method": "uat_C1_03b_endEqualsStart_isRejectedAndNothingSent",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C1-04",
+      "original_id": "UAT-C1-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "a form with no EPF is not sent",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-04. 2. Execute PersonAEventLifecycleUatTest#uat_C1_04_missingEpf_blocksSubmission. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a form with no EPF is not sent",
+      "method": "uat_C1_04_missingEpf_blocksSubmission",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C1-05",
+      "original_id": "UAT-C1-05",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C1"
+      ],
+      "description": "Capacity above maximum is rejected",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C1-05. 2. Execute PersonAEventLifecycleUatTest#uat_C1_05_capacityAboveMaximum_isRejected. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Capacity above maximum is rejected",
+      "method": "uat_C1_05_capacityAboveMaximum_isRejected",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C10-01",
+      "original_id": "UAT-C10-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C10"
+      ],
+      "description": "editing a pending event saves it and it stays Pending",
+      "priority": "M",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C10-01. 2. Execute PersonAEventLifecycleUatTest#uat_C10_01_editPendingEvent_staysPending. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "editing a pending event saves it and it stays Pending",
+      "method": "uat_C10_01_editPendingEvent_staysPending",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-C10-02",
+      "original_id": "UAT-C10-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C10"
+      ],
+      "description": "an approved event has no Edit button (it can only be cancelled)",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C10-02. 2. Execute PersonAEventLifecycleUatTest#uat_C10_02_approvedEvent_hasNoEdit. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an approved event has no Edit button (it can only be cancelled)",
+      "method": "uat_C10_02_approvedEvent_hasNoEdit",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C10-02b",
+      "original_id": "UAT-C10-02b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C10"
+      ],
+      "description": "control case - a pending event does show Edit",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C10-02b. 2. Execute PersonAEventLifecycleUatTest#uat_C10_02b_pendingEvent_hasEdit. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "control case - a pending event does show Edit",
+      "method": "uat_C10_02b_pendingEvent_hasEdit",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C10-03",
+      "original_id": "UAT-C10-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C10"
+      ],
+      "description": "the server refuses an update to an approved event",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C10-03. 2. Execute PersonAEventLifecycleUatTest#uat_C10_03_serverRejectsUpdateToApprovedEvent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the server refuses an update to an approved event",
+      "method": "uat_C10_03_serverRejectsUpdateToApprovedEvent",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: needs a committee test account and an approved test event; no Firestore rules are in the repo to confirm server enforcement",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-C12-01",
+      "original_id": "UAT-C12-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "a committee member can view the committee list and switch to the members list",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-01. 2. Execute PersonANiceToHaveUatTest#uat_C12_01_committeeMember_viewsCommitteeAndMembersLists. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a committee member can view the committee list and switch to the members list",
+      "method": "uat_C12_01_committeeMember_viewsCommitteeAndMembersLists",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C12-02",
+      "original_id": "UAT-C12-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "search finds people by name or student ID, and shows an empty state when nothing matches",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-02. 2. Execute PersonANiceToHaveUatTest#uat_C12_02_search_byNameOrId_filtersList. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "search finds people by name or student ID, and shows an empty state when nothing matches",
+      "method": "uat_C12_02_search_byNameOrId_filtersList",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C12-03",
+      "original_id": "UAT-C12-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "the president sees the controls to add people and edit committee members",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-03. 2. Execute PersonANiceToHaveUatTest#uat_C12_03_president_seesAddAndEditControls. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the president sees the controls to add people and edit committee members",
+      "method": "uat_C12_03_president_seesAddAndEditControls",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C12-04",
+      "original_id": "UAT-C12-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "a committee member who is not the president can only look at the lists",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-04. 2. Execute PersonANiceToHaveUatTest#uat_C12_04_nonPresident_seesNoAddEditOrRemove. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a committee member who is not the president can only look at the lists",
+      "method": "uat_C12_04_nonPresident_seesNoAddEditOrRemove",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C12-05",
+      "original_id": "UAT-C12-05",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "the server refuses member or club changes from anyone except the president",
+      "priority": "N",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-05. 2. Execute PersonANiceToHaveUatTest#uat_C12_05_serverRefusesNonPresidentChanges. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the server refuses member or club changes from anyone except the president",
+      "method": "uat_C12_05_serverRefusesNonPresidentChanges",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository and no test Firebase project; president-only server enforcement cannot be checked without writing to the shared production project",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-C12-06",
+      "original_id": "UAT-C12-06",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C12"
+      ],
+      "description": "adding a committee member with an invalid student ID shows an error message",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C12-06. 2. Execute PersonAGapUatTest#uat_C12_06_addMemberWithInvalidStudentId_showsError. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "adding a committee member with an invalid student ID shows an error message",
+      "method": "uat_C12_06_addMemberWithInvalidStudentId_showsError",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C2-01",
+      "original_id": "UAT-C2-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C2"
+      ],
+      "description": "the committee sees each event under its status",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C2-01. 2. Execute PersonAEventLifecycleUatTest#uat_C2_01_eventsGroupedByStatus. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the committee sees each event under its status",
+      "method": "uat_C2_01_eventsGroupedByStatus",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C2-01b",
+      "original_id": "UAT-C2-01b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C2"
+      ],
+      "description": "with only an approved event, the other rows are empty (event is in the right row)",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C2-01b. 2. Execute PersonAEventLifecycleUatTest#uat_C2_01b_onlyApprovedEvent_otherRowsEmpty. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "with only an approved event, the other rows are empty (event is in the right row)",
+      "method": "uat_C2_01b_onlyApprovedEvent_otherRowsEmpty",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C2-02",
+      "original_id": "UAT-C2-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C2"
+      ],
+      "description": "a rejected event shows its status, the admin's reason and a way to resubmit",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C2-02. 2. Execute PersonAEventLifecycleUatTest#uat_C2_02_rejectedEvent_showsReasonAndResubmit. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a rejected event shows its status, the admin's reason and a way to resubmit",
+      "method": "uat_C2_02_rejectedEvent_showsReasonAndResubmit",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C2-03",
+      "original_id": "UAT-C2-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C2"
+      ],
+      "description": "tapping Resubmit sends the event back for approval",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C2-03. 2. Execute PersonAEventLifecycleUatTest#uat_C2_03_resubmit_sendsEventBackForApproval. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "tapping Resubmit sends the event back for approval",
+      "method": "uat_C2_03_resubmit_sendsEventBackForApproval",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C2-03b",
+      "original_id": "UAT-C2-03b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C2"
+      ],
+      "description": "a pending event cannot be resubmitted (only a rejected one)",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C2-03b. 2. Execute PersonAEventLifecycleUatTest#uat_C2_03b_pendingEvent_hasNoResubmit. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a pending event cannot be resubmitted (only a rejected one)",
+      "method": "uat_C2_03b_pendingEvent_hasNoResubmit",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C3-01",
+      "original_id": "UAT-C3-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C3"
+      ],
+      "description": "confirming the cancellation cancels the event; \"Keep event\" does not",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C3-01. 2. Execute PersonAEventLifecycleUatTest#uat_C3_01_cancelApprovedEvent_needsConfirmationThenCancels. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "confirming the cancellation cancels the event; \"Keep event\" does not",
+      "method": "uat_C3_01_cancelApprovedEvent_needsConfirmationThenCancels",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C3-01b",
+      "original_id": "UAT-C3-01b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C3"
+      ],
+      "description": "a cancelled event shows \"Cancelled\" and cannot be cancelled again",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C3-01b. 2. Execute PersonAEventLifecycleUatTest#uat_C3_01b_cancelledEvent_showsCancelled. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a cancelled event shows \"Cancelled\" and cannot be cancelled again",
+      "method": "uat_C3_01b_cancelledEvent_showsCancelled",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C3-02",
+      "original_id": "UAT-C3-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C3"
+      ],
+      "description": "every booked student is notified of the cancellation",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventLifecycleUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C3-02. 2. Execute PersonAEventLifecycleUatTest#uat_C3_02_cancellation_notifiesEveryBookedStudent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "every booked student is notified of the cancellation",
+      "method": "uat_C3_02_cancellation_notifiesEveryBookedStudent",
+      "class": "PersonAEventLifecycleUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAEventLifecycleUatTest-20261214-022612.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: EventManager.cancelEvent only sets status CANCELLED; no notification is sent to booked students (DEF-02)",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-C3-03",
+      "original_id": "UAT-C3-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C3"
+      ],
+      "description": "tapping Keep event in the cancel confirmation dialog keeps the event Approved and saves nothing",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C3-03. 2. Execute PersonAGapUatTest#uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "tapping Keep event in the cancel confirmation dialog keeps the event Approved and saves nothing",
+      "method": "uat_C3_03_cancelDialog_keepEvent_staysApprovedAndNothingSaved",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C8-01",
+      "original_id": "UAT-C8-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C8"
+      ],
+      "description": "the committee's view of its pending event has no approve or reject action",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C8-01. 2. Execute PersonAAccessControlUatTest#uat_C8_01_committeeView_hasNoApproveOrRejectAction. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the committee's view of its pending event has no approve or reject action",
+      "method": "uat_C8_01_committeeView_hasNoApproveOrRejectAction",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-C8-02",
+      "original_id": "UAT-C8-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C8"
+      ],
+      "description": "the server refuses a committee account changing an event's approval status",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C8-02. 2. Execute PersonAAccessControlUatTest#uat_C8_02_serverRefusesCommitteeStatusChange. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "the server refuses a committee account changing an event's approval status",
+      "method": "uat_C8_02_serverRefusesCommitteeStatusChange",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no firestore.rules in the repository (firebase.json lists functions and storage only); a live write test needs an MDP-approved test event on the shared project",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-C9-01",
+      "original_id": "UAT-C9-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C9"
+      ],
+      "description": "a committee member of an active club gets a committee session for their club",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C9-01. 2. Execute PersonAAccessControlUatTest#uat_C9_01_committeeLogin_activeClub_getsClubSession. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a committee member of an active club gets a committee session for their club",
+      "method": "uat_C9_01_committeeLogin_activeClub_getsClubSession",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no 'committeeEmail' instrumentation argument (approved test account not supplied)",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-C9-02",
+      "original_id": "UAT-C9-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C9"
+      ],
+      "description": "an account that is not committee of any club is refused a committee session",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAccessControlUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C9-02. 2. Execute PersonAAccessControlUatTest#uat_C9_02_nonCommitteeAccount_isRefused. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an account that is not committee of any club is refused a committee session",
+      "method": "uat_C9_02_nonCommitteeAccount_isRefused",
+      "class": "PersonAAccessControlUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAccessControlUatTest-20261214-022112.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-C9-03",
+      "original_id": "UAT-C9-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "C9"
+      ],
+      "description": "committee login for an inactive club is refused with an error",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-C9-03. 2. Execute PersonAGapUatTest#uat_C9_03_inactiveClubCommitteeLogin_showsError. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "committee login for an inactive club is refused with an error",
+      "method": "uat_C9_03_inactiveClubCommitteeLogin_showsError",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: needs a committee test account whose club is inactive; none provided by MDP",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-O1-01",
+      "original_id": "UAT-O1-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O1"
+      ],
+      "description": "a student's signed-up event appears on the calendar under its date and opens its details",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O1-01. 2. Execute PersonANiceToHaveUatTest#uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a student's signed-up event appears on the calendar under its date and opens its details",
+      "method": "uat_O1_01_signedUpEvent_shownOnCalendar_andOpensDetails",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-O1-02",
+      "original_id": "UAT-O1-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O1"
+      ],
+      "description": "a calendar event that is about to start produces a notification",
+      "priority": "N",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O1-02. 2. Execute PersonANiceToHaveUatTest#uat_O1_02_eventAboutToStart_hasNotification. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a calendar event that is about to start produces a notification",
+      "method": "uat_O1_02_eventAboutToStart_hasNotification",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-O2-01",
+      "original_id": "UAT-O2-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O2"
+      ],
+      "description": "a committee member sees each of the club's events as a line under its date",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O2-01. 2. Execute PersonANiceToHaveUatTest#uat_O2_01_clubEvents_shownOnCalendar. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a committee member sees each of the club's events as a line under its date",
+      "method": "uat_O2_01_clubEvents_shownOnCalendar",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-O3-01",
+      "original_id": "UAT-O3-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O3"
+      ],
+      "description": "club statistics show the club's overall total and the number of events in the chosen month",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O3-01. 2. Execute PersonANiceToHaveUatTest#uat_O3_01_clubStatistics_showTotalAndMonthCount. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "club statistics show the club's overall total and the number of events in the chosen month",
+      "method": "uat_O3_01_clubStatistics_showTotalAndMonthCount",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-O3-02",
+      "original_id": "UAT-O3-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O3"
+      ],
+      "description": "club statistics show the number of events per year",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O3-02. 2. Execute PersonANiceToHaveUatTest#uat_O3_02_clubStatistics_showEventsPerYear. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "club statistics show the number of events per year",
+      "method": "uat_O3_02_clubStatistics_showEventsPerYear",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Failed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "java.lang.AssertionError: O3 requires the number of events per year; the year section shows no event count (found 1 'Total Events' row(s), expected one for the month and one for the year)",
+      "outcome": "Failed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-O3-03",
+      "original_id": "UAT-O3-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O3"
+      ],
+      "description": "an event's statistics show its views, sign-ups and participants",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonANiceToHaveUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O3-03. 2. Execute PersonANiceToHaveUatTest#uat_O3_03_eventStatistics_showViewsSignUpsParticipants. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an event's statistics show its views, sign-ups and participants",
+      "method": "uat_O3_03_eventStatistics_showViewsSignUpsParticipants",
+      "class": "PersonANiceToHaveUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonANiceToHaveUatTest-20261214-023037.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-O3-04",
+      "original_id": "UAT-O3-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "O3"
+      ],
+      "description": "club statistics with no events displays the zero/empty state cleanly",
+      "priority": "N",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-O3-04. 2. Execute PersonAGapUatTest#uat_O3_04_noEvents_showsEmptyStatisticsState. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "club statistics with no events displays the zero/empty state cleanly",
+      "method": "uat_O3_04_noEvents_showsEmptyStatisticsState",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S1-01",
+      "original_id": "UAT-S1-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "valid student details log in (live)",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-01. 2. Execute PersonAAuthenticationUatTest#uat_S1_01_validStudentLogin_succeedsAsStudent. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "valid student details log in (live)",
+      "method": "uat_S1_01_validStudentLogin_succeedsAsStudent",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: no 'studentEmail' instrumentation argument (approved test account not supplied)",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-S1-02",
+      "original_id": "UAT-S1-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "empty email is rejected and the user stays on the login page",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-02. 2. Execute PersonAAuthenticationUatTest#uat_S1_02_emptyEmail_showsErrorAndStays. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "empty email is rejected and the user stays on the login page",
+      "method": "uat_S1_02_emptyEmail_showsErrorAndStays",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S1-02b",
+      "original_id": "UAT-S1-02b",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "Blank email shows error and stays",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-02b. 2. Execute PersonAAuthenticationUatTest#uat_S1_02b_blankEmail_showsErrorAndStays. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Blank email shows error and stays",
+      "method": "uat_S1_02b_blankEmail_showsErrorAndStays",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S1-03",
+      "original_id": "UAT-S1-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "empty password is rejected and the user stays on the login page",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-03. 2. Execute PersonAAuthenticationUatTest#uat_S1_03_emptyPassword_showsErrorAndStays. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "empty password is rejected and the user stays on the login page",
+      "method": "uat_S1_03_emptyPassword_showsErrorAndStays",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S1-04",
+      "original_id": "UAT-S1-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "incorrect details are rejected by Firebase (needs internet)",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-04. 2. Execute PersonAAuthenticationUatTest#uat_S1_04_incorrectCredentials_showsErrorAndStays. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "incorrect details are rejected by Firebase (needs internet)",
+      "method": "uat_S1_04_incorrectCredentials_showsErrorAndStays",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI + live Firebase"
+    },
+    {
+      "case_key": "PA-UAT-S1-05",
+      "original_id": "UAT-S1-05",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "first login enrols the phone to the account",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-05. 2. Execute PersonAAuthenticationUatTest#uat_S1_05_firstLogin_enrolsDevice. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "first login enrols the phone to the account",
+      "method": "uat_S1_05_firstLogin_enrolsDevice",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment: KeystoreManager only encrypts the session id; no device key is sent to functions/index.js",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-S1-06",
+      "original_id": "UAT-S1-06",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "logging in on a new phone asks for confirmation before replacing the old phone",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-06. 2. Execute PersonAAuthenticationUatTest#uat_S1_06_newPhone_requiresConfirmation. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "logging in on a new phone asks for confirmation before replacing the old phone",
+      "method": "uat_S1_06_newPhone_requiresConfirmation",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device replacement prompt in LoginPage or AuthManager.logIn",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-S1-07",
+      "original_id": "UAT-S1-07",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S1"
+      ],
+      "description": "a replacement phone cannot record attendance for 24 hours",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAAuthenticationUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S1-07. 2. Execute PersonAAuthenticationUatTest#uat_S1_07_replacementPhone_24HourAttendanceLock. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a replacement phone cannot record attendance for 24 hours",
+      "method": "uat_S1_07_replacementPhone_24HourAttendanceLock",
+      "class": "PersonAAuthenticationUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAAuthenticationUatTest-20261214-022221.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no device enrolment time is stored, and Check In is a Coming Soon page",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-S13-01",
+      "original_id": "UAT-S13-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S13"
+      ],
+      "description": "a booked event gets a reminder 1 hour before it starts",
+      "priority": "N",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAReminderUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S13-01. 2. Execute PersonAReminderUatTest#uat_S13_01_reminderScheduledOneHourBeforeStart. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a booked event gets a reminder 1 hour before it starts",
+      "method": "uat_S13_01_reminderScheduledOneHourBeforeStart",
+      "class": "PersonAReminderUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Failed",
+      "evidence": "normal-PersonAReminderUatTest-20261214-023232.txt",
+      "actual_result": "java.lang.AssertionError: S13 requires a reminder 1 hour (60 min) before start. Scheduled minutes before start: [30, 0]",
+      "outcome": "Failed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-S13-02",
+      "original_id": "UAT-S13-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S13"
+      ],
+      "description": "a notification is sent when the check-out window opens",
+      "priority": "N",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAReminderUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S13-02. 2. Execute PersonAReminderUatTest#uat_S13_02_notificationWhenCheckoutOpens. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a notification is sent when the check-out window opens",
+      "method": "uat_S13_02_notificationWhenCheckoutOpens",
+      "class": "PersonAReminderUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonAReminderUatTest-20261214-023232.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no check-out window exists to trigger it (attendance pages are Coming Soon; owned by Person B)",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-S13-03",
+      "original_id": "UAT-S13-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S13"
+      ],
+      "description": "cancelling a booking cancels its scheduled reminders",
+      "priority": "N",
+      "approach": "Component / logic",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAReminderUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S13-03. 2. Execute PersonAReminderUatTest#uat_S13_03_cancelBooking_cancelsScheduledReminders. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "cancelling a booking cancels its scheduled reminders",
+      "method": "uat_S13_03_cancelBooking_cancelsScheduledReminders",
+      "class": "PersonAReminderUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAReminderUatTest-20261214-023232.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "Component / logic"
+    },
+    {
+      "case_key": "PA-UAT-S2-01",
+      "original_id": "UAT-S2-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "only approved events are shown on Discover",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-01. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "only approved events are shown on Discover",
+      "method": "uat_S2_01_onlyApprovedEventsAreVisibleOnDiscover",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S2-02",
+      "original_id": "UAT-S2-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "search by event name, case-insensitive",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-02. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_02_filterByEventName_matchesCaseInsensitive. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "search by event name, case-insensitive",
+      "method": "uat_S2_02_filterByEventName_matchesCaseInsensitive",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S2-03",
+      "original_id": "UAT-S2-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "filter by club",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-03. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_03_filterByClub_showsOnlySelectedClubEvents. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "filter by club",
+      "method": "uat_S2_03_filterByClub_showsOnlySelectedClubEvents",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S2-04",
+      "original_id": "UAT-S2-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "filter by date (expected to FAIL: no date filter exists - DEF-03)",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-04. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_04_filterByDate_controlIsAvailable. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "filter by date (expected to FAIL: no date filter exists - DEF-03)",
+      "method": "uat_S2_04_filterByDate_controlIsAvailable",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Failed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "java.lang.AssertionError: DEF-03: S2 requires a date filter, but the filter panel offers no date option",
+      "outcome": "Failed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S2-05",
+      "original_id": "UAT-S2-05",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "filter by points (expected to FAIL: no points filter exists - DEF-03)",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-05. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_05_filterByPoints_controlIsAvailable. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "filter by points (expected to FAIL: no points filter exists - DEF-03)",
+      "method": "uat_S2_05_filterByPoints_controlIsAvailable",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Failed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "java.lang.AssertionError: DEF-03: S2 requires a points filter, but the filter panel offers no points option",
+      "outcome": "Failed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S2-06",
+      "original_id": "UAT-S2-06",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S2"
+      ],
+      "description": "a search with no match shows the empty state",
+      "priority": "Unspecified in requirements",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAEventDiscoveryUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S2-06. 2. Execute PersonAEventDiscoveryUatTest#uat_S2_06_noMatchingSearch_showsEmptyState. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a search with no match shows the empty state",
+      "method": "uat_S2_06_noMatchingSearch_showsEmptyState",
+      "class": "PersonAEventDiscoveryUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAEventDiscoveryUatTest-20261214-022503.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S3-01",
+      "original_id": "UAT-S3-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S3"
+      ],
+      "description": "Sign up updates to signed up state and decrements available seats",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S3-01. 2. Execute PersonABookingUatTest#uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Sign up updates to signed up state and decrements available seats",
+      "method": "uat_S3_01_signUp_updatesToSignedUpStateAndDecrementsAvailableSeats",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S3-02",
+      "original_id": "UAT-S3-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S3"
+      ],
+      "description": "Already signed up hides sign up and shows cancel",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S3-02. 2. Execute PersonABookingUatTest#uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Already signed up hides sign up and shows cancel",
+      "method": "uat_S3_02_alreadySignedUp_hidesSignUpAndShowsCancel",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S3-03",
+      "original_id": "UAT-S3-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S3"
+      ],
+      "description": "student A takes the last seat; student B then sees a disabled \"Full\" button",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S3-03. 2. Execute PersonABookingUatTest#uat_S3_03_lastSeatBoundary_transitionsEventToFull. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "student A takes the last seat; student B then sees a disabled \"Full\" button",
+      "method": "uat_S3_03_lastSeatBoundary_transitionsEventToFull",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S3-04",
+      "original_id": "UAT-S3-04",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S3"
+      ],
+      "description": "two students book the last seat at the same moment; exactly one succeeds",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S3-04. 2. Execute PersonABookingUatTest#uat_S3_04_concurrentLastSeat_exactlyOneSucceeds. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "two students book the last seat at the same moment; exactly one succeeds",
+      "method": "uat_S3_04_concurrentLastSeat_exactlyOneSucceeds",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: needs two approved test student accounts and a seeded one-seat event on a test Firebase project",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-S3-05",
+      "original_id": "UAT-S3-05",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S3"
+      ],
+      "description": "a booked event appears in the student's Profile Registered events list",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S3-05. 2. Execute PersonAGapUatTest#uat_S3_05_bookedEvent_appearsInProfileRegisteredList. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a booked event appears in the student's Profile Registered events list",
+      "method": "uat_S3_05_bookedEvent_appearsInProfileRegisteredList",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S4-01",
+      "original_id": "UAT-S4-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S4"
+      ],
+      "description": "Cancel booking restores sign up button and seat count",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S4-01. 2. Execute PersonABookingUatTest#uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Cancel booking restores sign up button and seat count",
+      "method": "uat_S4_01_cancelBooking_restoresSignUpButtonAndSeatCount",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S4-02",
+      "original_id": "UAT-S4-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S4"
+      ],
+      "description": "Cancel after attended displays error and keeps booking",
+      "priority": "M",
+      "approach": "UI + live Firebase",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S4-02. 2. Execute PersonABookingUatTest#uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Cancel after attended displays error and keeps booking",
+      "method": "uat_S4_02_cancelAfterAttended_displaysErrorAndKeepsBooking",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: needs a test student account with an attended participation record in Firestore",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-S4-03",
+      "original_id": "UAT-S4-03",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S4"
+      ],
+      "description": "cancelling a booking removes the event from the student's Profile Registered events list",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonAGapUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S4-03. 2. Execute PersonAGapUatTest#uat_S4_03_cancelledBooking_leavesProfileRegisteredList. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "cancelling a booking removes the event from the student's Profile Registered events list",
+      "method": "uat_S4_03_cancelledBooking_leavesProfileRegisteredList",
+      "class": "PersonAGapUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonAGapUatTest-20261214-022920.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S5-01",
+      "original_id": "UAT-S5-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S5"
+      ],
+      "description": "Full event shows disabled full button instead of sign up",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S5-01. 2. Execute PersonABookingUatTest#uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Full event shows disabled full button instead of sign up",
+      "method": "uat_S5_01_fullEvent_showsDisabledFullButtonInsteadOfSignUp",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S5-02",
+      "original_id": "UAT-S5-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S5"
+      ],
+      "description": "Seat becomes available restores enabled sign up button",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S5-02. 2. Execute PersonABookingUatTest#uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "Seat becomes available restores enabled sign up button",
+      "method": "uat_S5_02_seatBecomesAvailable_restoresEnabledSignUpButton",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Passed",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "The implemented assertions passed at the stated test layer.",
+      "outcome": "Passed",
+      "evidence_scope": "UI with controlled data"
+    },
+    {
+      "case_key": "PA-UAT-S6-01",
+      "original_id": "UAT-S6-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S6"
+      ],
+      "description": "booking an event that overlaps a booked one (14:00-16:00 vs 15:00-17:00) is blocked",
+      "priority": "M",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S6-01. 2. Execute PersonABookingUatTest#uat_S6_01_overlappingBooking_isBlockedWithClashWarning. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "booking an event that overlaps a booked one (14:00-16:00 vs 15:00-17:00) is blocked",
+      "method": "uat_S6_01_overlappingBooking_isBlockedWithClashWarning",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no overlap check in ParticipationManager.signUp or EventRules; no clash warning exists (DEF-01)",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-S6-02",
+      "original_id": "UAT-S6-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "S6"
+      ],
+      "description": "an event starting exactly when the booked one ends (16:00) is allowed",
+      "priority": "M",
+      "approach": "UI with controlled data",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonABookingUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-S6-02. 2. Execute PersonABookingUatTest#uat_S6_02_adjacentBooking_isAllowed. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "an event starting exactly when the booked one ends (16:00) is allowed",
+      "method": "uat_S6_02_adjacentBooking_isAllowed",
+      "class": "PersonABookingUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonABookingUatTest-20261214-022329.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: BLOCKED: depends on S6-01: without a clash check every booking is allowed, so this boundary proves nothing yet",
+      "outcome": "Blocked",
+      "evidence_scope": "Assumption/dependency; business assertion not completed"
+    },
+    {
+      "case_key": "PA-UAT-X1-01",
+      "original_id": "UAT-X1-01",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "X1"
+      ],
+      "description": "a check-in from a second, unregistered phone with my login is rejected",
+      "priority": "Unspecified in requirements",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonADeviceSecurityUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-X1-01. 2. Execute PersonADeviceSecurityUatTest#uat_X1_01_secondPhoneCheckIn_isRejected. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "a check-in from a second, unregistered phone with my login is rejected",
+      "method": "uat_X1_01_secondPhoneCheckIn_isRejected",
+      "class": "PersonADeviceSecurityUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonADeviceSecurityUatTest-20261214-022447.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no per-device signing key and no check-in flow (Check In tab is Coming Soon)",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PA-UAT-X1-02",
+      "original_id": "UAT-X1-02",
+      "owner": "Person A / Sanjivan",
+      "requirements": [
+        "X1"
+      ],
+      "description": "control case - a check-in from my enrolled phone after biometrics is accepted",
+      "priority": "Unspecified in requirements",
+      "approach": "Source inspection",
+      "pre_conditions": "Compose test rule / target screen or manager initialized for PersonADeviceSecurityUatTest",
+      "test_data": "Controlled in-memory fixtures or runtime instrumentation args (studentEmail/studentPassword; no credentials stored)",
+      "procedure": [
+        "1. Set up fixture/inputs for UAT-X1-02. 2. Execute PersonADeviceSecurityUatTest#uat_X1_02_enrolledPhoneCheckIn_isAccepted. 3. Observe UI/state outcome."
+      ],
+      "expected_result": "control case - a check-in from my enrolled phone after biometrics is accepted",
+      "method": "uat_X1_02_enrolledPhoneCheckIn_isAccepted",
+      "class": "PersonADeviceSecurityUatTest",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "raw_outcome": "Skipped",
+      "evidence": "normal-PersonADeviceSecurityUatTest-20261214-022447.txt",
+      "actual_result": "org.junit.AssumptionViolatedException: NOT IMPLEMENTED: no check-in flow or biometric prompt in this build (Check In tab is Coming Soon)",
+      "outcome": "Failed (source inspection)",
+      "evidence_scope": "Declarative skip marker plus pinned-source inspection; not an executed UI failure"
+    },
+    {
+      "case_key": "PB-UAT-S7-01",
+      "original_id": "UAT-S7-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S7"
+      ],
+      "description": "Record a booked student check-in",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Student has a booking and committee is displaying the IN QR.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-BOOKED; IN token issued at 10:00:00, verification completed at 10:00:05. MDP must generate authentic sealed QR/session data; no invented seal or mocked success response counts as acceptance evidence.",
+      "procedure": [
+        "Open the attendance scanner.",
+        "Scan the current IN QR and complete biometric verification before the token expires.",
+        "Inspect the UI and agreed persisted attendance evidence."
+      ],
+      "expected_result": "Check-in is recorded for the correct student and event, with user-visible confirmation. Recording alone is not a verified points award.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S7-02",
+      "original_id": "UAT-S7-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S7"
+      ],
+      "description": "Reject an unregistered student at a registration-only event",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. No booking exists for this student; IN QR is displayed.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Student label STUDENT-UNBOOKED; no booking; authentic current IN token.",
+      "procedure": [
+        "Scan a current IN QR.",
+        "Complete any required biometric verification.",
+        "Inspect the notification and attendance records."
+      ],
+      "expected_result": "Student is notified that nothing was recorded; no attendance is accepted for this student/event.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S7-03",
+      "original_id": "UAT-S7-03",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S7"
+      ],
+      "description": "Reject a mismatching biometric during check-in",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Student has a booking; IN QR is displayed; enrolled biometric setup and a controlled mismatch mechanism exist.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; authentic IN token; biometric outcome = mismatch, not a fake app-level success callback.",
+      "procedure": [
+        "Scan a current IN QR.",
+        "Supply a nonmatching biometric through the supported device/test mechanism.",
+        "Inspect the UI and attendance state."
+      ],
+      "expected_result": "Student is notified that nothing was recorded and no check-in is accepted.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S7-04",
+      "original_id": "UAT-S7-04",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S7",
+        "C11"
+      ],
+      "description": "Reject check-in while the committee has closed it",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Student has a booking; committee has closed the check-in session.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Close IN session at 10:00:04; attempt at 10:00:05 with a token issued at 10:00:00 to isolate closure from expiry.",
+      "procedure": [
+        "Attempt check-in using the controlled QR/session fixture after the committee closes check-in.",
+        "Inspect the notification and attendance state."
+      ],
+      "expected_result": "Student is notified that nothing was recorded; no check-in is accepted while closed.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S8-01",
+      "original_id": "UAT-S8-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S8"
+      ],
+      "description": "Record valid biometric-protected checkout",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Accepted check-in exists; committee is displaying the OUT QR.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; OUT token issued 10:25:00; verification completed 10:25:05.",
+      "procedure": [
+        "Open the scanner.",
+        "Scan the current OUT QR.",
+        "Pass biometric verification while the token is valid.",
+        "Inspect the recorded checkout."
+      ],
+      "expected_result": "Checkout is recorded for the same student/event.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S8-02",
+      "original_id": "UAT-S8-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S8"
+      ],
+      "description": "Reject checkout without check-in",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. No accepted check-in exists; committee is displaying the OUT QR.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; absent check-in; authentic current OUT token.",
+      "procedure": [
+        "Scan the current OUT QR.",
+        "Complete required biometric verification.",
+        "Inspect notification and attendance."
+      ],
+      "expected_result": "Student is notified that nothing was recorded; no standalone valid checkout is accepted.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S8-03",
+      "original_id": "UAT-S8-03",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S8",
+        "C11"
+      ],
+      "description": "Reject checkout after it is closed",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Accepted check-in exists; committee closes checkout.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. OUT token issued 10:25:00; close OUT session 10:25:04; attempt 10:25:05.",
+      "procedure": [
+        "Attempt checkout using the controlled token/session fixture immediately after closure.",
+        "Inspect notification and attendance."
+      ],
+      "expected_result": "Student is notified that nothing was recorded; no checkout is accepted while closed.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S8-04",
+      "original_id": "UAT-S8-04",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S8",
+        "C4"
+      ],
+      "description": "An IN token must not create an OUT attendance record",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Existing check-in; checkout context open; controlled IN token still within its validity period.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN token with type IN; checkout context; attempt within 10 seconds of issuance.",
+      "procedure": [
+        "Present the IN token in the checkout context.",
+        "Complete verification if prompted.",
+        "Inspect the checkout record."
+      ],
+      "expected_result": "No OUT record is created from an IN token.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-01",
+        "LIVE-PB-SCAN-01"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-01=Failed, LIVE-PB-SCAN-01=Skipped. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S9-01",
+      "original_id": "UAT-S9-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S9"
+      ],
+      "description": "Save an offline attendance scan as Pending",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Booking/event data cached online; IN session open; student device has no internet path.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. STUDENT-BOOKED; Wi-Fi/mobile data unavailable; locally captured record ID PB-REC-01; actual signed/sealed inputs supplied by MDP.",
+      "procedure": [
+        "Confirm actual device disconnection.",
+        "Scan the authentic current IN QR.",
+        "Pass biometrics before expiry.",
+        "Inspect the saved local record and UI."
+      ],
+      "expected_result": "Record is saved on the phone as Pending for later synchronisation; it is not presented as a verified server award.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S9-02",
+      "original_id": "UAT-S9-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S9"
+      ],
+      "description": "Sync a genuine pending record within the three-month allowance",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "A genuine valid offline capture exists for EVENT-PB-01; backend and controlled time fixture are available.",
+      "test_data": "EVENT-PB-01 on 1 Dec 2026; reconnect 1 Feb 2027, comfortably within three months. Dates are proposed controlled-clock fixtures, not a real wait.",
+      "procedure": [
+        "Create/capture a valid pending record during the original open session.",
+        "Advance the test clock/environment to the proposed within-window date.",
+        "Reconnect and observe automatic processing."
+      ],
+      "expected_result": "An otherwise valid record is not rejected solely for being offline for this within-window period; successful processing shows Success.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S10-01",
+      "original_id": "UAT-S10-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S10"
+      ],
+      "description": "Automatically synchronise valid pending attendance",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "A genuine valid Pending record exists from UAT-S9-01; backend is available and the sync deadline has not passed.",
+      "test_data": "Record PB-REC-01; actual offline-to-online transition; deadline not passed; observation timeout is pending agreement with MDP.",
+      "procedure": [
+        "Restore internet connectivity.",
+        "Observe without pressing a manual sync button.",
+        "Inspect final UI status and agreed server confirmation."
+      ],
+      "expected_result": "Record synchronises automatically and displays Success after verification.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S10-02",
+      "original_id": "UAT-S10-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S10"
+      ],
+      "description": "Explain a failed sync",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "A real Pending record is configured to fail a specified validation check; backend is available.",
+      "test_data": "PB-REC-BAD-01; controlled invalid seal/time fixture; expected reason must match MDP documented validation outcome.",
+      "procedure": [
+        "Reconnect and allow real processing.",
+        "Open the Failed record.",
+        "Read its reason and compare with the triggered failure."
+      ],
+      "expected_result": "Record displays Failed and opening it shows the correct understandable reason.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S11-01",
+      "original_id": "UAT-S11-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S11"
+      ],
+      "description": "Credit an eligible verified attendance once",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. No previous award for this attendance; valid IN/OUT and successful verification available.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout 10:25:00; baseline 10; award 5.",
+      "procedure": [
+        "Complete qualifying check-in and checkout.",
+        "Allow server verification.",
+        "Open points/history and inspect the event entry and total."
+      ],
+      "expected_result": "Event earns 5 points and total becomes 15; history identifies the correct event.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S11-02",
+      "original_id": "UAT-S11-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S11",
+        "X6"
+      ],
+      "description": "Missing checkout stays Incomplete with no award",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Check-in exists; no checkout or committee completion; event/processing has ended.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. Check-in 10:00:00; checkout absent; baseline 10; no override.",
+      "procedure": [
+        "Open points/history after processing.",
+        "Inspect event attendance status and total."
+      ],
+      "expected_result": "Attendance/event shows Incomplete and no 5-point award is given; total remains 10.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S11-03",
+      "original_id": "UAT-S11-03",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S11"
+      ],
+      "description": "Reject a stay just below the default minimum",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Both IN and OUT records can be verified; default minimum was not overridden.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:19:59; duration 1199 seconds; baseline 10.",
+      "procedure": [
+        "Complete attendance lasting 19 minutes 59 seconds using controlled time.",
+        "Allow processing.",
+        "Inspect points/history."
+      ],
+      "expected_result": "No event points are awarded; total remains 10. Do not assume a particular under-duration label unless MDP specifies it.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S11-04",
+      "original_id": "UAT-S11-04",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S11"
+      ],
+      "description": "Award points at exactly the default minimum",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Verified IN/OUT; default minimum is 20 minutes.",
+      "test_data": "Proposed fixture EVENT-PB-01; registration-only; 1 Dec 2026, 10:00-11:00 UTC+8; minimum stay 20 minutes; award 5 points; baseline total 10. IN 10:00:00; OUT 10:20:00; duration 1200 seconds.",
+      "procedure": [
+        "Complete attendance of exactly 20 minutes using controlled timestamps.",
+        "Allow processing.",
+        "Inspect event points and total."
+      ],
+      "expected_result": "The at-least-20-minute rule permits the 5-point award; total becomes 15.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S11-05",
+      "original_id": "UAT-S11-05",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S11"
+      ],
+      "description": "Respect a club-defined minimum instead of defaulting to 20 minutes",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Club explicitly sets minimum stay to 30 minutes; valid IN/OUT are available.",
+      "test_data": "EVENT-PB-CUSTOM-01; minimum 30 minutes; duration 25 minutes; award 5; baseline 10.",
+      "procedure": [
+        "Complete a verified 25-minute attendance.",
+        "Allow processing.",
+        "Inspect points and total."
+      ],
+      "expected_result": "No award is given for this below-custom-minimum stay; total remains 10.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-S12-01",
+      "original_id": "UAT-S12-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "S12"
+      ],
+      "description": "Student sees removed points and the reason",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "EVENT-PB-01 previously awarded 5 points; current total 15; authorised invalidation will supply a reason.",
+      "test_data": "Original award 5; reason \"Attendance invalidated after review\"; expected new total 10.",
+      "procedure": [
+        "Invalidate through the controlled admin process.",
+        "Open/refresh points using the supported flow.",
+        "Inspect removal/reversal and reason."
+      ],
+      "expected_result": "Student sees 5 points removed and the supplied reason. Coordinate ledger/total checks with UAT-A2-01.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LIVE-PB-PROFILE-01",
+        "LIVE-PB-PROFILE-02",
+        "LIVE-PB-HISTORY-01"
+      ],
+      "actual_result": "Full award/history/reversal journey not run. No usable genuine attendance/ledger fixture was obtained in this snapshot run. Older c83f0b0 reads are historical, not new-build evidence.",
+      "evidence": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C4-01",
+      "original_id": "UAT-C4-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C4"
+      ],
+      "description": "Display and rotate a full-screen QR every 10 seconds",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee account linked to the event; session open; projector mode available.",
+      "test_data": "EVENT-PB-01; expected period 10 seconds; observe t=0,10,20,30 seconds. Measurement tolerance requires agreement.",
+      "procedure": [
+        "Open Projector mode.",
+        "Inspect full-screen/high-contrast presentation.",
+        "Observe/decode successive token values over multiple intervals."
+      ],
+      "expected_result": "QR is full-screen, high-contrast and rotates every 10 seconds within the agreed tolerance.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-03",
+        "QR-PB-C4-01",
+        "QR-PB-UI-01",
+        "QR-PB-UI-02"
+      ],
+      "actual_result": "Full authenticated projector/mirroring journey not run. Standalone projector UI and 10-second timing checks executed separately; the results below do not establish deployment or room/projector readability.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt; qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C4-02",
+      "original_id": "UAT-C4-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C4"
+      ],
+      "description": "Mirror and scan a readable projector QR",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee session open; supported laptop/projector connection; eligible student test device available.",
+      "test_data": "EVENT-PB-01; current authentic QR; specific display model/mirroring mode to record when executed.",
+      "procedure": [
+        "Activate the supported mirroring method.",
+        "Display Projector mode.",
+        "Scan a current mirrored QR and complete biometrics while valid."
+      ],
+      "expected_result": "QR is readable on the mirrored display and the current token can be processed for eligible attendance.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C5-01",
+      "original_id": "UAT-C5-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C5"
+      ],
+      "description": "Keep prepared event QR rotating offline",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee has prepared EVENT-PB-01 online; cached session valid.",
+      "test_data": "EVENT-PB-01 prepared; all internet paths disabled; observe at least three refresh intervals.",
+      "procedure": [
+        "Disconnect the committee device.",
+        "Continue/open Projector mode.",
+        "Observe successive QR values over multiple 10-second periods."
+      ],
+      "expected_result": "The QR keeps refreshing offline for the prepared event.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C5-02",
+      "original_id": "UAT-C5-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C5"
+      ],
+      "description": "Block unprepared event projector mode offline",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee account; a fresh event has never been prepared; no accidental cached preparation; device offline.",
+      "test_data": "EVENT-PB-UNPREPARED-01; preparation=false; actual connectivity offline.",
+      "procedure": [
+        "Open Projector mode for the unprepared event.",
+        "Inspect the message and readiness state."
+      ],
+      "expected_result": "Connect once to prepare this event is shown; the session is not presented as ready.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C6-01",
+      "original_id": "UAT-C6-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C6"
+      ],
+      "description": "Update the live attendance count",
+      "priority": "N",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee is observing an open session; one distinct eligible student can check in.",
+      "test_data": "EVENT-PB-01; initial count 3; one new accepted student; expected count 4. Numeric latency limit is unresolved.",
+      "procedure": [
+        "Record the initial count.",
+        "Perform one genuine accepted student check-in.",
+        "Observe the count without manual refresh and record latency."
+      ],
+      "expected_result": "Count becomes 4 within the numeric time limit agreed for within seconds.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "LOCAL-PB-C6-01",
+        "RDY-PB-03"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: LOCAL-PB-C6-01=Passed, RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt; normal-PersonBReadinessTest-20261214-023245.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C7-01",
+      "original_id": "UAT-C7-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C7",
+        "X6"
+      ],
+      "description": "Committee completes a forgotten checkout",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Event ended; a student has an accepted check-in but no checkout; authorised committee is signed in.",
+      "test_data": "EVENT-PB-01; STUDENT-BOOKED; accepted IN; OUT absent. Completion timestamp, justification and audit fields require policy clarification.",
+      "procedure": [
+        "Open the supported attendance-management view.",
+        "Complete the selected student checkout.",
+        "Inspect attendance and any documented resulting points processing."
+      ],
+      "expected_result": "The correct student attendance is completed. Do not invent an audit field or point-eligibility rule absent from the agreed policy.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "UI-PB-C7-01",
+        "UI-PB-C7-02",
+        "LOCAL-PB-C7-01",
+        "LOCAL-PB-C7-02",
+        "LOCAL-PB-C7-03",
+        "LOCAL-PB-C7-04",
+        "LOCAL-PB-C7-05",
+        "LOCAL-PB-C7-06",
+        "LOCAL-PB-C7-07"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-C7-01=Passed, UI-PB-C7-02=Passed, LOCAL-PB-C7-01=Passed, LOCAL-PB-C7-02=Passed, LOCAL-PB-C7-03=Passed, LOCAL-PB-C7-04=Passed, LOCAL-PB-C7-05=Passed, LOCAL-PB-C7-06=Passed, LOCAL-PB-C7-07=Passed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt; local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt; local-PersonBLocalAttendanceUiTest-20261214-023815.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-A2-01",
+      "original_id": "UAT-A2-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "A2"
+      ],
+      "description": "Append a reversing ledger entry and update the total",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "An attendance has been credited 5 points; current total 15; authorised admin invalidation process available.",
+      "test_data": "EVENT-PB-01; award +5; reason \"Attendance invalidated after review\"; total before 15.",
+      "procedure": [
+        "Mark that attendance invalid through the agreed backend process.",
+        "Allow processing.",
+        "Inspect controlled ledger evidence and student total."
+      ],
+      "expected_result": "A reversing -5 ledger entry is appended and total becomes 10. The original award remains traceable.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-A4-01",
+      "original_id": "UAT-A4-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "A4"
+      ],
+      "description": "Flag a network anomaly for review instead of automatically rejecting it",
+      "priority": "N",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Controlled batch of otherwise eligible attendance; network-share threshold and review workflow agreed.",
+      "test_data": "Proposed batch 10 records, 8 sharing one network; threshold must be confirmed before this can be a concrete acceptance oracle.",
+      "procedure": [
+        "Sync the controlled high-network-share batch.",
+        "Inspect the supported review interface and attendance outcomes."
+      ],
+      "expected_result": "Once the fixture exceeds the agreed threshold, the event is flagged for review rather than rejected solely for that network pattern.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-A4-02",
+      "original_id": "UAT-A4-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "A4"
+      ],
+      "description": "Show repeatedly failed attendance and its reasons in the review list",
+      "priority": "N",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Controlled real rejections reach an agreed repeated-failure threshold; review access available.",
+      "test_data": "Proposed student STUDENT-REPEAT-FAIL; 3 invalid records with distinct recorded reasons. Numeric flag threshold remains unconfirmed.",
+      "procedure": [
+        "Open the supported backend flag list.",
+        "Find the test student.",
+        "Compare listed rejection reasons with known processed records."
+      ],
+      "expected_result": "Once the agreed threshold is reached, the student appears with the rejection reasons for each relevant record.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X2-01",
+      "original_id": "UAT-X2-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X2"
+      ],
+      "description": "Reject an expired forwarded QR image",
+      "priority": "Unspecified in requirements",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Current server token generation time is known; eligible registration; IN session remains open.",
+      "test_data": "QR issued 10:00:00; begin scan after 10:00:11; supplied image is the same authentic expired token.",
+      "procedure": [
+        "Capture an authentic QR image.",
+        "Wait beyond its 10-second validity.",
+        "Scan and complete biometrics; inspect the outcome."
+      ],
+      "expected_result": "Token is rejected and no valid attendance/award is created.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "QR-PB-X2-01",
+        "QR-PB-X2-02"
+      ],
+      "actual_result": "Full camera/biometric/relay journey not run. Token expiry/grace logic was checked separately against the unchanged 10-second oracle; no biometric completion or live attack was exercised.",
+      "evidence": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X2-02",
+      "original_id": "UAT-X2-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X2"
+      ],
+      "description": "Recheck QR validity after biometric verification",
+      "priority": "Unspecified in requirements",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. IN session open; authentic token timing and biometric completion can be controlled.",
+      "test_data": "Token issued 10:00:00; scan starts 10:00:05; biometric verification completes 10:00:11.",
+      "procedure": [
+        "Scan while the token is initially valid.",
+        "Finish biometric verification only after token expiry.",
+        "Inspect outcome and attendance state."
+      ],
+      "expected_result": "Record is rejected because the QR is no longer valid after the biometric check; no accepted check-in.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "QR-PB-X2-01",
+        "QR-PB-X2-02"
+      ],
+      "actual_result": "Full camera/biometric/relay journey not run. Token expiry/grace logic was checked separately against the unchanged 10-second oracle; no biometric completion or live attack was exercised.",
+      "evidence": "qr-retest-PersonBProjectorSnapshotTest-20261214-024002.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X3-01",
+      "original_id": "UAT-X3-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X3"
+      ],
+      "description": "Late capture is rejected even when syncing later",
+      "priority": "Unspecified in requirements",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Student is signed in on their enrolled test device; test event is approved; isolated attendance/points state has been reset. Controlled server-issued evidence is outside its attendance session; offline capture fixture available.",
+      "test_data": "Server session closed; captured token carries an out-of-window server time slot. Authentic controlled fixture required.",
+      "procedure": [
+        "Attempt out-of-window capture.",
+        "Reconnect and allow any queued record to process.",
+        "Inspect final attendance and points."
+      ],
+      "expected_result": "No valid attendance or award is accepted from out-of-window evidence. Distinguish local rejection from later server failure.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X4-01",
+      "original_id": "UAT-X4-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X4"
+      ],
+      "description": "Reject altered sealed attendance data",
+      "priority": "Unspecified in requirements",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "MDP-approved fixture can alter a genuine captured record without obtaining a new valid server seal; reset baseline.",
+      "test_data": "Original event EVENT-PB-01 changed to EVENT-PB-OTHER-01; original seal unchanged; baseline total 10.",
+      "procedure": [
+        "Capture a genuine record.",
+        "Change its event identifier or time field without updating the seal.",
+        "Sync and inspect the failure and points."
+      ],
+      "expected_result": "Seal/integrity validation fails and no award is created for the altered record.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X5-01",
+      "original_id": "UAT-X5-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X5"
+      ],
+      "description": "Ignore duplicate attendance and prevent repeated awards",
+      "priority": "Unspecified in requirements",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "A genuine eligible attendance/award exists; approved replay fixture can resend the same unique record ID.",
+      "test_data": "Same PB-REC-01 ID/payload replayed; one accepted IN and OUT; award 5; baseline 10.",
+      "procedure": [
+        "Process the valid IN/OUT and award.",
+        "Resubmit the same attendance record ID.",
+        "Inspect accepted attendance count, ledger and total."
+      ],
+      "expected_result": "Copies are ignored; only one accepted IN/OUT pair and one +5 award exist; total remains 15.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-X7-01",
+      "original_id": "UAT-X7-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "X7",
+        "S9"
+      ],
+      "description": "Reject an upload after the three-month deadline",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Valid pending attendance exists from the original event; controlled-clock environment and exact deadline interpretation agreed.",
+      "test_data": "Proposed event end 1 Dec 2026 11:00 UTC+8; reconnect 2 Mar 2027 11:00 UTC+8; baseline 10. Confirm how three months is computed.",
+      "procedure": [
+        "Keep the record unsynced beyond the defined three-month deadline.",
+        "Reconnect and allow processing.",
+        "Inspect status, reason and total."
+      ],
+      "expected_result": "Record is Failed with reason Sync deadline passed and no event points are given.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [],
+      "actual_result": "Complete journey not executed. No direct case execution record. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-C11-01",
+      "original_id": "UAT-C11-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "C11"
+      ],
+      "description": "Committee opens and closes attendance by showing or hiding the QR",
+      "priority": "M",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee signed in; event/session fixtures available; eligible student device can scan.",
+      "test_data": "EVENT-PB-01; valid current IN/OUT tokens; opened and closed states; fixture must separate closure from token expiry.",
+      "procedure": [
+        "Open Check In and tap the middle button to show its rotating QR.",
+        "Attempt a valid student check-in.",
+        "Close check-in using the supported control and attempt a controlled scan.",
+        "Repeat open/closed behaviour on Check Out with an already checked-in student."
+      ],
+      "expected_result": "The middle button displays the rotating QR; open eligible scans can record attendance; scans while closed record nothing.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "RDY-PB-03"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: RDY-PB-03=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBReadinessTest-20261214-023245.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-O3-01",
+      "original_id": "UAT-O3-01",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "O3"
+      ],
+      "description": "Show club statistics across events and periods",
+      "priority": "N",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee signed in to a club with controlled historical event and attendance data; supported statistics view available.",
+      "test_data": "Proposed events: 2 in Nov 2026 and 1 in Dec 2026; year total 3; other expected totals explicitly seeded and recorded before execution.",
+      "procedure": [
+        "Open club Statistics.",
+        "Compare overall values and events per month/year with the controlled dataset."
+      ],
+      "expected_result": "Displayed aggregate statistics and monthly/yearly event counts match the dataset.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "UI-PB-O3-03",
+        "UI-PB-O3-04"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-O3-03=Passed, UI-PB-O3-04=Failed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    },
+    {
+      "case_key": "PB-UAT-O3-02",
+      "original_id": "UAT-O3-02",
+      "owner": "Person B / Atif",
+      "requirements": [
+        "O3"
+      ],
+      "description": "Show the correct views, sign-ups and participants for one event",
+      "priority": "N",
+      "approach": "Planned complete acceptance journey; partial methods recorded separately",
+      "pre_conditions": "Committee signed in; one event has controlled views, booking and accepted-attendance counts.",
+      "test_data": "EVENT-PB-STATS-01; views 12; sign-ups 5; participants 3. Define unique/repeat view counting and participant inclusion rules with MDP.",
+      "procedure": [
+        "Open Statistics for the selected event.",
+        "Compare each displayed metric with the isolated fixture."
+      ],
+      "expected_result": "Selected event shows 12 views, 5 sign-ups and 3 participants under the agreed metric definitions.",
+      "source_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+      "outcome": "Not run",
+      "raw_outcome": "No complete case execution",
+      "partial_methods": [
+        "UI-PB-O3-01",
+        "UI-PB-O3-02"
+      ],
+      "actual_result": "Complete journey not executed. Snapshot supplementary methods: UI-PB-O3-01=Passed, UI-PB-O3-02=Passed. These checks do not establish the planned authenticated business outcome.",
+      "evidence": "normal-PersonBStatisticsAndAttendanceUiTest-20261214-023339.txt",
+      "evidence_scope": "Complete journey status; partial methods have separate outcomes"
+    }
+  ]
+}

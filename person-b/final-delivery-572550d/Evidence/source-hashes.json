@@ -1,0 +1,87 @@
+[
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
+    "sha256": "9d464ade4c22277728ede0d47109dbc8e50610c0cd0b74da73266b8fa5c68cde",
+    "bytes": 2223
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAAccessControlUatTest.kt",
+    "sha256": "5bbc914c02b7e6e61f2ba9515b74746ee112fc77b2f696a49f9a8e542beab7e0",
+    "bytes": 10009
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAAuthenticationUatTest.kt",
+    "sha256": "52a27e78dcfe55efb5e69888f2873c99d8ab77849787e973cec721499137183a",
+    "bytes": 6195
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonABookingUatTest.kt",
+    "sha256": "d5e06b3c83525d66ca972bc14f94a4e63747bee6d9d01cda39c94e3f1bffe0ff",
+    "bytes": 9578
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonADeviceSecurityUatTest.kt",
+    "sha256": "fa974a102b006159471800ca79fc0379a59f67a9dfd47540405a0284c0d9d9b1",
+    "bytes": 1475
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAEventDiscoveryUatTest.kt",
+    "sha256": "ff4114875c882c5ffd1996c05edaf09edf58c07b34940a5ca9177feb068d970c",
+    "bytes": 7009
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAEventLifecycleUatTest.kt",
+    "sha256": "9b1ab49810b208c6e06dbbe50e25bd5afdf5e13fc94acb84adf93a6452e69491",
+    "bytes": 17082
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAGapUatTest.kt",
+    "sha256": "c715091cac1201725ee177ae3633ab12ee3bdeba5174d214d096f452b16b37a8",
+    "bytes": 7764
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonANiceToHaveUatTest.kt",
+    "sha256": "a9baa2cba1dce9043f721ceac965d7d9d49dde6455d26a93a90c14ad48a03a85",
+    "bytes": 11876
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAReminderUatTest.kt",
+    "sha256": "c204094bf62e27859f9d9ef16d221345f06260d1356b92e31e808ea19858b3ee",
+    "bytes": 4554
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonAUatTestHelpers.kt",
+    "sha256": "fd20fa2b79f109108020835515ebb851b7becd7e46e30faf473f486b88f0bf94",
+    "bytes": 4451
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBLiveStudentReadOnlyTest.kt",
+    "sha256": "f78f0d58d7dcd8c771fa0da359f2aa3fc6f53812fbbfc90e8265fd835435b925",
+    "bytes": 10021
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
+    "sha256": "66aa7d22228ee2c85784ff7d14bcb77c6b7716ebd5e4f25f70de512b7c482fed",
+    "bytes": 7268
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendanceUiTest.kt",
+    "sha256": "401527993b0bbb4f6221fa0a238a8ecbf1294cfbb17bf18080487bef0e8927f4",
+    "bytes": 4798
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBProjectorSnapshotTest.kt",
+    "sha256": "9be08cf251ecc313e9ea702e0aebe8f063f47d9cc49d8d786fd2d266b324277d",
+    "bytes": 4314
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBReadinessTest.kt",
+    "sha256": "544b0df8f751fabe92ed46d9df03510412c9b19dd71a272b30d38209c0502d9e",
+    "bytes": 3212
+  },
+  {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBStatisticsAndAttendanceUiTest.kt",
+    "sha256": "ed80d1df1b783339f6d9e768995772b6bc98807d466349de77dddaba4f8b42ef",
+    "bytes": 7072
+  }
+]
