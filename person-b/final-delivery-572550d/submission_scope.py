@@ -34,6 +34,8 @@ def supplementary_designs(methods):
         'LIVE-PB-HISTORY-01': ('S11/S12 prerequisite', 'Participant reader matches a server-scoped own query', 'Authenticated student; no seed or shared write.', 'Query participants by own UID; call production reader; compare count and record scope.', 'Existing own records only; fixture count is observed only if this method executes.', 'The reader matches the scoped server count. An empty read is not a history/award acceptance pass.'),
         'LIVE-PB-SCAN-01': ('S7/S8 prerequisite', 'Authenticated scanner entry is implemented', 'Successful real supplied-account login; production MainApp hosted using that state.', 'Tap Scan QR and assert that no Coming soon node exists.', 'Actual authenticated Student state; no real QR capture or attendance write.', 'The route reaches an implemented scanner. It remains skipped when authentication fails.')
     }
+    from deadline_scope import local_definitions
+    definitions.update(local_definitions())
     result=[]
     for method in methods:
         if method['author']!='Person B':continue
@@ -44,13 +46,14 @@ def supplementary_designs(methods):
                        'actual_result':method['raw_outcome']+' - '+(method['detail'] or 'Assertions completed at the stated layer.'),
                        'outcome':method['raw_outcome'],'class':method['class'],'method':method['method'],
                        'evidence':method['evidence'],'execution_date':method['execution_date']})
-    assert len(result)==27
+    assert len(result)==39
     return result
 
 
 def deferral_records(cases):
     result=[]
     for case in cases:
+        if case['outcome']!='Not run':continue
         key=case['original_id']
         if key.startswith(('UAT-S7-','UAT-S8-')):
             reason='The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.'
@@ -85,5 +88,6 @@ def deferral_records(cases):
                        'scope_disposition':'Deferred - unavailable prerequisites','full_business_procedure_automated':False,
                        'reason':reason,'supporting_evidence':evidence,'remaining_action':action,
                        'new_execution_claimed_by_this_audit':False})
-    assert len(result)==36
-    return result
+    assert len(result)==33
+    from deadline_scope import append_local_scope
+    return append_local_scope(result)

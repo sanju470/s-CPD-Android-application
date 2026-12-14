@@ -5,9 +5,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -16,9 +16,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -27,9 +27,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -38,9 +38,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -49,9 +49,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -60,9 +60,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -71,9 +71,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -82,9 +82,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The selected scanner entry is Coming soon; valid enrolled-device/QR fixtures and a working supplied-account login are unavailable.",
-    "supporting_evidence": "RDY-PB-01 failed; LIVE-PB-LOGIN-01 failed; pinned-source student AttendancePage.",
-    "remaining_action": "MDP: provide working test login, enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
+    "reason": "Local Student authentication now succeeds, but the authenticated scanner destination in 572550d is still Coming soon. Genuine QR/device/biometric capture cannot be exercised through that route.",
+    "supporting_evidence": "FULL-PB-AUTH-01 / FULL-PB-SCAN-01; local demo only. Supplied Student login now passes, but scanner entry fails and no completed attendance fixture exists.",
+    "remaining_action": "MDP: provide enrolled-device/event/token fixtures and an implemented agreed scanner build. SQA: then implement and execute the full QR/biometric procedure.",
     "new_execution_claimed_by_this_audit": false
   },
   {
@@ -137,8 +137,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -148,8 +148,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -159,8 +159,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -170,8 +170,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -181,8 +181,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -192,8 +192,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The supplied login failed; no current genuine eligible/incomplete/removed-points attendance/ledger fixture was obtained. Old-build empty reads cannot establish current awarding/history.",
-    "supporting_evidence": "LIVE-PB-LOGIN-01 failed; dependent profile/history methods skipped; no current fixture count claimed.",
+    "reason": "Local authenticated Profile displays seeded persisted totals, but no genuine award/reversal ledger or corresponding processing exists in these synthetic fixtures. The supplied Student login now passes; its own participant query returned zero rows and no completed-attendance fixture.",
+    "supporting_evidence": "FULL-PB-PROFILE-01 is stored-total display only; no award/history acceptance claimed.",
     "remaining_action": "MDP: restore test access and supply isolated attendance/ledger histories with known totals/reasons. SQA: implement and execute eligibility, award or removal checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -203,8 +203,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
-    "supporting_evidence": "RDY-PB-03 failed; five standalone projector/timing checks recorded separately.",
+    "reason": "Local Committee authentication now succeeds, but the event attendance destination in 572550d is still Coming soon. Standalone projector checks do not exercise the complete authorised route.",
+    "supporting_evidence": "FULL-PB-AUTH-03 / FULL-PB-COMMITTEE-01; standalone projector checks remain separate.",
     "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -214,8 +214,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
-    "supporting_evidence": "RDY-PB-03 failed; five standalone projector/timing checks recorded separately.",
+    "reason": "Local Committee authentication now succeeds, but the event attendance destination in 572550d is still Coming soon. Standalone projector checks do not exercise the complete authorised route.",
+    "supporting_evidence": "FULL-PB-AUTH-03 / FULL-PB-COMMITTEE-01; standalone projector checks remain separate.",
     "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -225,8 +225,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
-    "supporting_evidence": "RDY-PB-03 failed; five standalone projector/timing checks recorded separately.",
+    "reason": "Local Committee authentication now succeeds, but the event attendance destination in 572550d is still Coming soon. Standalone projector checks do not exercise the complete authorised route.",
+    "supporting_evidence": "FULL-PB-AUTH-03 / FULL-PB-COMMITTEE-01; standalone projector checks remain separate.",
     "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -236,8 +236,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
-    "supporting_evidence": "RDY-PB-03 failed; five standalone projector/timing checks recorded separately.",
+    "reason": "Local Committee authentication now succeeds, but the event attendance destination in 572550d is still Coming soon. Standalone projector checks do not exercise the complete authorised route.",
+    "supporting_evidence": "FULL-PB-AUTH-03 / FULL-PB-COMMITTEE-01; standalone projector checks remain separate.",
     "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -247,19 +247,8 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "Local production count/editor persistence is tested, but genuine accepted attendance and approved deployed committee access are unavailable.",
-    "supporting_evidence": "LOCAL-PB-C6-01 and local C7/editor checks; RDY-PB-03 failed. No deployed permission or live-latency pass is inferred.",
-    "remaining_action": "MDP: provide committee and genuine attendance/reset fixtures. SQA: complete the authorised end-to-end count/update or forgotten-checkout procedure.",
-    "new_execution_claimed_by_this_audit": false
-  },
-  {
-    "case_key": "PB-UAT-C7-01",
-    "description": "Committee completes a forgotten checkout",
-    "full_journey_status": "Not run",
-    "scope_disposition": "Deferred - unavailable prerequisites",
-    "full_business_procedure_automated": false,
-    "reason": "Local production count/editor persistence is tested, but genuine accepted attendance and approved deployed committee access are unavailable.",
-    "supporting_evidence": "LOCAL-PB-C6-01 and local C7/editor checks; RDY-PB-03 failed. No deployed permission or live-latency pass is inferred.",
+    "reason": "Authenticated local connected-screen editing and persistence are now exercised. The complete launcher route remains a placeholder; genuine accepted QR attendance, deployed permissions and live-count latency are not established.",
+    "supporting_evidence": "FULL-PB-C7-01 plus local C6/C7 checks; FULL-PB-COMMITTEE-01 entry failure.",
     "remaining_action": "MDP: provide committee and genuine attendance/reset fixtures. SQA: complete the authorised end-to-end count/update or forgotten-checkout procedure.",
     "new_execution_claimed_by_this_audit": false
   },
@@ -368,31 +357,9 @@
     "full_journey_status": "Not run",
     "scope_disposition": "Deferred - unavailable prerequisites",
     "full_business_procedure_automated": false,
-    "reason": "The committee attendance destination is Coming soon and no approved committee/event access fixture exists. Standalone projector checks do not exercise that authorised route or preparation workflow.",
-    "supporting_evidence": "RDY-PB-03 failed; five standalone projector/timing checks recorded separately.",
+    "reason": "Local Committee authentication now succeeds, but the event attendance destination in 572550d is still Coming soon. Standalone projector checks do not exercise the complete authorised route.",
+    "supporting_evidence": "FULL-PB-AUTH-03 / FULL-PB-COMMITTEE-01; standalone projector checks remain separate.",
     "remaining_action": "MDP: provide a committee test account/event and reachable preparation/session route. SQA: automate full authorised controls, real network transitions and projection/readability checks.",
-    "new_execution_claimed_by_this_audit": false
-  },
-  {
-    "case_key": "PB-UAT-O3-01",
-    "description": "Show club statistics across events and periods",
-    "full_journey_status": "Not run",
-    "scope_disposition": "Deferred - unavailable prerequisites",
-    "full_business_procedure_automated": false,
-    "reason": "Controlled statistics components are covered, but authenticated club/event aggregate fixtures and agreed participant/view inclusion definitions are unavailable.",
-    "supporting_evidence": "UI-PB-O3-01..04; candidate club-participant discrepancy; no full deployed committee aggregate journey.",
-    "remaining_action": "MDP: confirm metric rules and supply committee/event fixtures. SQA: implement the full authenticated retrieval/navigation comparison.",
-    "new_execution_claimed_by_this_audit": false
-  },
-  {
-    "case_key": "PB-UAT-O3-02",
-    "description": "Show the correct views, sign-ups and participants for one event",
-    "full_journey_status": "Not run",
-    "scope_disposition": "Deferred - unavailable prerequisites",
-    "full_business_procedure_automated": false,
-    "reason": "Controlled statistics components are covered, but authenticated club/event aggregate fixtures and agreed participant/view inclusion definitions are unavailable.",
-    "supporting_evidence": "UI-PB-O3-01..04; candidate club-participant discrepancy; no full deployed committee aggregate journey.",
-    "remaining_action": "MDP: confirm metric rules and supply committee/event fixtures. SQA: implement the full authenticated retrieval/navigation comparison.",
     "new_execution_claimed_by_this_audit": false
   }
 ]

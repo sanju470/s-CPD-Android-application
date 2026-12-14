@@ -3,7 +3,7 @@
   "branch": "person-b",
   "base_branch": "Person-A",
   "base_commit": "4c2cdef050370ab7a957721b66c40eda8179b035",
-  "previous_person_b_commit": "72ab7d7a43b9eb3bc677b362b18ac8fcabdcdc94",
+  "previous_person_b_commit": "c6368b23b2dac27e8ae512cced7efd5c00785c1f",
   "mdp_commit": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
   "historical_overlay_commit": "17f35ee6ec92dfde5d072bbf3845fa5acb9f6fd6",
   "files": [
@@ -24,33 +24,38 @@
     },
     {
       "path": "person-b/COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip",
-      "bytes": 344431,
-      "sha256": "0c78911c9dc18ea177cbb66ea23b540006fea2404fda253e620fd5eee1e32dc1"
+      "bytes": 404521,
+      "sha256": "9d74302aa6c2bac036910e705030a4af764615c5bb582abcb1f069ce54cfd007"
     },
     {
       "path": "person-b/final-delivery-572550d/build_delivery.py",
-      "bytes": 45758,
-      "sha256": "589ea1340f0f0a9a3a00dc66709e3e85687729274dc30094efabe346d52a7bce"
+      "bytes": 53487,
+      "sha256": "6f2f0a08c1b72ab8eada0cb5e584850ad34b2fc2b89a43d6aaf11b238ac1a984"
     },
     {
       "path": "person-b/final-delivery-572550d/case-records.csv",
-      "bytes": 41851,
-      "sha256": "059b322abb8a53a17924f157801a36dd258712dd715133dfe4cba5e4b96fc633"
+      "bytes": 43919,
+      "sha256": "2f27b0e6291a6c4986ef2e419b67f03b736f163306a719933a4abe3fe3578ac9"
     },
     {
       "path": "person-b/final-delivery-572550d/case-records.json",
-      "bytes": 177941,
-      "sha256": "e0e08bac7529d5763d30be097b6329fbea6b60376abbab6ad670f4bec7b9a99a"
+      "bytes": 184319,
+      "sha256": "56bc5acf78d3af691a832ee2fe3e5c787e200cc94e6196f34f22d5c2a95286c1"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/deadline_scope.py",
+      "bytes": 7636,
+      "sha256": "06fd34dac4aff9414fc0b884eba4558938d67ebeb90ba5e3c0f54db3a9df305c"
     },
     {
       "path": "person-b/final-delivery-572550d/deferred-scope.csv",
-      "bytes": 20026,
-      "sha256": "c4138d1cc545e48c118292a1c880bda5516724f4cf4e2fedeffaa7d3f4e35f93"
+      "bytes": 19950,
+      "sha256": "a2bdcc5513d59c774d65cda25555c6d264d85308d2d82f89fd0ee08799a4b84e"
     },
     {
       "path": "person-b/final-delivery-572550d/deferred-scope.json",
-      "bytes": 29755,
-      "sha256": "4fbfb4e4c4378240678eaaa40930ad07a547fef03e2906fad2eeb07a67f27747"
+      "bytes": 28818,
+      "sha256": "a58805d8aafcc4a8f57b71cdc7c59b8c3454e5eda3457f1cb0b296315556b5e9"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/assessed-user-stories.md",
@@ -61,6 +66,16 @@
       "path": "person-b/final-delivery-572550d/Evidence/build-final-normal.txt",
       "bytes": 4261,
       "sha256": "ee4d219faf002fb8cc54c394ab19b93146e442adc9c21d31d57fcf28b6e392e0"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/build-full-local.txt",
+      "bytes": 3278,
+      "sha256": "0ad27faaa079d763cfa9d801cd6c0783339418fe8d5642ed8fbf47140854bf72"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/build-live-corrected.txt",
+      "bytes": 4161,
+      "sha256": "be3b2d1f43074c494aa95e5a6aa3127d1b4567804b88e8817b560731295a39de"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/build-local.txt",
@@ -78,9 +93,49 @@
       "sha256": "59d3c5c4360ab1ea4293abf3fbf3cf411c4de13366b3720a9a348fe26cf2a9e6"
     },
     {
+      "path": "person-b/final-delivery-572550d/Evidence/deadline-repository-review.json",
+      "bytes": 419,
+      "sha256": "9967e020a7528efd29ffe8013adad92e0a19e37d6d9eb88270aa1a34eb7d7495"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Evidence/delivery-summary.json",
-      "bytes": 1194,
-      "sha256": "46843faa6dc21e670037ff6f8548e7863c987f98483477a951ec883213bcc415"
+      "bytes": 1851,
+      "sha256": "1cd0f690918af8cc33a52bc7aa236de014916fc8a62380c44376f7707e28df0f"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-20261214-122715.txt",
+      "bytes": 14686,
+      "sha256": "938afc8183a23ae8b29b49a9ca3b4232baba4b0208b6e873f001095bf767c00d"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-backend-hash.json",
+      "bytes": 192,
+      "sha256": "64c483a51299f95c1f2dfad655920471e933e57a371ac57658a18d754e55ab4f"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-cleanup.json",
+      "bytes": 236,
+      "sha256": "f750ffc95e4aaa1bfec6ea4249d1b94714f28e02751024b2327ed042c1217905"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-emulators.txt",
+      "bytes": 21059,
+      "sha256": "f13f09ff6fd523e28ed8ae6f1b51c088e63d6d39a4958aa55ad7d8b4bd37ad48"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-fixture-metadata.json",
+      "bytes": 755,
+      "sha256": "522ef59aa1e1301a3c11fdf1a28f0e942dde77c8809bb4ef4541a75578dbb958"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/full-local-results.json",
+      "bytes": 3460,
+      "sha256": "21a429170136853585453cea484b65be6a4841e5a0cc851de65de951d248d9a8"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/live-fixture-observations.json",
+      "bytes": 83,
+      "sha256": "389d230f93071c3ba39950e9fd533a560959a90e97e73168f2cab4c6e8d8fc73"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
@@ -88,9 +143,14 @@
       "sha256": "13ac09ae23ef1a54132e0756b4be636067d86e1e367791fc52f4828ad3fbb0cf"
     },
     {
+      "path": "person-b/final-delivery-572550d/Evidence/live-PersonBLiveStudentReadOnlyTest-20261214-123437.txt",
+      "bytes": 6012,
+      "sha256": "7e8117de148dc8b02a504a0452a435737080a54757f679b1948e1867a66ed2ca"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Evidence/live-results.json",
-      "bytes": 2379,
-      "sha256": "5a42ebec3974a9070fbae4041034114d4455cf627df3a8cd943a266ab42214c6"
+      "bytes": 1654,
+      "sha256": "84a88f865d187676d589839ec613484519365c64d745efdec18f0f1c3ace67ca"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/local-PersonBLocalAttendancePersistenceTest-20261214-023805.txt",
@@ -284,8 +344,8 @@
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/source-hashes.json",
-      "bytes": 3703,
-      "sha256": "8a3bda3494d1db8ddddbaaf216d54618685d0a13ab0d1e1652747fec145973d9"
+      "bytes": 4140,
+      "sha256": "4a9dfcdfae39c60679af48ef1abb783d702098cb88b5ceabe0da60fdc5f644a0"
     },
     {
       "path": "person-b/final-delivery-572550d/Evidence/source-inspection.md",
@@ -443,6 +503,51 @@
       "sha256": "593efbd8aa50f4e543be36358bfe2ac9fb491da86f28dd90ed1efbd0f37f930b"
     },
     {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-20261214-121802.txt",
+      "bytes": 33787,
+      "sha256": "bcede9492c5c07871ca715690c4119c75ce7ec962098096c9910409a49b68695"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-20261214-121937.txt",
+      "bytes": 9165,
+      "sha256": "a781a2a5feb738a113167bb9eeb0b4129358198d9ae409d39aeab459ceafcddf"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-20261214-122215.txt",
+      "bytes": 22680,
+      "sha256": "47be849d95a2d1088a90e9f45576946c57f718586079458cdb664c623172e160"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-20261214-122329.txt",
+      "bytes": 8900,
+      "sha256": "4db7a7453eb9e7fb868c06055667fc1af3dd141569cdb9222e41ed8f47374ed2"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-results-20261214-121802.json",
+      "bytes": 4684,
+      "sha256": "79e8bbf3c708e7a3d1c951b34af6e6cbc30ac756007a63f91ab1cf8adfd12e58"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-results-20261214-121937.json",
+      "bytes": 862,
+      "sha256": "07aaf8a16164a2dbe762c8ebcc37a8e9d0a2e0bd1f1220f4db193b6ee3f8a67f"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-results-20261214-122215.json",
+      "bytes": 3737,
+      "sha256": "e46775a793849564fc805dbaedc393cbffdcf1c7e42b486573769d2b2a9e0333"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/full-local-results-20261214-122329.json",
+      "bytes": 831,
+      "sha256": "64afc6c95a28166a24cc6dc3578d5a2272b449e90123cc63049db84db72f2bb8"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/full-local-setup/README.md",
+      "bytes": 838,
+      "sha256": "59e61c227d46c7d241b5d8301d3120b587b0169a6543e579731c9dbf66bceae3"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Evidence/validation-history/normal-initial-results.json",
       "bytes": 30648,
       "sha256": "393d26ca1f3fa715e471452ab86f5e3d2e4e2cac07cea58866016c123b41d89d"
@@ -463,9 +568,24 @@
       "sha256": "d3d329ae6d66e4b79901490faf96ebbb847d92dcfa8dd306c488d2990693162e"
     },
     {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/shared-login-focus/live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
+      "bytes": 13017,
+      "sha256": "13ac09ae23ef1a54132e0756b4be636067d86e1e367791fc52f4828ad3fbb0cf"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/shared-login-focus/live-results.json",
+      "bytes": 2379,
+      "sha256": "5a42ebec3974a9070fbae4041034114d4455cf627df3a8cd943a266ab42214c6"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Evidence/validation-history/shared-login-focus/README.md",
+      "bytes": 311,
+      "sha256": "da2d9c985650d9bd6bb8bda752627ab6739f1e91ae42a2b9b8fbed7516ca2be2"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Final_SQA_Report.pdf",
-      "bytes": 46195,
-      "sha256": "aeca60f4f75bc62ca8871eb8154fbdad7e5a7ec3b3c18bfcd704fa5032abd354"
+      "bytes": 52030,
+      "sha256": "f666c30e4ebe7b1ba6762fa3e8227e6f4112d29073faa651cc6543a80a0d76be"
     },
     {
       "path": "person-b/final-delivery-572550d/Harness/firebase.json",
@@ -478,9 +598,39 @@
       "sha256": "d59e24479412fd5dee5f7fbad6cc8f918991c6ef9d8832edfc6f70cfda104bbe"
     },
     {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/firebase.json",
+      "bytes": 579,
+      "sha256": "79a3223df5f0d1c4faafd6e8a55a76b0a77f7cef260014039f4a6f76611237bc"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/firestore.rules",
+      "bytes": 145,
+      "sha256": "fd438fda3d238606b7b1a220293f59c398a616bc12e16a60c9ed739f3967e319"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/Prepare-Runtime.ps1",
+      "bytes": 1139,
+      "sha256": "c4732d145fa7bae386cbf1e8d50685e2f31a8395e387bbcd02f662135017d5c0"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/README.md",
+      "bytes": 3619,
+      "sha256": "1631024d64cb4f9bbacaacbabd84962b7fc944f4a4117942e910b728f2986123"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/Run-FullLocal.py",
+      "bytes": 4188,
+      "sha256": "c8ed352fd14b8f75f4f79800b0cd1c8eca8801d9485f80880c2c5226ae25ca05"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Harness/FullLocalFirebase/seed.cjs",
+      "bytes": 4593,
+      "sha256": "d7b1dd549ba86c4cc120e273dc0ab8c25a2ebd085f3ad58151553a0215b1bb84"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Harness/README.md",
-      "bytes": 4078,
-      "sha256": "967cd3cc2aa0b12421ff85ee86dfe07b942584669b38e033489ec6e701f71881"
+      "bytes": 4501,
+      "sha256": "1e340089215f9ed52dcc52a941fe50edddd95a08498af3d6975b93924effa335"
     },
     {
       "path": "person-b/final-delivery-572550d/Harness/Run-Tests.ps1",
@@ -489,28 +639,38 @@
     },
     {
       "path": "person-b/final-delivery-572550d/Harness/test-build.patch",
-      "bytes": 939,
-      "sha256": "2ea5826f3b4445a7076ad3b70925a56e4daef56699bcf275dd916faf2776bcca"
+      "bytes": 1190,
+      "sha256": "64f83740b7e65783aab4df14dda0327cce7724b028c233c234b5d126110a3c45"
     },
     {
       "path": "person-b/final-delivery-572550d/manifest.json",
-      "bytes": 23421,
-      "sha256": "2530ae9b9d11260b6a11fd22c09d1f89c7ce2d5c42cf998510d15fd3216b190b"
+      "bytes": 30001,
+      "sha256": "0c6eaa3a202592044ba7d177ca1a24db163089c89ebd25902ca1ca53522a1421"
     },
     {
       "path": "person-b/final-delivery-572550d/method-results.csv",
-      "bytes": 31082,
-      "sha256": "6e2d4fbaab69e57453b3ed9918963b62bd7321cc4cec309cc5891a01faf41863"
+      "bytes": 33329,
+      "sha256": "28efb20540cd109c117746bc89052d89a428d43b732a281a8b104ff9e0c8d45e"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/PARTNER_HANDOVER.txt",
+      "bytes": 1403,
+      "sha256": "61fc20b4d6c0764751fc2b4d9100c34fd4b53e402fc113ff8684af6dd22bc916"
     },
     {
       "path": "person-b/final-delivery-572550d/README.md",
-      "bytes": 2596,
-      "sha256": "9d89cbfe909bc92354759e391d4be1711e5dc6d48536a2aa73025e3ef943cec2"
+      "bytes": 2928,
+      "sha256": "74e40e19a21899479bae60419b4130f299b57c5e9384960c4c4df908e14f5ed5"
     },
     {
       "path": "person-b/final-delivery-572550d/requirement-coverage.csv",
       "bytes": 3907,
       "sha256": "6ec6424d40243068ceb6202e6d343847052b0fc6f468d75006017c726adfe348"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/Source/app/src/androidTest/java/com/example/myapplication/FullLocalFirebaseTestRunner.kt",
+      "bytes": 1964,
+      "sha256": "cfe552f44294d1b49c163ae9d0f048fc46b7b4123931bf00e6a1caab65d7cf2d"
     },
     {
       "path": "person-b/final-delivery-572550d/Source/app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
@@ -568,9 +728,14 @@
       "sha256": "fd20fa2b79f109108020835515ebb851b7becd7e46e30faf473f486b88f0bf94"
     },
     {
+      "path": "person-b/final-delivery-572550d/Source/app/src/androidTest/java/com/example/myapplication/PersonBFullLocalFirebaseTest.kt",
+      "bytes": 13744,
+      "sha256": "cc47ec17d2f3605417567fc038dc982465b08c8474ebdab3d66e9831a8f373e3"
+    },
+    {
       "path": "person-b/final-delivery-572550d/Source/app/src/androidTest/java/com/example/myapplication/PersonBLiveStudentReadOnlyTest.kt",
-      "bytes": 10021,
-      "sha256": "f78f0d58d7dcd8c771fa0da359f2aa3fc6f53812fbbfc90e8265fd835435b925"
+      "bytes": 9943,
+      "sha256": "3e74ddf7dda67594267b2e1cc74e06883a166e7ca47bc9fce939c6e2279ecb22"
     },
     {
       "path": "person-b/final-delivery-572550d/Source/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",
@@ -598,29 +763,39 @@
       "sha256": "ed80d1df1b783339f6d9e768995772b6bc98807d466349de77dddaba4f8b42ef"
     },
     {
+      "path": "person-b/final-delivery-572550d/Source/app/src/debug/AndroidManifest.xml",
+      "bytes": 148,
+      "sha256": "3a16bf429f9b0e4e7d280be5cce8ca2dc2bf83c991b84a943aa87edc033c690b"
+    },
+    {
+      "path": "person-b/final-delivery-572550d/SUBMISSION_CHECKLIST.md",
+      "bytes": 1941,
+      "sha256": "cf1a86c7935d5fd47f7d4821f7e8104922a5d7deaec5d0b0bb0c4e2959e46586"
+    },
+    {
       "path": "person-b/final-delivery-572550d/submission_scope.py",
-      "bytes": 16087,
-      "sha256": "2302e89c98a6c4af6c55eac41d2c3e699fa78404fca4be4990236e22b5042fcc"
+      "bytes": 16297,
+      "sha256": "d84a8ba20a39826b8a023ea0b8255bc6bed847e2229414e1ed2f1bfe737db665"
     },
     {
       "path": "person-b/final-delivery-572550d/SUBMISSION_STATUS.txt",
-      "bytes": 1953,
-      "sha256": "7197569146755c12db0d815a910d586ad72b921b74b82e11d354993981d3d95c"
+      "bytes": 2475,
+      "sha256": "c3b1c9967cf1efb5c52979106b44f215711073890200d293db075693d552a09f"
     },
     {
       "path": "person-b/final-delivery-572550d/supplementary-check-designs.csv",
-      "bytes": 17310,
-      "sha256": "93a80db389bba9fc5830f9e6fbacaca53e8fa8b915a20efa61404e92264af15b"
+      "bytes": 25854,
+      "sha256": "fc8127c419b6ca1ce7fff8a4f67956181cade58d4e83b4f9f0555b62d889dab4"
     },
     {
       "path": "person-b/final-delivery-572550d/supplementary-check-designs.json",
-      "bytes": 25232,
-      "sha256": "c93bdf682a24ee6d07a56c1f2a250cace61c6349dff74cfe140f354afd20dd5b"
+      "bytes": 37344,
+      "sha256": "4e08fd607897546b348676334a49b9c29f7991c9810e292d0a0100d55afd4b1e"
     },
     {
       "path": "person-b/final-delivery-572550d/Test_Plan.pdf",
-      "bytes": 171323,
-      "sha256": "97426cb993a5ac0af0080221abb841e9f9f14bb5211edd399b1c36ebf0042778"
+      "bytes": 187022,
+      "sha256": "15ac9786e102e847ec2b99ae3d58554b5f72b8b963e020421fdc6f3827c295d3"
     },
     {
       "path": "person-b/final-delivery-verification-2026-12-14.json",
@@ -1689,8 +1864,8 @@
     },
     {
       "path": "person-b/README.md",
-      "bytes": 9905,
-      "sha256": "fec222ac35ad748ae29536327584ce856e61ac0a72c9f6c068461cc496130d79"
+      "bytes": 10673,
+      "sha256": "f2e442d1964fc5190089e1ba24440df7d33a4f850f3257dce4ffff291383074c"
     },
     {
       "path": "person-b/reviews/2026-12-12/comparison.json",
@@ -1767,5 +1942,25 @@
   "delivery_zip": "person-b/COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip",
   "final_partner_archive": "PersonA_Submission_572550d.zip",
   "final_partner_archive_sha256": "de98723fe3a0e80f2618329286ba8a5474799d31b3c039a4907c1372521fb065",
-  "coverage_status": "Partial; 27 implemented Person B supplementary methods have specifications and outcomes; 36 full business procedures remain deferred and not implemented/executed."
+  "coverage_status": "Partial; 27 implemented Person B supplementary methods have specifications and outcomes; 36 full business procedures remain deferred and not implemented/executed.",
+  "final_submission": {
+    "filename": "COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip",
+    "sha256": "9d74302aa6c2bac036910e705030a4af764615c5bb582abcb1f069ce54cfd007",
+    "bytes": 404521,
+    "snapshot": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+    "person_b_methods": 39,
+    "person_b_outcomes": {
+      "Passed": 30,
+      "Failed": 9,
+      "Skipped": 0
+    },
+    "local_case_procedures": {
+      "Passed": 2,
+      "Failed": 1
+    },
+    "unexecuted_person_b_procedures": 33,
+    "full_deployed_launcher_acceptance_claimed": false,
+    "pdf_visual_and_margin_review": "passed",
+    "zip_integrity_and_private_value_scan": "passed"
+  }
 }

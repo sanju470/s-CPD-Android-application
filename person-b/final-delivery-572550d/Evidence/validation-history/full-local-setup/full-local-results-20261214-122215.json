@@ -1,0 +1,96 @@
+[
+  {
+    "mode": "full-local",
+    "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+    "file": "full-local-20261214-122215.txt",
+    "sha256": "47be849d95a2d1088a90e9f45576946c57f718586079458cdb664c623172e160",
+    "complete": true,
+    "seconds": 106.811,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "inactiveClubAccount_isRefused",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "committeeAccount_receivesActiveClubSession",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedProfile_rendersLocalStoredTotals",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "committeeCompletesForgottenCheckout_onConnectedScreen",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedCommittee_attendanceEntryIsImplemented",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedStudent_scanEntryIsImplemented",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "studentLoginUi_createsLocalServerSession",
+        "raw_outcome": "Failed",
+        "detail": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "localSession_validatesAndIssuesAccessToken",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "eventStatistics_loadsServerFixtureAfterCommitteeLogin",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "revokedLocalSession_isRejected",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "studentOnlyAccount_isDeniedCommitteeSession",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "clubStatistics_loadsMonthAndYearCountsFromServer",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: O3 needs distinct month and year event counts expected:<2> but was:<1>",
+        "status_code": -2
+      }
+    ]
+  }
+]

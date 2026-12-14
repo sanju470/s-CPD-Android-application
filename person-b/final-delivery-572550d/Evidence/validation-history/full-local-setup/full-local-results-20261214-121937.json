@@ -1,0 +1,19 @@
+[
+  {
+    "mode": "full-local",
+    "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+    "file": "full-local-20261214-121937.txt",
+    "sha256": "a781a2a5feb738a113167bb9eeb0b4129358198d9ae409d39aeab459ceafcddf",
+    "complete": true,
+    "seconds": 12.65,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "localSession_validatesAndIssuesAccessToken",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Local callable diagnostic: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.",
+        "status_code": -2
+      }
+    ]
+  }
+]

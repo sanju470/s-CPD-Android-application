@@ -1,5 +1,10 @@
 [
   {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/FullLocalFirebaseTestRunner.kt",
+    "sha256": "cfe552f44294d1b49c163ae9d0f048fc46b7b4123931bf00e6a1caab65d7cf2d",
+    "bytes": 1964
+  },
+  {
     "path": "Source/app/src/androidTest/java/com/example/myapplication/LocalFirestoreTestRunner.kt",
     "sha256": "9d464ade4c22277728ede0d47109dbc8e50610c0cd0b74da73266b8fa5c68cde",
     "bytes": 2223
@@ -55,9 +60,14 @@
     "bytes": 4451
   },
   {
+    "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBFullLocalFirebaseTest.kt",
+    "sha256": "cc47ec17d2f3605417567fc038dc982465b08c8474ebdab3d66e9831a8f373e3",
+    "bytes": 13744
+  },
+  {
     "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBLiveStudentReadOnlyTest.kt",
-    "sha256": "f78f0d58d7dcd8c771fa0da359f2aa3fc6f53812fbbfc90e8265fd835435b925",
-    "bytes": 10021
+    "sha256": "3e74ddf7dda67594267b2e1cc74e06883a166e7ca47bc9fce939c6e2279ecb22",
+    "bytes": 9943
   },
   {
     "path": "Source/app/src/androidTest/java/com/example/myapplication/PersonBLocalAttendancePersistenceTest.kt",

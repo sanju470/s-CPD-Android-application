@@ -1,0 +1,19 @@
+[
+  {
+    "mode": "full-local",
+    "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+    "file": "full-local-20261214-122329.txt",
+    "sha256": "4db7a7453eb9e7fb868c06055667fc1af3dd141569cdb9222e41ed8f47374ed2",
+    "complete": true,
+    "seconds": 28.926,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "studentLoginUi_createsLocalServerSession",
+        "raw_outcome": "Failed",
+        "detail": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:",
+        "status_code": -2
+      }
+    ]
+  }
+]

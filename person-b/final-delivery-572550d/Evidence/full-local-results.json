@@ -1,0 +1,96 @@
+[
+  {
+    "mode": "full-local",
+    "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+    "file": "full-local-20261214-122715.txt",
+    "sha256": "938afc8183a23ae8b29b49a9ca3b4232baba4b0208b6e873f001095bf767c00d",
+    "complete": true,
+    "seconds": 60.506,
+    "tests": [
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "inactiveClubAccount_isRefused",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "committeeAccount_receivesActiveClubSession",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedProfile_rendersLocalStoredTotals",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "committeeCompletesForgottenCheckout_onConnectedScreen",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedCommittee_attendanceEntryIsImplemented",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "authenticatedStudent_scanEntryIsImplemented",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "studentLoginUi_createsLocalServerSession",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "localSession_validatesAndIssuesAccessToken",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "eventStatistics_loadsServerFixtureAfterCommitteeLogin",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "revokedLocalSession_isRejected",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "studentOnlyAccount_isDeniedCommitteeSession",
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
+      },
+      {
+        "class": "com.example.myapplication.PersonBFullLocalFirebaseTest",
+        "method": "clubStatistics_loadsMonthAndYearCountsFromServer",
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: O3 needs distinct month and year event counts expected:<2> but was:<1>",
+        "status_code": -2
+      }
+    ]
+  }
+]

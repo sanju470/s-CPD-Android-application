@@ -1,0 +1,39 @@
+{
+  "project": "demo-sqa-full",
+  "users": [
+    {
+      "alias": "student",
+      "uid": "qa-full-student"
+    },
+    {
+      "alias": "committee",
+      "uid": "qa-full-committee"
+    },
+    {
+      "alias": "inactive",
+      "uid": "qa-full-inactive"
+    },
+    {
+      "alias": "other",
+      "uid": "qa-full-other"
+    }
+  ],
+  "activeClub": "qa-full-club",
+  "inactiveClub": "qa-inactive-club",
+  "eventIds": [
+    "qa-full-event",
+    "qa-forgotten-event"
+  ],
+  "eventStatistics": {
+    "views": 12,
+    "signUps": 5,
+    "attended": 3
+  },
+  "sharedProjectTouched": false,
+  "periodClub": {
+    "id": "qa-period-club",
+    "November2026Events": 2,
+    "December2026Events": 1,
+    "year2026Events": 3
+  }
+}

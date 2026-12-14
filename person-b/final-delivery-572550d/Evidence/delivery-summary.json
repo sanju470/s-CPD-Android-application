@@ -7,13 +7,31 @@
     "Blocked": 12,
     "Failed": 13
   },
-  "person_b_complete_journeys": {
-    "Not run": 36
+  "person_b_case_procedures": {
+    "Passed (local Firebase)": 2,
+    "Failed (local Firebase)": 1,
+    "Not run": 33
   },
-  "person_b_implemented_supplementary_designs": 27,
-  "coverage_status": "Partial; 36 full business procedures are deferred and are not implemented/executed full-journey tests.",
+  "person_b_full_deployed_launcher_journeys_demonstrated": 0,
+  "person_b_implemented_supplementary_designs": 39,
+  "coverage_status": "Partial; 3 Person B case procedures executed locally (2 passed, 1 failed); 33 procedures unexecuted; no full deployed launcher acceptance claimed.",
   "partner_final_evidence_verified": true,
   "new_app_execution_for_receipt_or_scope_documentation": false,
+  "corrected_shared_student_execution": {
+    "methods": 5,
+    "Passed": 4,
+    "Failed": 1,
+    "Skipped": 0,
+    "own_participant_rows": 0,
+    "completed_attendance_fixture": false
+  },
+  "additional_full_local_execution": {
+    "methods": 12,
+    "Passed": 9,
+    "Failed": 3,
+    "Skipped": 0,
+    "shared_business_records_modified": false
+  },
   "raw_layers": [
     [
       "Person A runtime method outcomes",
@@ -38,10 +56,17 @@
     ],
     [
       "Person B live supplied student",
-      "0",
-      "1",
       "4",
+      "1",
+      "0",
       "5"
+    ],
+    [
+      "Person B local Auth/functions/connected UI",
+      "9",
+      "3",
+      "0",
+      "12"
     ],
     [
       "Existing MDP profile regression",
@@ -53,5 +78,5 @@
   ],
   "unit_tests": 431,
   "unit_failures_errors": 0,
-  "runtime_methods": 105
+  "runtime_methods": 117
 }

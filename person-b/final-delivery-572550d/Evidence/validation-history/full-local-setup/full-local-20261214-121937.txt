@@ -1,0 +1,92 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBFullLocalFirebaseTest:
+INSTRUMENTATION_STATUS: test=localSession_validatesAndIssuesAccessToken
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local callable diagnostic: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:187)
+	... 68 trimmed
+Caused by: java.util.concurrent.ExecutionException: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.tasks.Tasks.zza(com.google.android.gms:play-services-tasks@@18.4.0:5)
+	at com.google.android.gms.tasks.Tasks.await(com.google.android.gms:play-services-tasks@@18.4.0:20)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:186)
+	... 69 more
+Caused by: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.9.0:2)
+	at com.google.firebase.iid.FirebaseInstanceId.checkRequiredFirebaseOptions(com.google.firebase:firebase-iid@@21.1.0:10)
+	at com.google.firebase.iid.FirebaseInstanceId.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.iid.Registrar$FIIDInternalAdapter.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.functions.FirebaseContextProvider.getContext$lambda$0(FirebaseContextProvider.kt:62)
+	at com.google.firebase.functions.FirebaseContextProvider$$ExternalSyntheticLambda4.then(D8$$SyntheticClass:0)
+	at com.google.android.gms.tasks.zzo.run(com.google.android.gms:play-services-tasks@@18.4.0:1)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1572)
+
+INSTRUMENTATION_STATUS: stream=
+Error in localSession_validatesAndIssuesAccessToken(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local callable diagnostic: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:187)
+	... 68 trimmed
+Caused by: java.util.concurrent.ExecutionException: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.tasks.Tasks.zza(com.google.android.gms:play-services-tasks@@18.4.0:5)
+	at com.google.android.gms.tasks.Tasks.await(com.google.android.gms:play-services-tasks@@18.4.0:20)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:186)
+	... 69 more
+Caused by: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.9.0:2)
+	at com.google.firebase.iid.FirebaseInstanceId.checkRequiredFirebaseOptions(com.google.firebase:firebase-iid@@21.1.0:10)
+	at com.google.firebase.iid.FirebaseInstanceId.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.iid.Registrar$FIIDInternalAdapter.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.functions.FirebaseContextProvider.getContext$lambda$0(FirebaseContextProvider.kt:62)
+	at com.google.firebase.functions.FirebaseContextProvider$$ExternalSyntheticLambda4.then(D8$$SyntheticClass:0)
+	at com.google.android.gms.tasks.zzo.run(com.google.android.gms:play-services-tasks@@18.4.0:1)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1572)
+
+INSTRUMENTATION_STATUS: test=localSession_validatesAndIssuesAccessToken
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 7.282
+There was 1 failure:
+1) localSession_validatesAndIssuesAccessToken(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local callable diagnostic: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:187)
+	... 68 trimmed
+Caused by: java.util.concurrent.ExecutionException: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.tasks.Tasks.zza(com.google.android.gms:play-services-tasks@@18.4.0:5)
+	at com.google.android.gms.tasks.Tasks.await(com.google.android.gms:play-services-tasks@@18.4.0:20)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:186)
+	... 69 more
+Caused by: java.lang.IllegalArgumentException: Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.
+	at com.google.android.gms.common.internal.Preconditions.checkArgument(com.google.android.gms:play-services-basement@@18.9.0:2)
+	at com.google.firebase.iid.FirebaseInstanceId.checkRequiredFirebaseOptions(com.google.firebase:firebase-iid@@21.1.0:10)
+	at com.google.firebase.iid.FirebaseInstanceId.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.iid.Registrar$FIIDInternalAdapter.getToken(com.google.firebase:firebase-iid@@21.1.0:1)
+	at com.google.firebase.functions.FirebaseContextProvider.getContext$lambda$0(FirebaseContextProvider.kt:62)
+	at com.google.firebase.functions.FirebaseContextProvider$$ExternalSyntheticLambda4.then(D8$$SyntheticClass:0)
+	at com.google.android.gms.tasks.zzo.run(com.google.android.gms:play-services-tasks@@18.4.0:1)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at com.google.firebase.concurrent.CustomThreadFactory.lambda$newThread$0$com-google-firebase-concurrent-CustomThreadFactory(CustomThreadFactory.java:47)
+	at com.google.firebase.concurrent.CustomThreadFactory$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.lang.Thread.run(Thread.java:1572)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

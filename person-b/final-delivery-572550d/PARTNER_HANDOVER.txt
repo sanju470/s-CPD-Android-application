@@ -1,0 +1,9 @@
+Bro, the combined Group 11 / MDP K submission is finalised on person-b, matching your 572550d package. Use COMP3033-Assignment2-SQAGroup11-MDPGroupK.zip: it contains the combined test plan, final report, Kotlin tests and supporting evidence.
+
+I fixed a test keyboard/focus issue, and the supplied Student account actually works. The corrected live run is 4 passed / 1 failed; the failure is the scanner's Coming soon route. The account has zero participant records, so it cannot prove points/attendance processing.
+
+I also ran real local Auth + Firestore + the unchanged session functions, without needing new MDP accounts: 9 passed / 3 failed. The new failures confirm the student/committee attendance placeholders and missing yearly count. My total delivered supplementary checks are now 39: 30 passed / 9 failed / 0 skipped.
+
+Forgotten checkout and event statistics now have passing local connected-screen case procedures; club statistics has a failed local case procedure. The remaining 33 original procedures are explicitly unexecuted. The report explains the missing capture/processing routes and genuine attendance/ledger/admin fixtures; we should not claim full end-to-end completion.
+
+Your original source/evidence is preserved. Please use only this final ZIP for the upload and coordinate so one of us submits it on Moodle before the deadline. The package has not been uploaded automatically.

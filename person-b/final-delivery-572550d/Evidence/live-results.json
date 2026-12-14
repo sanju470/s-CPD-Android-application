@@ -2,45 +2,45 @@
   {
     "mode": "live",
     "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
-    "file": "live-PersonBLiveStudentReadOnlyTest-20261214-024154.txt",
-    "sha256": "13ac09ae23ef1a54132e0756b4be636067d86e1e367791fc52f4828ad3fbb0cf",
+    "file": "live-PersonBLiveStudentReadOnlyTest-20261214-123437.txt",
+    "sha256": "7e8117de148dc8b02a504a0452a435737080a54757f679b1948e1867a66ed2ca",
     "complete": true,
-    "seconds": 36.779,
+    "seconds": 49.047,
     "tests": [
       {
         "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
         "method": "student01_loginUi_createsStudentSession",
-        "raw_outcome": "Failed",
-        "detail": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:",
-        "status_code": -2
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
       },
       {
         "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
         "method": "student02_ownProfile_isReadableFromServer",
-        "raw_outcome": "Skipped",
-        "detail": "org.junit.AssumptionViolatedException: BLOCKED: initial supplied-account login failed; dependent live checks were not retried",
-        "status_code": -4
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
       },
       {
         "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
         "method": "student03_profileUi_matchesPersistedPointsAndEventTotals",
-        "raw_outcome": "Skipped",
-        "detail": "org.junit.AssumptionViolatedException: BLOCKED: initial supplied-account login failed; dependent live checks were not retried",
-        "status_code": -4
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
       },
       {
         "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
         "method": "student04_participantReader_matchesServerScopedRecordCount",
-        "raw_outcome": "Skipped",
-        "detail": "org.junit.AssumptionViolatedException: BLOCKED: initial supplied-account login failed; dependent live checks were not retried",
-        "status_code": -4
+        "raw_outcome": "Passed",
+        "detail": "",
+        "status_code": 0
       },
       {
         "class": "com.example.myapplication.PersonBLiveStudentReadOnlyTest",
         "method": "student05_authenticatedScan_doesNotStopAtComingSoon",
-        "raw_outcome": "Skipped",
-        "detail": "org.junit.AssumptionViolatedException: BLOCKED: initial supplied-account login failed; dependent live checks were not retried",
-        "status_code": -4
+        "raw_outcome": "Failed",
+        "detail": "java.lang.AssertionError: Failed to assert count of nodes.",
+        "status_code": -2
       }
     ]
   }

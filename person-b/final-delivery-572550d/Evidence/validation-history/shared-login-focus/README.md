@@ -1,0 +1,1 @@
+Historical shared-account attempt: Espresso.closeSoftKeyboard failed on window focus before Login was tapped. It did not establish rejection of the supplied account. A corrected Compose-only LoginPage interaction was rerun; only the later live-results.json is counted. Original source revision remains in Git.

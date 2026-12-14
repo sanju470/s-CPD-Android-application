@@ -2,7 +2,6 @@ package com.example.myapplication
 
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.work.WorkManager
 import com.example.myapplication.events.ParticipantsManager
@@ -117,7 +116,6 @@ class PersonBLiveStudentReadOnlyTest {
         compose.setContent { MyApplicationTheme { LoginPage(onLoginSuccess = { role=it }) } }
         compose.onAllNodes(hasSetTextAction())[0].performClick().performTextInput(email)
         compose.onAllNodes(hasSetTextAction())[1].performClick().performTextInput(password)
-        Espresso.closeSoftKeyboard()
         compose.onNodeWithText("Login", useUnmergedTree = true).performScrollTo().performClick()
         compose.waitUntil(90_000) {
             role != null || compose.onAllNodesWithText("Incorrect Email or Password").fetchSemanticsNodes().isNotEmpty()

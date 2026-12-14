@@ -1,0 +1,9 @@
+{
+  "reviewed": "2026-12-14",
+  "assessed": "572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b",
+  "mdp_main": "5df82f54588e2c49ef30e75d1356d3671d9c8d06",
+  "mdp_admin_approval": "d4771c7",
+  "partner_person_a": "7abfa9b7ad305839e8161eff823920ffaee461f0",
+  "assessment_changed": false,
+  "reason": "Retain partner package version as explicitly requested. Later main/admin branch changes are outside the assessment."
+}

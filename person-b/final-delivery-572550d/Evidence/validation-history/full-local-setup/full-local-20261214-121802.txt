@@ -1,0 +1,467 @@
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+com.example.myapplication.PersonBFullLocalFirebaseTest:
+INSTRUMENTATION_STATUS: test=inactiveClubAccount_isRefused
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Expected active-club refusal
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.inactiveClubAccount_isRefused(PersonBFullLocalFirebaseTest.kt:122)
+
+INSTRUMENTATION_STATUS: stream=
+Error in inactiveClubAccount_isRefused(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Expected active-club refusal
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.inactiveClubAccount_isRefused(PersonBFullLocalFirebaseTest.kt:122)
+
+INSTRUMENTATION_STATUS: test=inactiveClubAccount_isRefused
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=committeeAccount_receivesActiveClubSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeAccount_receivesActiveClubSession(PersonBFullLocalFirebaseTest.kt:117)
+
+INSTRUMENTATION_STATUS: stream=
+Error in committeeAccount_receivesActiveClubSession(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeAccount_receivesActiveClubSession(PersonBFullLocalFirebaseTest.kt:117)
+
+INSTRUMENTATION_STATUS: test=committeeAccount_receivesActiveClubSession
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=authenticatedProfile_rendersLocalStoredTotals
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedProfile_rendersLocalStoredTotals(PersonBFullLocalFirebaseTest.kt:126)
+
+INSTRUMENTATION_STATUS: stream=
+Error in authenticatedProfile_rendersLocalStoredTotals(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedProfile_rendersLocalStoredTotals(PersonBFullLocalFirebaseTest.kt:126)
+
+INSTRUMENTATION_STATUS: test=authenticatedProfile_rendersLocalStoredTotals
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=committeeCompletesForgottenCheckout_onConnectedScreen
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeCompletesForgottenCheckout_onConnectedScreen(PersonBFullLocalFirebaseTest.kt:148)
+
+INSTRUMENTATION_STATUS: stream=
+Error in committeeCompletesForgottenCheckout_onConnectedScreen(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeCompletesForgottenCheckout_onConnectedScreen(PersonBFullLocalFirebaseTest.kt:148)
+
+INSTRUMENTATION_STATUS: test=committeeCompletesForgottenCheckout_onConnectedScreen
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=authenticatedCommittee_attendanceEntryIsImplemented
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedCommittee_attendanceEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:141)
+
+INSTRUMENTATION_STATUS: stream=
+Error in authenticatedCommittee_attendanceEntryIsImplemented(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedCommittee_attendanceEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:141)
+
+INSTRUMENTATION_STATUS: test=authenticatedCommittee_attendanceEntryIsImplemented
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=authenticatedStudent_scanEntryIsImplemented
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedStudent_scanEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:134)
+
+INSTRUMENTATION_STATUS: stream=
+Error in authenticatedStudent_scanEntryIsImplemented(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedStudent_scanEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:134)
+
+INSTRUMENTATION_STATUS: test=authenticatedStudent_scanEntryIsImplemented
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=studentLoginUi_createsLocalServerSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@797f686, window-token=android.view.ViewRootImpl$W@797f686, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=2400, has-focus=true, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=1}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:2852)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:34)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:26)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at androidx.test.espresso.Espresso.closeSoftKeyboard(Espresso.java:206)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentLoginUi_createsLocalServerSession(PersonBFullLocalFirebaseTest.kt:101)
+
+INSTRUMENTATION_STATUS: stream=
+Error in studentLoginUi_createsLocalServerSession(com.example.myapplication.PersonBFullLocalFirebaseTest):
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@797f686, window-token=android.view.ViewRootImpl$W@797f686, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=2400, has-focus=true, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=1}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:2852)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:34)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:26)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at androidx.test.espresso.Espresso.closeSoftKeyboard(Espresso.java:206)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentLoginUi_createsLocalServerSession(PersonBFullLocalFirebaseTest.kt:101)
+
+INSTRUMENTATION_STATUS: test=studentLoginUi_createsLocalServerSession
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=localSession_validatesAndIssuesAccessToken
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:184)
+
+INSTRUMENTATION_STATUS: stream=
+Error in localSession_validatesAndIssuesAccessToken(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:184)
+
+INSTRUMENTATION_STATUS: test=localSession_validatesAndIssuesAccessToken
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=eventStatistics_loadsServerFixtureAfterCommitteeLogin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.eventStatistics_loadsServerFixtureAfterCommitteeLogin(PersonBFullLocalFirebaseTest.kt:166)
+
+INSTRUMENTATION_STATUS: stream=
+Error in eventStatistics_loadsServerFixtureAfterCommitteeLogin(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.eventStatistics_loadsServerFixtureAfterCommitteeLogin(PersonBFullLocalFirebaseTest.kt:166)
+
+INSTRUMENTATION_STATUS: test=eventStatistics_loadsServerFixtureAfterCommitteeLogin
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=revokedLocalSession_isRejected
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.revokedLocalSession_isRejected(PersonBFullLocalFirebaseTest.kt:192)
+
+INSTRUMENTATION_STATUS: stream=
+Error in revokedLocalSession_isRejected(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.revokedLocalSession_isRejected(PersonBFullLocalFirebaseTest.kt:192)
+
+INSTRUMENTATION_STATUS: test=revokedLocalSession_isRejected
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=studentOnlyAccount_isDeniedCommitteeSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Expected committee refusal, not arbitrary login failure
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentOnlyAccount_isDeniedCommitteeSession(PersonBFullLocalFirebaseTest.kt:112)
+
+INSTRUMENTATION_STATUS: stream=
+Error in studentOnlyAccount_isDeniedCommitteeSession(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Expected committee refusal, not arbitrary login failure
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentOnlyAccount_isDeniedCommitteeSession(PersonBFullLocalFirebaseTest.kt:112)
+
+INSTRUMENTATION_STATUS: test=studentOnlyAccount_isDeniedCommitteeSession
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=clubStatistics_loadsMonthAndYearCountsFromServer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.myapplication.PersonBFullLocalFirebaseTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=12
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.clubStatistics_loadsMonthAndYearCountsFromServer(PersonBFullLocalFirebaseTest.kt:173)
+
+INSTRUMENTATION_STATUS: stream=
+Error in clubStatistics_loadsMonthAndYearCountsFromServer(com.example.myapplication.PersonBFullLocalFirebaseTest):
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.clubStatistics_loadsMonthAndYearCountsFromServer(PersonBFullLocalFirebaseTest.kt:173)
+
+INSTRUMENTATION_STATUS: test=clubStatistics_loadsMonthAndYearCountsFromServer
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 64.126
+There were 12 failures:
+1) inactiveClubAccount_isRefused(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Expected active-club refusal
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.inactiveClubAccount_isRefused(PersonBFullLocalFirebaseTest.kt:122)
+2) committeeAccount_receivesActiveClubSession(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeAccount_receivesActiveClubSession(PersonBFullLocalFirebaseTest.kt:117)
+3) authenticatedProfile_rendersLocalStoredTotals(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedProfile_rendersLocalStoredTotals(PersonBFullLocalFirebaseTest.kt:126)
+4) committeeCompletesForgottenCheckout_onConnectedScreen(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.committeeCompletesForgottenCheckout_onConnectedScreen(PersonBFullLocalFirebaseTest.kt:148)
+5) authenticatedCommittee_attendanceEntryIsImplemented(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedCommittee_attendanceEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:141)
+6) authenticatedStudent_scanEntryIsImplemented(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.authenticatedStudent_scanEntryIsImplemented(PersonBFullLocalFirebaseTest.kt:134)
+7) studentLoginUi_createsLocalServerSession(com.example.myapplication.PersonBFullLocalFirebaseTest)
+androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:
+Root{application-window-token=android.view.ViewRootImpl$W@797f686, window-token=android.view.ViewRootImpl$W@797f686, has-window-focus=false, layout-params-type=1, layout-params-string={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, decor-view-string=DecorView{id=-1, visibility=VISIBLE, width=1080, height=2400, has-focus=true, has-focusable=true, has-window-focus=false, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params={(0,0)(fillxfill) sim={forwardNavigation} ty=BASE_APPLICATION wanim=0x103030d
+  fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+  pfl=NO_MOVE_ANIMATION EDGE_TO_EDGE_ENFORCED FIT_INSETS_CONTROLLED
+  rh=4
+  bhv=DEFAULT
+  fitSides=
+  frameRateBoostOnTouch=true
+  dvrrWindowFrameRateHint=true}, tag=null, root-is-layout-requested=false, has-input-connection=false, x=0.0, y=0.0, child-count=1}}
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:2852)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:34)
+	at androidx.test.espresso.base.EspressoExceptionHandler.handleSafely(EspressoExceptionHandler.java:26)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at androidx.test.espresso.Espresso.closeSoftKeyboard(Espresso.java:206)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentLoginUi_createsLocalServerSession(PersonBFullLocalFirebaseTest.kt:101)
+8) localSession_validatesAndIssuesAccessToken(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.localSession_validatesAndIssuesAccessToken(PersonBFullLocalFirebaseTest.kt:184)
+9) eventStatistics_loadsServerFixtureAfterCommitteeLogin(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.eventStatistics_loadsServerFixtureAfterCommitteeLogin(PersonBFullLocalFirebaseTest.kt:166)
+10) revokedLocalSession_isRejected(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.revokedLocalSession_isRejected(PersonBFullLocalFirebaseTest.kt:192)
+11) studentOnlyAccount_isDeniedCommitteeSession(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Expected committee refusal, not arbitrary login failure
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.studentOnlyAccount_isDeniedCommitteeSession(PersonBFullLocalFirebaseTest.kt:112)
+12) clubStatistics_loadsMonthAndYearCountsFromServer(com.example.myapplication.PersonBFullLocalFirebaseTest)
+java.lang.AssertionError: Local auth/session prerequisite failed: Could not start session. Check your connection.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.requireLogin(PersonBFullLocalFirebaseTest.kt:78)
+	at com.example.myapplication.PersonBFullLocalFirebaseTest.clubStatistics_loadsMonthAndYearCountsFromServer(PersonBFullLocalFirebaseTest.kt:173)
+
+FAILURES!!!
+Tests run: 12,  Failures: 12
+
+
+INSTRUMENTATION_CODE: -1

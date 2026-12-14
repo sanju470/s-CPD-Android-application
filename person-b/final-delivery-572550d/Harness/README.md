@@ -2,7 +2,7 @@
 
 Use a separate checkout of `eunicetws/Group-K-Scpd-Tracker` at **572550dfd3485a7ab6e6a6a7b6dbc0ad3595112b**. These sources intentionally match that snapshot, not later main. Android Studio/JBR, Android SDK API 37 and the supplied Gradle wrapper are required. Keep the original MDP Firebase configuration for explicitly authorised live checks; it is not part of this source-only delivery.
 
-1. Copy the contents of `Source/app/src/androidTest/` into the matching path in the checkout. Preserve existing MDP tests; the supplied source filenames are distinct.
+1. Copy `Source/app/src/debug/AndroidManifest.xml` into the matching debug path and the contents of `Source/app/src/androidTest/` into the matching path in the checkout. Preserve existing MDP tests; the supplied source filenames are distinct.
 2. From the checkout, apply `git apply <path-to-delivery>/Harness/test-build.patch`. This restores the instrumentation Compose BOM and adds the opt-in local runner property. Production Kotlin is unchanged.
 3. Start an API 37 Android emulator and verify `adb devices` reports it. The example runner uses `emulator-5554` by default.
 4. From the checkout, run `gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest :app:testDebugUnitTest --max-workers=2 --console=plain`. This compiles the UI suite and separately runs existing MDP unit regressions.
@@ -29,3 +29,7 @@ The suite tests the actual LoginPage/AuthManager/Firebase session path, own prof
 Raw transcripts are saved under the checkout's `docs/qa/evidence/`. An instrumentation process finishing successfully does not mean all assertions passed; inspect its per-method status codes. Preserve failed and skipped results. Match the class/method to the canonical PA-/PB- case key using `case-records.csv` and `method-results.csv`.
 
 The included fresh delivery records use individual per-class transcripts and structured JSON. The convenience repeat runner concatenates each separately invoked class into one redacted transcript for the selected suite. This changes the output container, not the tests or their expected behaviour.
+
+## Full local Firebase (new, no MDP account required)
+
+See [FullLocalFirebase/README.md](FullLocalFirebase/README.md). This adds Auth and the unmodified pinned session functions to Firestore, and runs 12 additional checks. Keep the two demo suites separate because they intentionally use different project IDs.
